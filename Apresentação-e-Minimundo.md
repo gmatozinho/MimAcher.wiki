@@ -10,3 +10,4 @@ O acesso ao sistema deve ser controlado por login e senha pessoais para cada usu
 Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados e perfis de eventos que atendam as expectativas e preferências dos alunos. Tais relatórios devem levar em conta a localização de cada instituição e a localização das residências dos alunos próximos a esta, e também deve incluir alunos que estudam em outro campus mas moram próximos a esta.  
 Os alunos devem ser capazes de modificar ou excluir seus dados cadastrados a qualquer momento.
 Devem ser gerados relatórios sobre localizações geográficas interessates para realização dos eventos propostos, levando em conta o endereço geográfico da instituição de que cada aluno participa e seus endereços.   
+
