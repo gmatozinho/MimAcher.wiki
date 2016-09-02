@@ -13,10 +13,19 @@ O acesso ao sistema deve ser controlado por login e senha pessoais para cada usu
 Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados e perfis de eventos que atendam as expectativas e preferências dos alunos. Também deve ser possível encontrar alunos com certa competência, para que ele possa ser buscado para ajudar numa oficina ou caso do tipo.
 Os alunos devem ser capazes de modificar ou excluir seus dados cadastrados a qualquer momento.
 
-##NAC
+###NAC
 O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus Serra, que visa promover a arte e cultura regionais no IFES. Para tal, o NAC promove diversos eventos, como a Festa Cultural que ocorre semestralmente e trás eventos como apresentações de Ballet e feiras de comidas típicas brasileiras.
 
 #Especificação dos requisitos
+###Requisitos Funcionais
+[[http://i.imgur.com/5RN789E.jpg|alt=requisitosfuncionais]]
+
+###Regras de Negócio
+[[http://i.imgur.com/eilzrZo.jpg|alt=regrasnegocio]]
+
+###Requisitos Não Funcionais
+[[http://i.imgur.com/iHH4wb0.jpg|alt=requisitosnaofuncionais]]
+
 #Diagramas para exemplificar o domínio
 ##Diagrama de Classe
 [[http://i.imgur.com/BlPVPBb.png|alt=classdiagram]]
