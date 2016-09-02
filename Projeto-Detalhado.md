@@ -1,4 +1,8 @@
 #Diagramas para exemplificar a solução
+
+### Diagrama 1 - Aluno e NAC Cadastrado filiado ao campus
+[[http://i.imgur.com/TjsBqJ4.png|alt=ex1]]
+
 #Definição da arquitetua de software
 
 #Descrição das tecnologias utilizadas
