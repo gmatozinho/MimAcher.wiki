@@ -1,3 +1,4 @@
+#Apresentação das necessidades do projeto
 ##Minimundo
 O projeto Mim Acher procura efetuar um cadastro de alunos, de forma que seja possível combinar estes alunos com outros que possuem interesses parecidos.  
 De um aluno, deseja-se saber nome, telefone, e-mail, fotografia, endereço da instituição em que estuda e endereço do aluno. Também devem ser registrados seus gostos, competências e interesses.  
