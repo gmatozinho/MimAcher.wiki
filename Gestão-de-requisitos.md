@@ -8,3 +8,5 @@ Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados
 Os alunos devem ser capazes de modificar ou excluir seus dados cadastrados a qualquer momento.
 Devem ser gerados relatórios sobre localizações geográficas interessantes para realização dos eventos propostos, levando em conta o endereço geográfico da instituição de que cada aluno participa e seus endereços.   
 
+##NAC
+O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus Serra, que visa promover a arte e cultura regionais no IFES. Para tal, o NAC promove diversos eventos, como a Festa Cultural que ocorre semestralmente e trás eventos como apresentações de Ballet e feiras de comidas típicas brasileiras.
