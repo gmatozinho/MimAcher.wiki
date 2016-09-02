@@ -5,3 +5,5 @@ Também vamos utilizar Pull Requests para controlar a revisão de cada funcional
 * Sprint 2 -> v1.2
 
 E assim sucessivamente.
+
+#Arquitetura
