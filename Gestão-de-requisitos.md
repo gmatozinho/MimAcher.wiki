@@ -1,13 +1,17 @@
 #Apresentação das necessidades do projeto
+##Introdução
+Visando que muitos alunos ingressantes ou até mesmo veteranos possuem problemas para encontrar pessoas com gostos em comum, e pessoas com quem possam compartilhar conhecimento seja aprendendo ou ensinando algo, enxergamos a possibilidade de desenvolver um aplicativo mobile, onde podemos obter informações sobre gostos dos alunos, coisas que eles gostariam de ensinar e/ou aprender permitindo assim que possamos sugerir pessoas com base nas necessidades, ou seja, pessoas com gosto em comum, pessoas que possam lhe ensinar algo ou até mesmo pessoas as quais você possa ensinar algo, facilitando assim o compartilhamento de conhecimento entre alunos e permitindo que você encontre pessoas com objetivos semelhantes aos seus.
+
+O outro lado da moeda, é que possuindo informações sobre os interesses dos alunos, podemos permitir ao NAC a conhecer melhor o perfil dos estudantes, facilitando assim a geração de eventos com base nos interesses desses alunos e também ao mesmo tempo, permitir que o NAC saiba que alunos buscar na hora de por exemplo criar uma oficina de desenho ou de instrumentos musicais.
+
 ##Minimundo
 O projeto Mim Acher procura efetuar um cadastro de alunos, de forma que seja possível combinar estes alunos com outros que possuem interesses parecidos.  
-De um aluno, deseja-se saber nome, telefone, e-mail, fotografia, endereço da instituição em que estuda e endereço do aluno. Também devem ser registrados seus gostos, competências e interesses.  
+De um aluno, deseja-se saber nome, telefone, e-mail, fotografia, endereço da instituição em que estuda e endereço do aluno. Também devem ser registrados seus gostos, o que querem aprender e o que querem ensinar.  
 De cada gosto, deseja-se saber a área (esporte, cinema, ...) e a especificação (futebol, terror, ...).
-Para o aluno cadastrado devem ser indicados outros alunos que tenham preferências, interesses ou competências que combinem com as do aluno em questão. Estas combinações devem ser divididas por tipo, isto é: pessoas com gostos parecidos, pessoas com competência na sua área de interesse e pessoas com interesse na sua área de competência. As combinações devem ser atualizadas constantemente.  
+Para o aluno cadastrado devem ser indicados outros alunos que tenham gostos, interesses ou competências que combinem com as do aluno em questão. Estas combinações devem ser divididas por tipo, isto é: pessoas com gostos parecidos, pessoas com competência na sua área de interesse e pessoas com interesse na sua área de competência. As combinações devem ser atualizadas constantemente.  
 O acesso ao sistema deve ser controlado por login e senha pessoais para cada usuário. Também deve haver um login especial para os NAC de cada campus, onde este deve ter acesso à relatórios gerados pelo sistema.
-Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados e perfis de eventos que atendam as expectativas e preferências dos alunos. Tais relatórios devem levar em conta a localização de cada instituição e a localização das residências dos alunos próximos a esta, e também deve incluir alunos que estudam em outro campus mas moram próximos a esta.  
+Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados e perfis de eventos que atendam as expectativas e preferências dos alunos. Também deve ser possível encontrar alunos com certa competência, para que ele possa ser buscado para ajudar numa oficina ou caso do tipo.
 Os alunos devem ser capazes de modificar ou excluir seus dados cadastrados a qualquer momento.
-Devem ser gerados relatórios sobre localizações geográficas interessantes para realização dos eventos propostos, levando em conta o endereço geográfico da instituição de que cada aluno participa e seus endereços.   
 
 ##NAC
 O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus Serra, que visa promover a arte e cultura regionais no IFES. Para tal, o NAC promove diversos eventos, como a Festa Cultural que ocorre semestralmente e trás eventos como apresentações de Ballet e feiras de comidas típicas brasileiras.
