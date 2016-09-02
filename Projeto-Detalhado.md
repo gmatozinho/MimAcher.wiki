@@ -3,7 +3,7 @@
 ### Diagrama 1 - Aluno e NAC Cadastrado filiado ao campus
 [[http://i.imgur.com/TjsBqJ4.png|alt=ex1]]
 
-#Definição da arquitetua de software
+#Definição da arquitetura de software
 
 #Descrição das tecnologias utilizadas
 * _Xamarim_ - é um conjunto de ferramentas integrado ao Visual Studio, utilizado para desenvolvimento de aplicações mobile em C#.  
