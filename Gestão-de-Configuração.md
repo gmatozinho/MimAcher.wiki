@@ -1,0 +1,2 @@
+#Metodologia
+Escolhemos adotar a política de Branchs de funcionalidade, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Também vamos utilizar Pull Requests para controlar a revisão de cada funcionalidade antes de integrá-la ao branch master. Essa integração será realizada em sprints para termos um melhor controle de versão do sistema. 
