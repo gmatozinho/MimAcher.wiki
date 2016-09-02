@@ -14,5 +14,14 @@ O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus
 
 #Especificação dos requisitos
 #Diagramas para exemplificar o domínio
-[[http://i.imgur.com/BlPVPBb.png|alt=classdiagrammimacher2]]
+##Diagrama de Classe
+[[http://i.imgur.com/BlPVPBb.png|alt=classdiagram]]
+
+##Diagramas de Casos de uso
+###Aluno
+[[http://i.imgur.com/EOpk7GO.png|alt=usecasealuno]]
+
+###Nac
+[[http://i.imgur.com/rPJ8dSS.png|alt=usecasenac]]
+
 #Rastreabilidade de requisitos
