@@ -15,5 +15,34 @@
 * _Entity Framework_ - é um framework de mapeamento Objeto-relacional de código aberto que visa facilitar o trabalho com Bancos de dados em serviços que se utilizam do paradigma orientado a objetos.
 
 #Telas do sistema
+###Tela Inicial
+![Tela principal](http://imgur.com/zECUtnS)
+Ao entrar no sistema, o usuário é levado a esta tela. Casos já esteja cadastrado, ele deve preencher os campos e clicar em Entrar. Caso contrário, deve clicar em Inscreva-se e será direcionado à tela de novo cadastro.
+
+###Tela de Novo Cadastro
+![Tela Novo cadastro](http://imgur.com/aQlBbo9)
+Nesta tela, o usuário preenche os dados de cadastro e deve clicar em Avançar para pular para a tela de escolher foto.
+
+###Tela de Escolher Foto
+![Tela de escolher foto](http://imgur.com/2yK4iRn)
+Nesta tela o usuário pode (ou não) escolher uma foto clicando na imagem vazia, e clicar em avançar para ir para a tela de cadastrar gostos.
+
+###Telas de cadastrar gostos, aprender e ensinar
+![Gostos, ensinar, aprender](http://imgur.com/3KQErRR)
+Nessas telas, o usuário indica do que gosta, o que quer aprender e o que pode ensinar, nesta sequencia. Após passar pelas 3 telas clicando em OK, o usuário é direcionado para a tela de matchs (WIP)
+
+###Perfil do match
+![Perfil match](http://imgur.com/8iMGp3k)
+Ao encontrar alguém com interesses compatíveis, o usuário pode clicar na foto ou nome do match para visualizar seus dados nesta tela.
+
+###Perfil do usuário
+![Tela perfil](http://imgur.com/Lsr5V1d)
+Ao clicar na sua própria foto, o usuário é direcionado a esta tela, onde pode visualizar seus dados e solicitar alteração de senha.
+
+###Tela de alterar senha
+![Tela alterar senha](http://imgur.com/sh3tlBq)
+Nesta tela, o usuário pode alterar sua senha preenchendo os campos com o mesmo valor e clicando em Confirmar.
+
+
 #Modelo do banco de dados
 [[http://i.imgur.com/Lgqx15H.jpg|alt=modeloER]]
