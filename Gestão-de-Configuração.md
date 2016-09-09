@@ -1,9 +1,13 @@
 #Metodologia
-Escolhemos adotar a política de Branchs de funcionalidade, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Cada membro do projeto terá sua própria branch de trabalho, que será integrada ao branch principal em sprints.  
+Escolhemos adotar a política de Branchs de funcionalidade, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Cada membro do projeto terá sua própria branch de trabalho, que será integrada ao branch principal ao fim do seu desenvolvimento (mais detalhes adiante).  
 Também vamos utilizar Pull Requests para controlar a revisão de cada funcionalidade antes de integrá-la ao branch master. Em vez de dividir o versionamento em Sprints, vamos dividir em releases, sendo que cada release corresponde a uma entrega do trabalho:  
 * Entrega 1 -> v1.1
 * Entrega 2 -> v1.2
 
 E assim sucessivamente.
+
+O processo de gerência inicia-se utilizando o GitHub para controle de versionamento. Os usuários desenvolvem as funcionalidades em suas branchs, que são atualizadas constantemente. À cada commit realizado em qualquer branch, o sistema  de CI (integração contínua) AppVeyor executa o processo de build e envia uma notificação via Slack para todos os membros do projeto, informando o status da build (completed, failed).  
+Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitHub, solicitando o merge da branch de funcionalidade com a branch master. Tal merge deve ser autorizado pelo admnistrador do sistema, e só é possível se a branch de funcionalidade estiver com um estado de build completed no AppVeyor.
+
 
 #Arquitetura
