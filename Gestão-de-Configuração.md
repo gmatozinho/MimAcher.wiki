@@ -9,5 +9,6 @@ E assim sucessivamente.
 O processo de gerência inicia-se utilizando o GitHub para controle de versionamento. Os usuários desenvolvem as funcionalidades em suas branchs, que são atualizadas constantemente. À cada commit realizado em qualquer branch, o sistema  de CI (integração contínua) AppVeyor executa o processo de build e envia uma notificação via Slack para todos os membros do projeto, informando o status da build (completed, failed).  
 Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitHub, solicitando o merge da branch de funcionalidade com a branch master. Tal merge deve ser autorizado pelo admnistrador do sistema, e só é possível se a branch de funcionalidade estiver com um estado de build completed no AppVeyor.
 
+![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/2xi5kDG.png)
 
 #Arquitetura
