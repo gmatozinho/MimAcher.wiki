@@ -1,7 +1,7 @@
 #Diagramas para exemplificar a solução
 
-### Diagrama 1 - Aluno e NAC Cadastrado filiado ao campus
-[[http://i.imgur.com/TjsBqJ4.png|alt=ex1]]
+### Diagrama 1 - Aluno e Perfil cadastrados | NAC criado | Aluno e NAC filiado ao campus
+[[http://i.imgur.com/Qf4EALn.jpg|alt=ex1]]
 
 #Definição da arquitetura de software
 
@@ -16,4 +16,4 @@
 
 #Telas do sistema
 #Modelo do banco de dados
-[[http://i.imgur.com/GYyvFu2.jpg|alt=modeloER]]
+[[http://i.imgur.com/Lgqx15H.jpg|alt=modeloER]]
