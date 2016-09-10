@@ -31,6 +31,11 @@ Nesta tela o usuário pode (ou não) escolher uma foto clicando na imagem vazia,
 ![Gostos, ensinar, aprender](http://i.imgur.com/3KQErRR.png)  
 Nessas telas, o usuário indica do que gosta, o que quer aprender e o que pode ensinar, nesta sequencia. Após passar pelas 3 telas clicando em OK, o usuário é direcionado para a tela de matchs (WIP)
 
+###Tela dos Resultados do match ()
+![Tela Resultados](http://i.imgur.com/mRdd62C.png)  
+Nessa tela será exibido os usuários com interesses compatíveis, dentre outras palavras, usuários que tenham gostos iguais aos seus, usuários que queiram ensinar o que você quer aprender e usuários que querem ensinar o que você quer aprender.
+Você poderá selecionar qual categoria você quer através deste TabHost,que está dividido em gosto, aprender e ensinar.
+
 ###Perfil do match
 ![Perfil match](http://i.imgur.com/8iMGp3k.png)  
 Ao encontrar alguém com interesses compatíveis, o usuário pode clicar na foto ou nome do match para visualizar seus dados nesta tela.
