@@ -50,4 +50,4 @@ Nesta tela, o usuário pode alterar sua senha preenchendo os campos com o mesmo 
 
 
 #Modelo do banco de dados
-[[http://i.imgur.com/Lgqx15H.jpg|alt=modeloER]]
+[[http://i.imgur.com/EhTNQnk.jpg|alt=modeloER]]
