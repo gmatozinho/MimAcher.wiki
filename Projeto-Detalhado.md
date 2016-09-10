@@ -34,7 +34,7 @@ Nessas telas, o usuário indica do que gosta, o que quer aprender e o que pode e
 ###Tela dos Resultados do match
 ![Tela Resultados](http://i.imgur.com/mRdd62C.png)  
 Nessa tela será exibido os usuários com interesses compatíveis, dentre outras palavras, serão listados usuários que tenham gostos iguais aos seus, usuários que queiram ensinar o que você quer aprender e usuários que querem aprender o que você quer ensinar.
-Você poderá selecionar qual categoria você quer através deste TabHost,que está dividido em gosto, aprender e ensinar.
+Você poderá selecionar qual categoria você quer através deste TabHost, que está dividido em gosto, aprender e ensinar.
 
 ###Perfil do match
 ![Perfil match](http://i.imgur.com/8iMGp3k.png)  
