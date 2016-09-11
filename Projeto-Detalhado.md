@@ -15,6 +15,7 @@
 #Definição da arquitetura de software
 
 #Descrição das tecnologias utilizadas
+* _Visual Studio 2015_ - é um ambiente de desenvolvimento Microsoft, que trabalha muito bem em .NET e oferece suporte a diversos frameworks.  
 * _Xamarim_ - é um conjunto de ferramentas integrado ao Visual Studio, utilizado para desenvolvimento de aplicações mobile em C#.  
 * _C#_  - é uma linguagem de programação desenvolvida para criar aplicações que rodam na plataforma .NET. C# é simples, type-safe e orientada a objetos.  
 * _Git_ -  é um sistema de controle de versão distribuído e um sistema de gerenciamento de código fonte, com ênfase em velocidade. O Git foi inicialmente projetado e desenvolvido por Linus Torvalds para o desenvolvimento do kernel Linux, mas foi adotado por muitos outros projetos.  
