@@ -1,7 +1,16 @@
 #Diagramas para exemplificar a solução
 
-### Diagrama 1 - Aluno e Perfil cadastrados | NAC criado | Aluno e NAC filiado ao campus
-[[http://i.imgur.com/Qf4EALn.jpg|alt=ex1]]
+## Diagrama 1 - Aluno com Perfil cadastrado
+[[http://i.imgur.com/zxnM6Xd.jpg|alt=ex1]]
+
+## Diagrama 2 - Aluno sem Perfil cadastrado
+[[http://i.imgur.com/wNtX0sf.jpg|alt=ex2]]
+
+## Diagrama 3 - NAC cadastrado
+[[http://i.imgur.com/iq6VV8Y.jpg|alt=ex3]]
+
+## Diagrama 4 - Combinações de Alunos
+[[http://i.imgur.com/10TA8HX.jpg|alt=ex4]]
 
 #Definição da arquitetura de software
 
