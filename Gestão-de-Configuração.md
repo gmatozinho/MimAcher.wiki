@@ -12,3 +12,5 @@ Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitH
 ![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/2xi5kDG.png)
 
 #Arquitetura
+
+Como ferramentas utilizamos um repositório no GitHub, para que todos os membros da equipe tenham acesso ao código, e também para mantermos um controle de versionamento. Integrado ao GitHub usamos a ferramenta de integração continua voltada para sistemas Microsoft conhecida como AppVeyor. A escolha deste sistema se deu devido a problemas com o travis, pois para a build do projeto havia a necessidade de componentes específicos de um sistema microsoft, logo para evitar problemas utilizamos uma ferramenta voltada a este sistema. Para comunicação da equipe utilizamos o Slack um sistema de mensagens ele está integrado ao AppVeyor da solução, sendo assim, atualizações no repositório que gerem build, como commit, merge e pull request, gera uma mensagem de notificação que é enviada a todos os componentes da equipe, informando o status (completed ou failed) e também qual alteração foi feita.
