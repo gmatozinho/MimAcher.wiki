@@ -1,4 +1,6 @@
 #Diagramas para exemplificar a solução
+## Diagrama de Projeto
+[[http://i.imgur.com/tDDDGSD.jpg|alt=diagrama_projeto]]
 
 ## Diagrama 1 - Aluno com Perfil cadastrado
 [[http://i.imgur.com/zxnM6Xd.jpg|alt=ex1]]
