@@ -1,4 +1,4 @@
-#Apresentação das necessidades do projeto
+#Apresentação das necessidades do projeto (AP 3.1, RAP 15, 16)
 ##Introdução
 Visando que muitos alunos ingressantes ou até mesmo veteranos possuem problemas para encontrar pessoas com gostos em comum, e pessoas com quem possam compartilhar conhecimento seja aprendendo ou ensinando algo, enxergamos a possibilidade de desenvolver um aplicativo mobile, onde podemos obter informações sobre gostos dos alunos, coisas que eles gostariam de ensinar e/ou aprender permitindo assim que possamos sugerir pessoas com base nas necessidades, ou seja, pessoas com gosto em comum, pessoas que possam lhe ensinar algo ou até mesmo pessoas as quais você possa ensinar algo, facilitando assim o compartilhamento de conhecimento entre alunos e permitindo que você encontre pessoas com objetivos semelhantes aos seus.
 
@@ -16,7 +16,7 @@ Os alunos devem ser capazes de modificar ou excluir seus dados cadastrados a qua
 ###NAC
 O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus Serra, que visa promover a arte e cultura regionais no IFES. Para tal, o NAC promove diversos eventos, como a Festa Cultural que ocorre semestralmente e trás eventos como apresentações de Ballet e feiras de comidas típicas brasileiras.
 
-#Especificação dos requisitos
+#Especificação dos requisitos (AP 2.2, RAP 11, 12)
 ###Requisitos Funcionais
 [[http://i.imgur.com/5RN789E.jpg|alt=requisitosfuncionais]]
 
