@@ -4,12 +4,12 @@ Visto que muitos alunos ingressantes (ou até mesmo veteranos) possuem problemas
 
 O outro lado da moeda é que possuindo informações sobre os interesses dos alunos, podemos permitir ao NAC a conhecer melhor o perfil dos estudantes, facilitando assim a geração de eventos com base nos interesses desses alunos, e ao mesmo tempo permitir que o NAC saiba que alunos buscar na hora de, por exemplo, criar uma oficina de desenho ou de instrumentos musicais.
 
-##Minimundo
+##Mini mundo
 O projeto Mim Acher procura efetuar um cadastro de alunos, de forma que seja possível combinar estes alunos com outros que possuem interesses parecidos. De um aluno, deseja-se saber nome, telefone, e-mail, fotografia, endereço da instituição em que estuda e endereço do aluno. Também devem ser registrados seus gostos, o que querem aprender e o que querem ensinar. De cada gosto e competência, deseja-se saber o tipo (futebol, cinema, violão).
 
 Para o aluno cadastrado devem ser indicados outros alunos que tenham gostos e competências que combinem com as do aluno em questão. Estas combinações devem ser divididas por tipo, isto é: pessoas com gostos iguais, pessoas com competência nas suas áreas de interesse e pessoas com interesse em suas área de competência. As combinações devem ser atualizadas à cada login do usuário no sistema.  
 
-O acesso ao sistema deve ser controlado por login e senha pessoais para cada usuário. Também deve haver um login especial para os NAC de cada campus, onde este deve ter acesso à relatórios gerados pelo sistema. O sistema é subdividido em duas partes: mobile e web. A parte mobile provê acesso às funcionalidades de match entre dois usuários, enquanto a parte web dá acesso aos sistmas de emissão de relatórios. Os usuários tem acesso apenas ao sistema mobile, enquanto os NAC tem acesso apenas ao sistema Web.  
+O acesso ao sistema deve ser controlado por login e senha pessoais para cada usuário. Também deve haver um login especial para os NAC de cada campus, onde este deve ter acesso à relatórios gerados pelo sistema. O sistema é subdividido em duas partes: mobile e web. A parte mobile provê acesso às funcionalidades de match entre dois usuários, enquanto a parte web dá acesso aos sistemas de emissão de relatórios. Os usuários tem acesso apenas ao sistema mobile, enquanto os NAC tem acesso apenas ao sistema Web.  
 
 Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados e perfis de eventos que atendam as expectativas e preferências dos alunos. Também deve ser possível encontrar alunos com certa competência, para que ele possa ser buscado para ajudar numa oficina ou caso do tipo.  
 
