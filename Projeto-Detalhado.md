@@ -15,13 +15,13 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 
 
 ## Diagrama 1 - Aluno com Perfil cadastrado
-[[http://i.imgur.com/zxnM6Xd.jpg|alt=ex1]]
+[[http://i.imgur.com/isu9EBo.png]]
 
 ## Diagrama 2 - Aluno sem Perfil cadastrado
-[[http://i.imgur.com/wNtX0sf.jpg|alt=ex2]]
+[[http://i.imgur.com/DMSr3wU.png]]
 
 ## Diagrama 3 - NAC cadastrado
-[[http://i.imgur.com/iq6VV8Y.jpg|alt=ex3]]
+[[http://i.imgur.com/DwnBhYa.png]]
 
 ## Diagrama 4 - Combinações de Alunos
 [[http://i.imgur.com/xJwPoGq.png]]
