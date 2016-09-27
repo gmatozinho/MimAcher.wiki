@@ -31,7 +31,15 @@ O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus
 
 #Diagramas para exemplificar o domínio
 ##Diagrama de Classe
-[[http://i.imgur.com/JQioYxz.jpg|alt=classdiagram]]
+[[http://i.imgur.com/l67tDoV.png]]
+
+Temos as seguintes classes:  
+* Participante: representa um usuário final do sistema, que procura obter matchs com gostos parecidos;
+* Imagem: representa a fotografia de um participante específico;
+* Competencia: representa uma área de interesse de um ou mais participantes. A relação entre o participante e tal competência pode ser de interesse (quer aprender) ou de capacitação (quer ensinar);
+* Gosto: representa uma área de interesse de um ou mais participantes, na qual o participante tem interesse em conversar com outras pessoa que possuem interesse nessa mesma área;
+* Campus: representa um campus do IFES. Cada participante está ligado a um campu específico, e cada campus possui um Núcleo de Arte e Cultura específico associado.
+* NAC: representa o Núcleo de Arte e Cultura de um campus.  
 
 ##Diagramas de Casos de uso
 ###Aluno
