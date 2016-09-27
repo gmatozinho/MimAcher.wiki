@@ -18,13 +18,13 @@ O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus
 
 #Especificação dos requisitos (AP 2.2, RAP 11, 12)
 ###Requisitos Funcionais
-[[http://i.imgur.com/5RN789E.jpg|alt=requisitosfuncionais]]
+[[http://i.imgur.com/xq51mic.png]]
 
 ###Regras de Negócio
-[[http://i.imgur.com/eilzrZo.jpg|alt=regrasnegocio]]
+[[http://i.imgur.com/eRW6I3k.png]]
 
 ###Requisitos Não Funcionais
-[[http://i.imgur.com/iHH4wb0.jpg|alt=requisitosnaofuncionais]]
+[[http://i.imgur.com/gbQkUp2.png]]
 
 #Diagramas para exemplificar o domínio
 ##Diagrama de Classe
@@ -45,6 +45,6 @@ Temos as seguintes classes:
 [[http://i.imgur.com/rPJ8dSS.png|alt=usecasenac]]
 
 #Rastreabilidade de requisitos
-[[http://i.imgur.com/fRMv5Ut.jpg|alt=rastreabilidadesrequisitos]]
+[[http://i.imgur.com/obh3l1j.png]]
 
 As especificações dos requisitos se encontram na parte de Especificação de Requisitos.
