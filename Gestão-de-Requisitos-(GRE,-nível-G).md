@@ -33,7 +33,7 @@ O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus
 Temos as seguintes classes:  
 * Participante: representa um usuário final do sistema, que procura obter matchs com gostos parecidos;
 * Imagem: representa a fotografia de um participante específico;
-* Competencia: representa uma área de interesse de um ou mais participantes. A relação entre o participante e tal competência pode ser de interesse (quer aprender) ou de capacitação (quer ensinar);
+* Competencia: representa uma área de interesse de um ou mais participantes. A relação entre o participante e tal competência pode ser de querer aprender ou de querer ensinar;
 * Gosto: representa uma área de interesse de um ou mais participantes, na qual o participante tem interesse em conversar com outras pessoas que possuem interesse nessa mesma área;
 * Campus: representa um campus do IFES. Cada participante está ligado a um campus específico, e cada campus possui um Núcleo de Arte e Cultura específico associado.
 * NAC: representa o Núcleo de Arte e Cultura de um campus.  
