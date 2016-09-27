@@ -24,7 +24,7 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 [[http://i.imgur.com/DwnBhYa.png]]
 
 ## Diagrama 4 - Combinações de Alunos
-[[http://i.imgur.com/xJwPoGq.png]]
+[[http://i.imgur.com/yYctv8f.png]]
 
 #Definição da arquitetura de software
 
