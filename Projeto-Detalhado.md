@@ -5,7 +5,8 @@
 À nível de projeto, surgem mais algumas classes no nosso sistema:
 
 * Usuário: é uma classe abstrata que define que um objeto possui a capacidade de fazer login no sistema;
-* TipoParticipante: apesar de não haver distinção entre os usuários do sistema mobile, na hora de gerar relatórios é interessante para o NAC ter a capacidade de filtrar os gostos e interesse por tipo de usuário (professores e alunos são os dois tipos iniciais aceitos). Então, fizemos essa diferenciação da forma mais simples: utilizando um enumerate. Isso facilita tanto a utilização quanto a possível adição futura de novos tipos de usuário.
+* TipoParticipante: apesar de não haver distinção entre os usuários do sistema mobile, na hora de gerar relatórios é interessante para o NAC ter a capacidade de filtrar os gostos e interesse por tipo de usuário (professores e alunos são os dois tipos iniciais aceitos). Então, fizemos essa diferenciação da forma mais simples: utilizando um enumerate. Isso facilita tanto a utilização quanto a possível adição futura de novos tipos de usuário;
+* Imagem: tomamos a decisão de projeto de separar a imagem de cada usuário em uma tabela separada, por motivos de clareza e facilidade de uso.
 
 Apesar da exclusividade de acesso de cada sistema (participantes só acessam mobile, NAC's só acessam web), o diagrama de projeto não se altera:
 
