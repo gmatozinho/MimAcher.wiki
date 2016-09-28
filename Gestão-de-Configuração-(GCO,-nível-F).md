@@ -109,12 +109,12 @@ Cada um desses ramos têm um propósito específico e estão vinculados a regras
 
 **Ramos de Funcionalidade** 
 
-Podem se ramificar a partir de:
-_development_
-Devem mesclar volta para:
-_development_
-Branch - convenção de nomenclatura:
-qualquer coisa, exceto  master, development, release-*, ou hotfix-*
+Podem se ramificar a partir de:  
+_development_  
+Devem mesclar de volta para:  
+_development_  
+Branch - convenção de nomenclatura:  
+qualquer coisa, exceto  master, development, release-*, ou hotfix-*  
 
 Ramos de funcionalidade (ou às vezes chamados de ramos tópico) são usados para desenvolver novas funcionalidades para o próximo lançamento ou para um lançamento num futuro distante. Ao iniciar o desenvolvimento de um recurso, a versão alvo em que esse recurso será incorporado pode muito bem ser desconhecida nesse ponto. A essência de um ramo de recurso é que ele existe enquanto o recurso está em desenvolvimento, mas acabará por ser mesclada de volta para _development_(para adicionar definitivamente o novo recurso para o lançamento) ou descartado (no caso de uma experiência decepcionante).
 
@@ -122,12 +122,12 @@ Ramos de funcionalidade (ou às vezes chamados de ramos tópico) são usados par
 
 **Ramos de Lançamento**
 
-Pode se ramificar a partir de:
-_development_
-Devem mesclar volta para:
-_development_ e _master_
-Branch - convenção de nomenclatura:
-release-*
+Podem se ramificar a partir de:  
+_development_  
+Devem mesclar de volta para:  
+_development_ e _master_  
+Branch - convenção de nomenclatura:  
+release-*  
 
 Ramos de lançamento apoiam a preparação de uma nova versão de produção. Eles permitem pequenas correções de bugs e preparação de meta-dados para um release (número da versão, construir datas, etc.). Ao fazer todo esse trabalho em um ramo de lançamento, o ramo _development_ é liberado para receber recursos para o próximo lançamento.
 
@@ -135,16 +135,15 @@ O momento chave para ramificar um novo ramo de lançamento a partir de _developm
 
 É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita no início do ramo de lançamento e é realizado pelas regras do projeto no número da versão de colisão.
 
-**Ramos de correção**
+**Ramos de correção**  
+Podem se ramificam a partir de:  
+_master_  
+Devem mesclar de volta para:  
+_development_ e _master_  
+Filial convenção de nomenclatura:  
+hotfix-*  
 
 ![correção](http://nvie.com/img/hotfix-branches@2x.png)
-
-Pode se ramificam a partir de:
-_master_
-Deve mesclar volta para:
-_development_ e _master_
-Filial convenção de nomenclatura:
-hotfix-*
 
 Ramos de correção são muito parecidos com ramos de lançamento, já que eles também são destinados a preparar-se para uma nova versão de produção, embora não planejada. Eles surgem da necessidade de agir imediatamente após um estado indesejável de uma versão de produção. Quando um erro crítico em uma versão de produção deve ser resolvido imediatamente, um ramo correção poderá ser ramificado a partir da tag correspondente no branch _master_ que marca a versão de produção.
 
@@ -152,7 +151,7 @@ A essência é que o trabalho dos membros da equipe (no ramo _development_) pode
 
 ### Utilidade
  
-O "grande figura" que acabou por ser extremamente útil em nossos projetos. É um [Modelo de branching](http://nvie.com/files/Git-branching-model.pdf)elegante que é fácil de compreender e permite que os membros da equipe desenvolver um entendimento comum dos processos de ramificação e lançamento.
+O "grande figura" que acabou por ser extremamente útil em nossos projetos. É um [Modelo de branching](http://nvie.com/files/Git-branching-model.pdf) elegante que é fácil de compreender e permite que os membros da equipe desenvolver um entendimento comum dos processos de ramificação e lançamento.
 
 ##Resumo
 
@@ -170,10 +169,6 @@ Os usuários desenvolvem as funcionalidades em suas branchs, que são atualizada
 Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitHub, solicitando o merge da branch usada com o seu respectivo destino. Tal merge deve ser autorizado pelo admnistrador do sistema, e só é possível se a branch de funcionalidade estiver com um estado de build **completed** no AppVeyor.
 
 ![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/2xi5kDG.png)
-
-##Glossário
-
-![glossario](https://eus-www.sway-cdn.com/s/uWNbW7DXaAfVcCyf/images/Ar94vjEpUysOxQ?quality=693&allowAnimation=true)
 
 #Arquitetura (AP 2.1, RAP 8, 10)
 
