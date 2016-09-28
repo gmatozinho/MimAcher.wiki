@@ -4,7 +4,7 @@
 
 Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas. E a Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades, que estão melhores detalhadas em [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf) e [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
 
-_Controle de mudanças (Change Management)_:monitorar as  mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto;
+_Controle de mudanças (Change Management)_: monitorar as  mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto;
 
 _Controle de versão (Version Management)_: monitorar as mudanças dos componentes do software e assegurar que essas não interfiram no funcionamento de outros componentes;
 
@@ -14,13 +14,13 @@ _Gestão de Releases (Release management)_: processo preparar o software para en
 
 ![config_management](https://eus-www.sway-cdn.com/s/uWNbW7DXaAfVcCyf/images/lCcjkpTyPPyrq2?quality=691&allowAnimation=true)
 
-Atualmente para versionar o código e armazenar a codificação dos projetos estamos utilizando o GitHub. E uma política para o gerenciamento dos repositórios é necessária. E é isto que este documento define, uma política para versionamento e administração dos repositórios utilizando o github. Logo, nesse documento serão tratados assuntos como: que branches criar, quando criar, como interagir entre as branches, qual mesclar e quando, dentre outras coisas.
+Atualmente para versionar o código e armazenar a codificação dos projetos estamos utilizando o GitHub. E uma política para o gerenciamento dos repositórios é necessária. E é isto que este documento define, uma política de trabalho para desenvolvimento, versionamento e administração dos repositórios utilizando o github. Logo, nesse documento serão tratados assuntos como: que branches criar, quando criar, como interagir entre as branches, qual mesclar e quando, dentre outras coisas.
 
-Optamos por utilizar o Git pois ele é um sistema relativamente simples e pouco custoso de usar e para códigos open source ele é gratuito. Consideramos o git também uma das melhores ferramentas do modelo, pois ele mudou a forma dos desenvolvedores _merging and branching_. Que são consideradas uma das peças fundamentais do seu diário de fluxo de trabalho.
+Optamos por utilizar o Git pois ele é um sistema relativamente simples e pouco custoso de usar e para códigos open source ele é gratuito. Consideramos o git também uma das melhores ferramentas do modelo, pois ele mudou a forma dos desenvolvedores mesclarem e ramificarem seu código. Que são consideradas uma das peças fundamentais do seu diário de fluxo de trabalho.
 
-Como consequência da sua simplicidade e natureza repetitiva, ramificação e fusão já não são algo a temer. ferramentas de controle de versão serve para ajudar na ramificação/fusão mais do que qualquer outra coisa.
+Como consequência da sua simplicidade e natureza repetitiva, ramificação e mesclagem já não são algo a temer, e essas ferramentas de controle de versão servem justamente para ajudar na ramificação/mesclagem mais do que qualquer outra coisa, e não para atrapalhar este processo.
 
-Caso não entenda algum dos termos utilizados nesse documento, só procurar os conceitos na sessão glossário, no final do documento. Para entender melhor os conceitos utilizamos como base o material contido em: [Política de Versionamento com o Git - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub#h.vuatyddmwmq1).
+Caso não entenda algum dos termos utilizados neste documento, é só procurar os conceitos na sessão glossário, no final do documento. Para entender melhor os conceitos utilizamos como base o material contido em: [Política de Versionamento com o Git - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub#h.vuatyddmwmq1).
 
 ##Sobre o git
 
@@ -28,7 +28,7 @@ Caso não entenda algum dos termos utilizados nesse documento, só procurar os c
 
 > Um ótimo meio de aprender sobre o git é ler os três primeiros capítulos do livro [Pro Git](https://www.google.com/url?q=http://git-scm.com/book&sa=D&ust=1475017625757000&usg=AFQjCNFpMeN8pn6xuYr3NZj9VjZlJgyPvA). Você pode encontra-lo no próprio site do git na versão em inglês, ou em português (recomendo que leia em inglês). A leitura desse livro é bem natural, e o autor não perde tempo falando de coisas que você provavelmente nunca irá usar. Apesar de que o livro não representa todo o conhecimento sobre o git, é claro.
 
-> Uma outra fonte muito boa são os tutoriais de git da Atlassian (empresa que desenvolve o Bitbucket). Além de informações sobre o funciomento do git, ele recomenda uma série de dinâmicas de trabalho (workflows) que podem ser utilizadas no desenvolvimento de software.
+> Uma outra fonte muito boa são os [tutoriais de git da Atlassian](https://www.google.com/url?q=https://www.atlassian.com/git/&sa=D&ust=1475029330822000&usg=AFQjCNHuhHuo-onFDacwHw3xrOLvYc9kDQ) (empresa que desenvolve o Bitbucket). Além de informações sobre o funciomento do git, ele recomenda uma série de dinâmicas de trabalho (workflows) que podem ser utilizadas no desenvolvimento de software.
 
 ##Dinâmicas de trabalho
 
@@ -36,7 +36,7 @@ Caso não entenda algum dos termos utilizados nesse documento, só procurar os c
 
 ###Centralizado
 
-> Aqui, a equipe centraliza todo o seu trabalho em um único repositório e um único branch desse repositório (master). É bom para equipes que estão iniciando com o uso do git ou nunca usaram um versionador antes. Porém é muito simples e limitada.
+> Aqui, a equipe centraliza todo o seu trabalho em um único repositório e em um único branch desse repositório (master). É bom para equipes que estão iniciando com o uso do git ou nunca usaram um versionador antes. Porém é muito simples e limitada.
 
 ###Branch de funcionalidade
 
@@ -64,15 +64,15 @@ Caso não entenda algum dos termos utilizados nesse documento, só procurar os c
 
 ##Política de trabalho
 
-Após uma introdução apresentando alguns conceitos e motivos, vamos de cabeça para o modelo de desenvolvimento. O modelo que eu vou apresentar aqui nada mais é do que um conjunto de procedimentos que cada membro da equipe tem que seguir a fim de chegar a um processo de desenvolvimento de software gerenciado. Ele é completamente baseado no [Sucefull branching model](http://nvie.com/posts/a-successful-git-branching-model/), que foi um modelo compartilhado por um colega, e nós gostamos bastante da separação e simplicidade como ele é explicado/funciona, por tanto tentaremos segui-lo da melhor forma.
+Após uma introdução apresentando alguns conceitos e motivos, vamos de cabeça para o modelo de desenvolvimento. O modelo que eu vou apresentar aqui nada mais é do que um conjunto de procedimentos que cada membro da equipe tem que seguir a fim de chegar a um processo de desenvolvimento de software gerenciado. Ele é completamente baseado no [Successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/) e usa do conceito de GitFlow citado acma, nós gostamos bastante da separação e simplicidade como ele é explicado/funciona, por tanto tentaremos segui-lo da melhor forma.
 
 ###Descentralizado, mas centralizado
 
-A configuração do repositório que usamos e que funciona bem com este modelo ramificação é, existe um repositório verdadeiramente central. Note que este repositório é  considerado o único central (desde Git é um DVCS, não existe tal coisa como um repositório central, a nível técnico). Vamos nos referir a este repositório como origin, uma vez que este nome é familiar a todos os utilizadores do Git. 
+Na configuração de repositório que usamos e que funciona bem com este modelo de ramificação, existe apenas um repositório _"verdadeiramente"_ central. Note que este repositório é considerado o único central (desde Git é um DVCS, não existe tal coisa como um repositório central, a nível técnico). Vamos nos referir a este repositório como origin, uma vez que este nome é familiar a todos os utilizadores do Git. 
 
 ![descentralizado](http://nvie.com/img/centr-decentr@2x.png)
 
-Cada desenvolvedor puxa e empurra a origem. Mas, além das relações push-pull centralizados, cada desenvolvedor pode também puxar alterações de outros colegas para formar sub equipes. Por exemplo, isto pode ser útil para trabalhar em conjunto com dois ou mais desenvolvedores em um novo recurso grande, antes de apertar o trabalho em andamento para origin prematuramente. Na figura acima, existem subequipes de Alice e Bob, Alice e David, e Clair e David.
+Cada desenvolvedor puxa e empurra na origem. Mas, além das relações push-pull centralizados, cada desenvolvedor pode também puxar alterações de outros colegas para formar sub equipes. Por exemplo, isto pode ser útil para trabalhar em conjunto com dois ou mais desenvolvedores em um novo recurso grande, antes de enviar o trabalho em andamento para origin prematuramente. Na figura acima, existem subequipes de Alice e Bob, Alice e David, e Clair e David.
 
 Tecnicamente, isso não significa nada mais do que isso Alice definiu um controle remoto Git, com o nome bob, apontando para o repositório de Bob, e vice-versa.
 
@@ -83,31 +83,31 @@ No núcleo, o modelo de desenvolvimento é muito inspirado por modelos existente
 * _master_
 * _development_
 
-O _branch_ master na origin deve ser familiar para cada usuário Git. Paralelo ao _branch_ master, outro ramo existe chamado _development_.
+O _branch_ master na origin deve ser familiar para cada usuário Git. Paralelo ao _branch_ master, existe chamado outro ramo _development_.
 
-![develop_master](http://nvie.com/img/main-branches@2x.png)
+![development_master](http://nvie.com/img/main-branches@2x.png)
 
-Consideramos _origin/master_ a ser o principal ramo onde o código fonte de HEAD sempre reflete uma estado pronto de produção.
+Consideramos o _origin/master_  o principal ramo onde o código fonte de HEAD sempre reflete um estado pronto de produção.
 
 Consideramos _origin/development_ a ser o principal ramo onde o código fonte de HEAD sempre reflete um estado com as mudanças de desenvolvimento mais recente entregues para o próximo lançamento. Alguns chamariam isso de "ramificação de integração". 
 
-Quando o código-fonte no _development_ chega a um ponto estável e está pronto para ser lançado, todas as alterações devem ser mescladas de volta para master de alguma forma e, em seguida, marcado com um número de versão. Como isto é feito em detalhe será discutido mais adiante.
+Quando o código-fonte no _development_ chega a um ponto estável e está pronto para ser lançado, todas as alterações devem ser mescladas de volta para o _master_ e de alguma forma, em seguida, marcado com um número de versão. Como isto é feito em detalhe será discutido mais adiante.
 
-Portanto, cada vez que as alterações são mescladas de volta para o _master_, esta é uma nova versão de produção por definição . Nós tendemos a ser muito rigoroso com isso, de modo que, travamos o branch _master_ para qualquer commit, sendo necessário pull request, seguido da aprovação de grande maioria dos membros da equipe e também de sucesso nos aplicativos de integração continua. Optamos por isso para buscar evitar rollback no _master_.
+Portanto, cada vez que as alterações são mescladas de volta para o _master_, esta é uma nova versão de produção por definição. Nós tendemos a ser muito rigorosos com isso, de modo que, travamos o branch _master_ para qualquer commit, sendo necessário pull request, seguido da aprovação de grande maioria dos membros da equipe e também de sucesso nos aplicativos de integração continua. Optamos por isso para buscar evitar rollback no _master_.
 
-###Apoiando ramos 
+###Ramos de apoio 
 
-Ao lado dos principais branchs _master_ e _development_, o nosso modelo de desenvolvimento utiliza uma variedade de ramos de apoio para auxiliar o desenvolvimento paralelo entre os membros da equipe, facilitar o rastreamento de recursos, preparar-se para versões de produção e para auxiliar na resolução rápida de problemas de produção em tempo real. Ao contrário dos principais ramos, estes ramos sempre tem um tempo de vida limitado, uma vez que eles serão removidos eventualmente.
+Ao lado dos principais branchs _master_ e _development_, o nosso modelo de desenvolvimento utiliza uma variedade de ramos de apoio para auxiliar o desenvolvimento paralelo entre os membros da equipe, facilitar o rastreamento de recursos, preparar-se para versões de produção e para auxiliar na resolução rápida de problemas de produção. Ao contrário dos principais ramos, estes ramos sempre tem um tempo de vida limitado, uma vez que eles serão removidos eventualmente.
 
-Os diferentes tipos de ramos que podem utilizar são:
+Os diferentes tipos de ramos que podem ser utilizados são:
 
-ramos especiais
+ramos de funcionalidade
 ramos de lançamento
 ramos de correção
 
-Cada um desses ramos têm um propósito específico e estão vinculados a regras estritas sobre quais branchs eles podem se originar e quais branchs devem ser os seus destinos de mesclagem. De nenhuma maneira estes ramos são "especiais" do ponto de vista técnico. Os tipos de branchs são classificados pela forma como usa-los. Eles normalmente seguem o plano de curso do branchs mais velhos do Git. 
+Cada um desses ramos têm um propósito específico e estão vinculados a regras estritas sobre de quais branchs eles podem se originar e quais branchs devem ser os seus destinos de mesclagem. De nenhuma maneira estes ramos são "especiais" do ponto de vista técnico. Os tipos de branchs são classificados pela forma como usa-los. Eles normalmente seguem o plano de curso do branchs mais velhos do Git. 
 
-**Ramos especiais** 
+**Ramos de Funcionalidade** 
 
 Podem se ramificar a partir de:
 _development_
@@ -116,11 +116,11 @@ _development_
 Branch - convenção de nomenclatura:
 qualquer coisa, exceto  master, development, release-*, ou hotfix-*
 
-Ramos especiais (ou às vezes chamados de ramos tópico) são usados para desenvolver novas funcionalidades para o próximo ou um lançamento futuro. Ao iniciar o desenvolvimento de um recurso, a versão alvo em que esse recurso será incorporado pode muito bem ser desconhecida nesse ponto. A essência de um ramo de recurso é que ele existe enquanto o recurso está em desenvolvimento, mas acabará por ser mesclada de volta para _development_(para adicionar definitivamente o novo recurso para o lançamento) ou descartado (no caso de uma experiência decepcionante).
+Ramos de funcionalidade (ou às vezes chamados de ramos tópico) são usados para desenvolver novas funcionalidades para o próximo lançamento ou para um lançamento num futuro distante. Ao iniciar o desenvolvimento de um recurso, a versão alvo em que esse recurso será incorporado pode muito bem ser desconhecida nesse ponto. A essência de um ramo de recurso é que ele existe enquanto o recurso está em desenvolvimento, mas acabará por ser mesclada de volta para _development_(para adicionar definitivamente o novo recurso para o lançamento) ou descartado (no caso de uma experiência decepcionante).
 
 ![features_branchs](http://nvie.com/img/fb@2x.png)
 
-**Ramos de lançamento**
+**Ramos de Lançamento**
 
 Pode se ramificar a partir de:
 _development_
@@ -129,13 +129,13 @@ _development_ e _master_
 Branch - convenção de nomenclatura:
 release-*
 
-Ramos de lançamento apoiam a preparação de uma nova versão de produção. Eles permitem pequenas correções de bugs e preparação de meta-dados para um release (número da versão, construir datas, etc.). Ao fazer todo esse trabalho em um ramo de lançamento, o _development_ ramo é liberado para receber recursos para o próximo grande lançamento.
+Ramos de lançamento apoiam a preparação de uma nova versão de produção. Eles permitem pequenas correções de bugs e preparação de meta-dados para um release (número da versão, construir datas, etc.). Ao fazer todo esse trabalho em um ramo de lançamento, o ramo _development_ é liberado para receber recursos para o próximo lançamento.
 
-O momento chave para ramificar um novo ramo de lançamento de _development_ é quando o desenvolvimento quase reflete o estado desejado do novo lançamento. Pelo menos todos os recursos que são direcionados para o lançamento a ser construído devem ser mesclados ao _development_ neste momento. Todos os recursos destinados aos futuros lançamentos devem esperar até depois do lançamento para ser ramificado.
+O momento chave para ramificar um novo ramo de lançamento a partir de _development_ é quando o desenvolvimento quase reflete o estado desejado do para um novo lançamento. Pelo menos todos os recursos que são direcionados para o próximo lançamento devem ser mesclados ao _development_ neste momento. Todos os recursos destinados aos futuros lançamentos devem esperar até depois do lançamento do momento para ser ramificado.
 
-É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita sobre o início do ramo de lançamento e é realizado pelas regras do projeto no número da versão colisão.
+É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita no início do ramo de lançamento e é realizado pelas regras do projeto no número da versão de colisão.
 
-Ramos de correção:
+**Ramos de correção**
 
 ![correção](http://nvie.com/img/hotfix-branches@2x.png)
 
@@ -144,9 +144,9 @@ _master_
 Deve mesclar volta para:
 _development_ e _master_
 Filial convenção de nomenclatura:
-_hotfix-*_
+hotfix-*
 
-Ramos de correção são muito parecidos com ramos de lançamento em que eles também são destinados a preparar-se para uma nova versão de produção, embora não planejada. Eles surgem da necessidade de agir imediatamente após um estado indesejável de uma versão de produção. Quando um erro crítico em uma versão de produção deve ser resolvido imediatamente, um ramo correção poderá ser ramificado a partir da tag correspondente no branch _master_ que marca a versão de produção.
+Ramos de correção são muito parecidos com ramos de lançamento, já que eles também são destinados a preparar-se para uma nova versão de produção, embora não planejada. Eles surgem da necessidade de agir imediatamente após um estado indesejável de uma versão de produção. Quando um erro crítico em uma versão de produção deve ser resolvido imediatamente, um ramo correção poderá ser ramificado a partir da tag correspondente no branch _master_ que marca a versão de produção.
 
 A essência é que o trabalho dos membros da equipe (no ramo _development_) pode continuar, enquanto outra pessoa está preparando uma solução rápida para produção.
 
@@ -154,20 +154,20 @@ A essência é que o trabalho dos membros da equipe (no ramo _development_) pode
  
 O "grande figura" que acabou por ser extremamente útil em nossos projetos. É um [Modelo de branching](http://nvie.com/files/Git-branching-model.pdf)elegante que é fácil de compreender e permite que os membros da equipe desenvolver um entendimento comum dos processos de ramificação e lançamento.
 
-[Modelo de branching](http://nvie.com/files/Git-branching-model.pdf)
+##Resumo
 
-
-Escolhemos adotar esta politica, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Cada membro do projeto estará atuando em alguma branch, que será incorporada ao branch _development_ ao fim do seu desenvolvimento (mais detalhes adiante), para ser lançado e incorporado ao master como versão final.
+Escolhemos adotar esta politica, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Cada membro do projeto estará atuando em alguma branch, que será incorporada ao branch _development_ ao fim do seu desenvolvimento, para ser lançado e incorporado ao master como versão de produção.
  
-Também vamos utilizar Pull Requests para controlar a revisão de cada funcionalidade antes de fazer qualquer integração entre ramos. Em vez de dividir o versionamento em Sprints, vamos dividir em releases, sendo que cada release corresponde a uma entrega do trabalho:  
+Também vamos utilizar Pull Requests para controlar a revisão de cada funcionalidade antes de fazer qualquer integração entre ramos. Em vez de dividir o versionamento em Sprints, vamos dividir em releases, sendo que cada release corresponde a uma entrega do trabalho: 
+ 
 * Entrega 1 -> v1.0
 * Entrega 2 -> v2.0
 
 E assim sucessivamente.
 
-Os usuários desenvolvem as funcionalidades em suas branchs, que são atualizadas constantemente. À cada commit realizado em qualquer branch, o sistema  de CI (integração contínua) AppVeyor executa o processo de build e envia uma notificação via Slack para todos os membros do projeto, informando o status da build (completed, failed).  
+Os usuários desenvolvem as funcionalidades em suas branchs, que são atualizadas constantemente. À cada commit realizado em qualquer branch, o sistema  de CI (integração contínua) AppVeyor executa o processo de build e envia uma notificação via Slack para todos os membros do projeto, informando o status da build (completed, failed) e informações da respeito da compilação(no AppVeyor).  
 
-Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitHub, solicitando o merge da branch usada com o seu respectivo destino. Tal merge deve ser autorizado pelo admnistrador do sistema, e só é possível se a branch de funcionalidade estiver com um estado de build completed no AppVeyor.
+Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitHub, solicitando o merge da branch usada com o seu respectivo destino. Tal merge deve ser autorizado pelo admnistrador do sistema, e só é possível se a branch de funcionalidade estiver com um estado de build **completed** no AppVeyor.
 
 ![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/2xi5kDG.png)
 
