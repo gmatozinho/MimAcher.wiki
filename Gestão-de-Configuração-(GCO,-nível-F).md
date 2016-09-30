@@ -151,7 +151,7 @@ A essência é que o trabalho dos membros da equipe (no ramo _development_) pode
 
 ### Utilidade
  
-O "grande figura" que acabou por ser extremamente útil em nossos projetos. É um [Modelo de branching](http://nvie.com/files/Git-branching-model.pdf) elegante que é fácil de compreender e permite que os membros da equipe desenvolver um entendimento comum dos processos de ramificação e lançamento.
+Um [modelo de branching](http://nvie.com/files/Git-branching-model.pdf) elegante que é fácil de compreender, permite que os membros da equipe desenvolvam um entendimento comum dos processos de ramificação e lançamento.
 
 ##Resumo
 
