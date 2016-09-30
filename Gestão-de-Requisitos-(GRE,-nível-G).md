@@ -1,4 +1,4 @@
-#Apresentação das necessidades do projeto (AP 3.1, RAP 15, 16)
+#Apresentação das necessidades do projeto
 
 ##MPS.Br
 A gestão de requisitos (GRE, na MPS.BR) do projeto MimAcher implementa os resultados de atributo de processo 15 ( Um processo padrão é descrito, incluindo diretrizes para sua adaptação), 16 (A sequência e interação do processo padrão com outros processos são determinadas), 17 (Os papéis e competências requeridos para executar o processo são identificados como parte do processo padrão) e 18 (A infra-estrutura e o ambiente de trabalho requeridos para executar o processo são identificados como parte do processo padrão).  
@@ -21,7 +21,10 @@ Devem ser gerados relatórios que estabeleçam perfis para os alunos cadastrados
 ###NAC
 O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus Serra, que visa promover a arte e cultura regionais no IFES. Para tal, o NAC promove diversos eventos, como a Festa Cultural que ocorre semestralmente e trás eventos como apresentações de Ballet e feiras de comidas típicas brasileiras.
 
-#Especificação dos requisitos (AP 2.2, RAP 11, 12)
+#Especificação dos requisitos
+
+As especificações são resultado da implementação dos RAP's 11 (Os requisitos dos produtos de trabalho do processo são identificados), 12 (Requisitos para documentação e controle dos produtos de trabalho são estabelecidos), 13 (Os produtos de trabalho são colocados em níveis apropriados de controle) e 14 (Os produtos de trabalho são avaliados objetivamente com relação aos padrões, procedimentos e requisitos aplicáveis e são tratadas as não conformidades).
+
 ###Requisitos Funcionais
 [[http://i.imgur.com/xq51mic.png]]
 
