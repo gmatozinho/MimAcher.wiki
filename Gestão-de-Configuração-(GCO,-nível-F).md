@@ -2,7 +2,9 @@
 
 ##Introdução
 
-Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas. E a Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades, que estão melhores detalhadas em [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf) e [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
+Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.  
+Como vamos seguir as normas da MPS.BR, a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados).  
+ A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades, que estão melhores detalhadas em [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf) e [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
 
 _Controle de mudanças (Change Management)_: monitorar as  mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto;
 
@@ -178,5 +180,7 @@ Integrado ao GitHub usamos a ferramenta de integração continua voltada para si
 
 Para comunicação da equipe utilizamos o Slack um sistema de mensagens que está integrado ao AppVeyor da solução, sendo assim, atualizações no repositório que gerem build, como commit, merge e pull request, geram uma mensagem de notificação que é enviada a todos os componentes da equipe, informando o status (completed ou failed) e também qual alteração foi feita.
 
-Utilizamos também o WhatsApp para comunicação e uma pasta compartilhada no dropbox para informações complementares
+Utilizamos também o WhatsApp para comunicação e uma pasta compartilhada no dropbox para informações complementares.  
+
+Com o lançamento da aba Projects do GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos
 
