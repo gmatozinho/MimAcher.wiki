@@ -19,7 +19,7 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  2.1. 4. 3. [Ramos de apoio](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-apoio)   
  2.1. 4. 3. 1. [Ramos de Funcionalidade](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-funcionalidade)  
  2.1. 4. 3. 2. [Ramos de Lançamento](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-lan%C3%A7amento)  
- 2.1. 4. 3. 3. [Ramos de correção](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-corre%C3%A7%C3%A3o)  
+ 2.1. 4. 3. 3. [Ramos de Correção](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-corre%C3%A7%C3%A3o)  
  2.1. 4. 4. [Utilidade](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#utilidade)  
  2.1. 5. [Resumo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#resumo)  
  2.2 [Arquitetura (AP 2.1, RAP 8, 10)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#arquitetura-ap-21-rap-8-10)  
