@@ -2,7 +2,7 @@
 
 ##MPS.Br
 A gestão de requisitos (GRE, na MPS.BR) do projeto MimAcher implementa os resultados de atributo de processo 15 ( Um processo padrão é descrito, incluindo diretrizes para sua adaptação), 16 (A sequência e interação do processo padrão com outros processos são determinadas), 17 (Os papéis e competências requeridos para executar o processo são identificados como parte do processo padrão) e 18 (A infra-estrutura e o ambiente de trabalho requeridos para executar o processo são identificados como parte do processo padrão).  
-Tais RAP'S buscam principalmente definir com clareza o processo de execução do sistema, o que este deve fazer, quais são os resultados esperados e a escopo de responsabilidade de cada parte do sistema.  
+Tais RAP's buscam principalmente definir com clareza o processo de execução do sistema, o que este deve fazer, quais são os resultados esperados e a escopo de responsabilidade de cada parte do sistema.  
 
 ##Introdução
 Visto que muitos alunos ingressantes (ou até mesmo veteranos) possuem problemas para encontrar pessoas com gostos em comum e pessoas com quem possam compartilhar conhecimento, seja aprendendo ou ensinando algo, enxergamos a possibilidade de desenvolver um aplicativo mobile, onde podemos obter informações sobre gostos dos alunos e coisas que eles gostariam de ensinar e/ou aprender, permitindo assim que possamos sugerir pessoas com base nas necessidades, ou seja, pessoas com gosto em comum, pessoas que possam lhe ensinar algo ou até mesmo pessoas as quais você possa ensinar algo, facilitando assim o compartilhamento de conhecimento entre alunos e permitindo que você encontre pessoas com objetivos semelhantes aos seus.  
