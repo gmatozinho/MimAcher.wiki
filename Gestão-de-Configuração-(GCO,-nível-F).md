@@ -176,11 +176,11 @@ Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitH
 
 Como ferramentas utilizamos um repositório no GitHub, para que todos os membros da equipe tenham acesso ao código, e também para mantermos um controle de versionamento.  
 
-Integrado ao GitHub usamos a ferramenta de integração continua voltada para sistemas Microsoft conhecida como AppVeyor. A escolha deste sistema se deu devido a problemas com o travis, pois para a build do projeto havia a necessidade de componentes específicos de um sistema microsoft, logo para evitar problemas utilizamos uma ferramenta voltada a este sistema.  
+Integrado ao GitHub usamos a ferramenta de integração continua voltada para sistemas Microsoft conhecida como AppVeyor. A escolha deste sistema se deu devido a problemas com o travis, pois para a build do projeto havia a necessidade de componentes específicos de um sistema microsoft, logo para evitar problemas utilizamos uma ferramenta voltada a este sistema. Esta ferramenta implementa ao nosso projeto a RAP 10 (O processo planejado para o projeto é executado).  
 
-Para comunicação da equipe utilizamos o Slack um sistema de mensagens que está integrado ao AppVeyor da solução, sendo assim, atualizações no repositório que gerem build, como commit, merge e pull request, geram uma mensagem de notificação que é enviada a todos os componentes da equipe, informando o status (completed ou failed) e também qual alteração foi feita.
+A RAP 8 estabelece que "A comunicação entre as partes interessadas no processo é planejada eexecutada de forma a garantir o seu envolvimento". Logo, para comunicação da equipe utilizamos o Slack um sistema de mensagens que está integrado ao AppVeyor da solução, sendo assim, atualizações no repositório que gerem build, como commit, merge e pull request, geram uma mensagem de notificação que é enviada a todos os componentes da equipe, informando o status (completed ou failed) e também qual alteração foi feita.
 
 Utilizamos também o WhatsApp para comunicação e uma pasta compartilhada no dropbox para informações complementares.  
 
-Com o lançamento da aba Projects do GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos
+Com o lançamento da aba Projects do GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.  
 
