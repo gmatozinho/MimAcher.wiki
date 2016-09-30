@@ -3,8 +3,10 @@
 ##Introdução
 
 Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.  
-Como vamos seguir as normas da MPS.BR, a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados).  
- A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades, que estão melhores detalhadas em [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf) e [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
+
+Como vamos seguir as normas da [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf), a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados). 
+ 
+A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades, que estão melhores detalhadas em [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf) e [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
 
 _Controle de mudanças (Change Management)_: monitorar as  mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto;
 
