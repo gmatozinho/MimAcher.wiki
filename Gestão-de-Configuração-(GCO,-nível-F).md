@@ -184,5 +184,7 @@ A RAP 8 estabelece que "A comunicação entre as partes interessadas no processo
 
 Utilizamos também o WhatsApp para comunicação e uma pasta compartilhada no dropbox para informações complementares.  
 
-Com o lançamento da aba Projects do GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.  
+Com o lançamento da aba _Projects_ no GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.
+
+Aliado a esta ferramenta de _Projects _, usamos os issues (problemas), já que de certa forma nossos cards são problemas que devemos resolver, aliados a este issues usamos as _labels_ (etiquetas), para registrar a qual domínio ele pertence e também utilizamos as _milestones_ (marcos), que seriam os nossos objetivos. O legal destes milestones, é que podemos vincular issues neles e a medida que vamos setando o issue como closed, que indica que o problema foi resolvido, a porcentagem de conclusão do milestone aumenta, o que indica que estamos mais próximos do nosso objetivo.
 
