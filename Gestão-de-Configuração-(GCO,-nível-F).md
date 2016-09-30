@@ -135,7 +135,7 @@ O momento chave para ramificar um novo ramo de lançamento a partir de _developm
 
 É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita no início do ramo de lançamento e é realizado pelas regras do projeto no número da versão de colisão.
 
-####Ramos de correção  
+####Ramos de Correção  
 Podem se ramificam a partir de:  
 _master_  
 Devem mesclar de volta para:  
