@@ -107,7 +107,7 @@ ramos de correção
 
 Cada um desses ramos têm um propósito específico e estão vinculados a regras estritas sobre de quais branchs eles podem se originar e quais branchs devem ser os seus destinos de mesclagem. De nenhuma maneira estes ramos são "especiais" do ponto de vista técnico. Os tipos de branchs são classificados pela forma como usa-los. Eles normalmente seguem o plano de curso do branchs mais velhos do Git. 
 
-**Ramos de Funcionalidade** 
+####Ramos de Funcionalidade
 
 Podem se ramificar a partir de:  
 _development_  
@@ -120,7 +120,7 @@ Ramos de funcionalidade (ou às vezes chamados de ramos tópico) são usados par
 
 ![features_branchs](http://nvie.com/img/fb@2x.png)
 
-**Ramos de Lançamento**
+####Ramos de Lançamento
 
 Podem se ramificar a partir de:  
 _development_  
@@ -135,7 +135,7 @@ O momento chave para ramificar um novo ramo de lançamento a partir de _developm
 
 É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita no início do ramo de lançamento e é realizado pelas regras do projeto no número da versão de colisão.
 
-**Ramos de correção**  
+####Ramos de correção  
 Podem se ramificam a partir de:  
 _master_  
 Devem mesclar de volta para:  
