@@ -22,13 +22,13 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  2.1. 4. 3. 3. [Ramos de Correção](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-corre%C3%A7%C3%A3o)  
  2.1. 4. 4. [Utilidade](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#utilidade)  
  2.1. 5. [Resumo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#resumo)  
- 2.2 [Arquitetura (AP 2.1, RAP 8, 10)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#arquitetura-ap-21-rap-8-10)  
+ 2.2. [Arquitetura (AP 2.1, RAP 8, 10)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#arquitetura-ap-21-rap-8-10)  
 3. [Gestão de Requisitos (GRE, nível G)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G))  
- 3.1 [Apresentação das necessidades do projeto (AP 3.1, RAP 15, 16)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#apresenta%C3%A7%C3%A3o-das-necessidades-do-projeto-ap-31-rap-15-16)    
+ 3.1. [Apresentação das necessidades do projeto (AP 3.1, RAP 15, 16)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#apresenta%C3%A7%C3%A3o-das-necessidades-do-projeto-ap-31-rap-15-16)    
  3.1. 1. [Introdução](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#introdu%C3%A7%C3%A3o)  
  3.1. 2. [Mini mundo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#mini-mundo)  
  3.1. 3. [NAC](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#nac)  
- 3.2 [Especificação dos requisitos (AP 2.2, RAP 11, 12)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#especifica%C3%A7%C3%A3o-dos-requisitos-ap-22-rap-11-12)  
+ 3.2. [Especificação dos requisitos (AP 2.2, RAP 11, 12)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#especifica%C3%A7%C3%A3o-dos-requisitos-ap-22-rap-11-12)  
  3.2. 1. [Requisitos Funcionais](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#requisitos-funcionais)  
  3.2. 2. [Regras de Negócio](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#regras-de-neg%C3%B3cio)  
  3.2. 3. [Requisitos Não Funcionais](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#requisitos-n%C3%A3o-funcionais)  
@@ -36,8 +36,17 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  3.3. 1. [Diagrama de Classe](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#diagrama-de-classe)  
  3.3. 2. [Diagramas de Casos de uso](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#diagramas-de-casos-de-uso)  
  3.4. [Rastreabilidade de requisitos](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#rastreabilidade-de-requisitos)  
-4. 
-
-  
+4. [Projeto Detalhado](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado)  
+ 4.1. [Diagramas para exemplificar a solução](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagramas-para-exemplificar-a-solu%C3%A7%C3%A3o)  
+ 4.1. 1. [Diagrama de Projeto](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagrama-de-projeto)  
+ 4.1. 2. [Diagrama 1 - Aluno com Perfil cadastrado](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagrama-1---aluno-com-perfil-cadastrado)  
+ 4.1. 3. [Diagrama 2 - Aluno sem Perfil cadastrado](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagrama-2---aluno-sem-perfil-cadastrado)  
+ 4.1. 4. [Diagrama 3 - NAC cadastrado](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagrama-3---nac-cadastrado)  
+ 4.1. 5. [Diagrama 4 - Combinações de Alunos](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagrama-4---combina%C3%A7%C3%B5es-de-alunos)  
+ 4.2. [Definição da arquitetura de software](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#defini%C3%A7%C3%A3o-da-arquitetura-de-software)    
+ 4.3. [Descrição das tecnologias utilizadas](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#descri%C3%A7%C3%A3o-das-tecnologias-utilizadas)  
+ 4.4. [Telas do sistema](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#telas-do-sistema)  
+ 4.5. [Modelo do banco de dados](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#modelo-do-banco-de-dados)  
+5. [Value Proposition](https://github.com/gmatozinho/MimAcher/wiki/Value-Proposition)   
 
 
