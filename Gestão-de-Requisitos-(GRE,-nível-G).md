@@ -36,7 +36,7 @@ As especificações são resultado da implementação dos RAP's 11 (Os requisito
 
 #Diagramas para exemplificar o domínio
 ##Diagrama de Classe
-[[http://i.imgur.com/eibmpQf.png]]
+![diagrama de classe](http://i.imgur.com/dGpvexh.gif)
 
 Temos as seguintes classes:  
 * Participante: representa um usuário final do sistema, que procura obter matchs com gostos parecidos;
