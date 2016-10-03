@@ -47,7 +47,20 @@ Temos as seguintes classes:
 
 ##Diagramas de Casos de uso
 ###Aluno
-[[http://i.imgur.com/EOpk7GO.png|alt=usecasealuno]]
+####Login
+![Login](http://i.imgur.com/3pUrAIQ.jpg)
+
+####Fazer Cadastro
+![Fazer Cadastro](http://i.imgur.com/mbUpykr.jpg)
+
+####Definir Interesses
+![Definir Interesses](http://i.imgur.com/swKa9la.jpg)
+
+####Checar Combinações
+![Checar Combinações](http://i.imgur.com/xQW9OGd.jpg)
+
+####Editar Perfil
+![Editar Perfil](http://i.imgur.com/y93DCRD.jpg)
 
 ###Nac
 [[http://i.imgur.com/rPJ8dSS.png|alt=usecasenac]]
