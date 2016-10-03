@@ -1,6 +1,6 @@
 #Diagramas para exemplificar a solução
 ## Diagrama de Projeto
-[[http://i.imgur.com/o6EnHjJ.png]]
+![Diagrama de projeto](http://i.imgur.com/sEezYNG.jpg)
 
 À nível de projeto, surgem mais algumas classes no nosso sistema:
 
@@ -14,17 +14,21 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * No sistema mobile, os participantes se associam à campus. Na implementação, como temos uma relação de 1:1 entre NAC e Campus, estas duas entidades são reunidas numa única tabela. Logo, as informações do NAC acabam sendo levadas conjuntamente para o sistema mobile. 
 
 
-## Diagrama 1 - Aluno com Perfil cadastrado
-[[http://i.imgur.com/isu9EBo.png]]
+## Diagrama 1 - Participante com Perfil cadastrado
+![aluno_c/perfil](http://i.imgur.com/27THBN9.jpg)
 
-## Diagrama 2 - Aluno sem Perfil cadastrado
-[[http://i.imgur.com/DMSr3wU.png]]
+## Diagrama 2 - Participante sem Perfil cadastrado e desativado
+![aluno_s/perfil](http://i.imgur.com/DdqT41r.jpg)
 
 ## Diagrama 3 - NAC cadastrado
-[[http://i.imgur.com/DwnBhYa.png]]
+![nac_cadastrado](http://i.imgur.com/5eTBn7Y.jpg)
 
 ## Diagrama 4 - Combinações de Alunos
-[[http://i.imgur.com/yYctv8f.png]]
+![match](http://i.imgur.com/sS4mgkg.jpg)
+
+## Diagrama 5 - Relação de NACs
+![relação_nacs](http://i.imgur.com/MoDxd51.jpg)
+
 
 #Definição da arquitetura de software
 
