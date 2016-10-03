@@ -37,7 +37,7 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * [_Slack_](https://slack.com/) - é um sistema de notificação que utilizamos em conjunto com uma ferramenta de CI para obtermos notificações sobre builds do projeto.  
 * [_SQL Server Express 2012_](https://www.microsoft.com/pt-br/download/details.aspx?id=29062) - é um sistema de Bancos de Dados gratuito, ideal para utilização em aplicações pequenas com até 10GB de armazenamento.
 * [_Entity Framework_](https://www.asp.net/entity-framework) - é um framework de mapeamento Objeto-relacional de código aberto que visa facilitar o trabalho com Bancos de dados em serviços que se utilizam do paradigma orientado a objetos.
-* [_Astah_](http://astah.net/download) - programa utilizado para elaborar os diagramas utilizados no projeto.
+* [_Astah_](http://astah.net/download) - Astah é uma ferramenta de design de software livre que suporta diagramas UML.
 
 #Telas do sistema
 ###Tela Inicial
