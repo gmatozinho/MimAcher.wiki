@@ -30,8 +30,18 @@ TDD ou Test Driven Development é um processo de escrita e execução de testes,
 BDD ou Behavior Driver Development é um conjunto de práticas para escrever testes bons. Deve ser utilizado em conjunto com TDD e métodos de teste unitário.  
 Em BDD, ao invés de testarmos a implementação, nós focamos nossos testes no comportamento do código. Ou seja, ao invés de pensarmos na implementação, nós pensamos no cenário e contexto do sistema, e testamos se as funções atendem ao que é esperado desse cenário.  
 
-#Ferramentas  
+##Ferramentas  
 No nosso sistema, nós utilizamos as seguintes ferramentas para escrever os testes:  
 * Specflow: adapta o Cucumber do java para o C#. Este framework permite que nós escrevamos cenários de acordo com a metodologia BDD, e auxilia na criação e implementação de funções que implementem os testes nessa paradigma
 * NUnit: é um framework de testes unitários para a plataforma .NET. Os cenários do Specflow geram testes unitários que são implementados utilizando este framework
 * Xamarin.UITest: é um framework automatizado de teste baseado no Calabash, que visa auxiliar na implementação de testes para aplicativos Android e iOS
+
+##Nossos cenários
+###Testes de validação de entradas
+Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer dado que nos seja fornecido. Esse cenário testa se as funções que validam as entradas de dados funcionam da forma correta.
+![](http://i.imgur.com/V9IhdEs.png)
+
+###Testes de conversão entre tipos para comunicação entre activities
+Por termos um aplicativo Android, precisamos fazer comunicação entre as diversas activities constantemente. Para isso, é utilizado uma classe do Android chamada Bundle.  
+No nosso caso, nós precisamos transmitir os dados de um participante entre as activities, então fizemos funções de conversão entre as classes Participante e Bundle. Esse cenário testa exatamente essas funções.
+![](http://i.imgur.com/WpSVmjP.png)
