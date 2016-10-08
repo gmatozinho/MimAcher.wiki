@@ -43,10 +43,10 @@ As especificações são resultado da implementação dos RAP's 11 (Os requisito
 
 Temos as seguintes classes:  
 * Participante: representa um usuário final do sistema, que procura obter matchs com gostos parecidos;
-* Competencia: representa uma área de interesse de um ou mais participantes. A relação entre o participante e tal competência pode ser de querer aprender ou de querer ensinar;
-* Gosto: representa uma área de interesse de um ou mais participantes, na qual o participante tem interesse em conversar com outras pessoas que possuem interesse nessa mesma área;
+* Item: representa uma área de interesse de um ou mais participantes. A relação entre o participante e tal competência pode ser de querer aprender, querer ensinar ou hobbie;
 * Campus: representa um campus do IFES. Cada participante está ligado a um campus específico, e cada campus possui um Núcleo de Arte e Cultura específico associado.
-* NAC: representa o Núcleo de Arte e Cultura de um campus.  
+* NAC: representa o Núcleo de Arte e Cultura de um campus.
+* AreaAtuacao: representa as áreas de atuação de um NAC. Por exemplo, o NAC da Serra atua nas rodas de conversa e festas culturais.  
 
 ##Diagramas de Casos de uso
 ###Aluno
