@@ -36,7 +36,8 @@ No nosso sistema, nós utilizamos as seguintes ferramentas para escrever os test
 * NUnit: é um framework de testes unitários para a plataforma .NET. Os cenários do Specflow geram testes unitários que são implementados utilizando este framework
 * Xamarin.UITest: é um framework automatizado de teste baseado no Calabash, que visa auxiliar na implementação de testes para aplicativos Android e iOS
 
-##Nossos cenários
+##Principais cenários de teste
+Vamos fazer aqui a descrição dos principais cenários de teste do nosso sistema. Os cenários serão apresentados de acordo com a linguagem Gherkin, utilizada pelo Cucumber e Specflow
 ###Testes de validação de entradas
 Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer dado que nos seja fornecido. Esse cenário testa se as funções que validam as entradas de dados funcionam da forma correta.  
 
