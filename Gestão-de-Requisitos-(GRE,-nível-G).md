@@ -62,7 +62,16 @@ Temos as seguintes classes:
 ![Editar Perfil](http://i.imgur.com/y93DCRD.jpg)
 
 ###Nac
-[[http://i.imgur.com/rPJ8dSS.png|alt=usecasenac]]
+####Login
+![Fazer login](http://i.imgur.com/U7n5jo2.png)
+
+####Gerar perfil de participantes
+![Gerar perfil](http://i.imgur.com/Gc23WIR.png)
+
+####Gerar relatorio de localidade dos participantes
+![Gerar relatorio localidade](http://i.imgur.com/HlAs2aN.png)
+
+O cadastro de NAC's será feito exclusivamente pelo admnistrador do sistema
 
 #Rastreabilidade de requisitos
 ![requisito_matriz](http://i.imgur.com/VTbzPQT.jpg)
