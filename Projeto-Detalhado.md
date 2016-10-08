@@ -1,11 +1,10 @@
 #Diagramas para exemplificar a solução
 ## Diagrama de Projeto
-![Diagrama de projeto](http://i.imgur.com/sEezYNG.jpg)
+![Diagrama de projeto](http://i.imgur.com/Qu7K1RS.png)
 
 À nível de projeto, surgem mais algumas classes no nosso sistema:
 
 * Usuário: é uma classe abstrata que define que um objeto possui a capacidade de fazer login no sistema;
-* TipoParticipante: apesar de não haver distinção entre os usuários do sistema mobile, na hora de gerar relatórios é interessante para o NAC ter a capacidade de filtrar os gostos e interesse por tipo de usuário (professores e alunos são os dois tipos iniciais aceitos). Então, fizemos essa diferenciação da forma mais simples: utilizando um enumerate. Isso facilita tanto a utilização quanto a possível adição futura de novos tipos de usuário;
 * Imagem: tomamos a decisão de projeto de separar a imagem de cada usuário em uma tabela separada, por motivos de clareza e facilidade de uso.
 
 Apesar da exclusividade de acesso de cada sistema (participantes só acessam mobile, NAC's só acessam web), o diagrama de projeto não se altera:
@@ -15,19 +14,19 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 
 
 ## Diagrama 1 - Participante com Perfil cadastrado
-![aluno_c/perfil](http://i.imgur.com/27THBN9.jpg)
+![aluno_c/perfil](http://i.imgur.com/Dyi0xS3.png)
 
 ## Diagrama 2 - Participante sem Perfil cadastrado e desativado
-![aluno_s/perfil](http://i.imgur.com/DdqT41r.jpg)
+![aluno_s/perfil](http://i.imgur.com/D0An7Jb.png)
 
 ## Diagrama 3 - NAC cadastrado
-![nac_cadastrado](http://i.imgur.com/5eTBn7Y.jpg)
+![nac_cadastrado](http://i.imgur.com/mSoAMuQ.png)
 
 ## Diagrama 4 - Combinações de Alunos
-![match](http://i.imgur.com/sS4mgkg.jpg)
+![match](http://i.imgur.com/CgrGlig.png)
 
 ## Diagrama 5 - Relação de NACs
-![relação_nacs](http://i.imgur.com/MoDxd51.jpg)
+![relação_nacs](http://i.imgur.com/aqXYDqL.png)
 
 
 #Definição da arquitetura de software
