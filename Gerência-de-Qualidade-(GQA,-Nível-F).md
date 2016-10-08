@@ -38,10 +38,10 @@ No nosso sistema, nós utilizamos as seguintes ferramentas para escrever os test
 
 ##Nossos cenários
 ###Testes de validação de entradas
-Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer dado que nos seja fornecido. Esse cenário testa se as funções que validam as entradas de dados funcionam da forma correta.
+Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer dado que nos seja fornecido. Esse cenário testa se as funções que validam as entradas de dados funcionam da forma correta.  
 ![](http://i.imgur.com/V9IhdEs.png)
 
 ###Testes de conversão entre tipos para comunicação entre activities
 Por termos um aplicativo Android, precisamos fazer comunicação entre as diversas activities constantemente. Para isso, é utilizado uma classe do Android chamada Bundle.  
-No nosso caso, nós precisamos transmitir os dados de um participante entre as activities, então fizemos funções de conversão entre as classes Participante e Bundle. Esse cenário testa exatamente essas funções.
+No nosso caso, nós precisamos transmitir os dados de um participante entre as activities, então fizemos funções de conversão entre as classes Participante e Bundle. Esse cenário testa exatamente essas funções.  
 ![](http://i.imgur.com/WpSVmjP.png)
