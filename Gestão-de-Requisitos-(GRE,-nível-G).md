@@ -66,10 +66,10 @@ Temos as seguintes classes:
 ![Fazer login](http://i.imgur.com/U7n5jo2.png)
 
 ####Gerar perfil de participantes
-![Gerar perfil](http://i.imgur.com/Gc23WIR.png)
+![Gerar perfil](http://i.imgur.com/tU9Z6pb.png)
 
 ####Gerar relatorio de localidade dos participantes
-![Gerar relatorio localidade](http://i.imgur.com/HlAs2aN.png)
+![Gerar relatorio localidade](http://i.imgur.com/PHTmuXm.png)
 
 O cadastro de NAC's será feito exclusivamente pelo admnistrador do sistema
 
