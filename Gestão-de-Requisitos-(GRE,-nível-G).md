@@ -35,7 +35,7 @@ As especificações são resultado da implementação dos RAP's 11 (Os requisito
 ![n_funcionais](http://i.imgur.com/M75kYqo.jpg)
 #Diagramas para exemplificar o domínio
 ##Diagrama de Classe
-![diagrama de classe](http://i.imgur.com/dGpvexh.gif)
+![diagrama de classe](http://i.imgur.com/1grgBpM.png)
 
 Temos as seguintes classes:  
 * Participante: representa um usuário final do sistema, que procura obter matchs com gostos parecidos;
@@ -47,19 +47,19 @@ Temos as seguintes classes:
 ##Diagramas de Casos de uso
 ###Aluno
 ####Login
-![Login](http://i.imgur.com/3pUrAIQ.jpg)
+![Login](http://i.imgur.com/zvXHE42.png)
 
 ####Fazer Cadastro
-![Fazer Cadastro](http://i.imgur.com/mbUpykr.jpg)
+![Fazer Cadastro](http://i.imgur.com/GmcWW54.png)
 
 ####Definir Interesses
-![Definir Interesses](http://i.imgur.com/swKa9la.jpg)
+![Definir Interesses](http://i.imgur.com/NIvTL03.png)
 
 ####Checar Combinações
-![Checar Combinações](http://i.imgur.com/xQW9OGd.jpg)
+![Checar Combinações](http://i.imgur.com/wq9vL5U.png)
 
 ####Editar Perfil
-![Editar Perfil](http://i.imgur.com/y93DCRD.jpg)
+![Editar Perfil](http://i.imgur.com/3tonjol.png)
 
 ###Nac
 ####Login
