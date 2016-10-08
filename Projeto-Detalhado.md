@@ -1,5 +1,6 @@
-#Diagramas para exemplificar a solução
-## Diagrama de Projeto
+#Definição da arquitetura de software  
+##Diagramas para exemplificar a solução  
+### Diagrama de Projeto de Domínio 
 ![Diagrama de projeto](http://i.imgur.com/Qu7K1RS.png)
 
 À nível de projeto, surgem mais algumas classes no nosso sistema:
@@ -13,23 +14,20 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * No sistema mobile, os participantes se associam à campus. Na implementação, como temos uma relação de 1:1 entre NAC e Campus, estas duas entidades são reunidas numa única tabela. Logo, as informações do NAC acabam sendo levadas conjuntamente para o sistema mobile. 
 
 
-## Diagrama 1 - Participante com Perfil cadastrado
+### Diagrama 1 - Participante com Perfil cadastrado
 ![aluno_c/perfil](http://i.imgur.com/Dyi0xS3.png)
 
-## Diagrama 2 - Participante sem Perfil cadastrado e desativado
+### Diagrama 2 - Participante sem Perfil cadastrado e desativado
 ![aluno_s/perfil](http://i.imgur.com/D0An7Jb.png)
 
-## Diagrama 3 - NAC cadastrado
+### Diagrama 3 - NAC cadastrado
 ![nac_cadastrado](http://i.imgur.com/mSoAMuQ.png)
 
 ## Diagrama 4 - Combinações de Alunos
 ![match](http://i.imgur.com/CgrGlig.png)
 
-## Diagrama 5 - Relação de NACs
+### Diagrama 5 - Relação de NACs
 ![relação_nacs](http://i.imgur.com/aqXYDqL.png)
-
-
-#Definição da arquitetura de software
 
 #Descrição das tecnologias utilizadas
 * [_Visual Studio 2015_](https://www.visualstudio.com/pt-br/vs/community/)  - é um ambiente de desenvolvimento Microsoft, que trabalha muito bem em .NET e oferece suporte a diversos frameworks.  
