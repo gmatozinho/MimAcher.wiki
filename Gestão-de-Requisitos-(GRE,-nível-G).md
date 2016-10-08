@@ -30,13 +30,14 @@ O Núcleo de Arte e Cultura (NAC) é uma organização presente no IFES - Campus
 As especificações são resultado da implementação dos RAP's 11 (Os requisitos dos produtos de trabalho do processo são identificados), 12 (Requisitos para documentação e controle dos produtos de trabalho são estabelecidos), 13 (Os produtos de trabalho são colocados em níveis apropriados de controle) e 14 (Os produtos de trabalho são avaliados objetivamente com relação aos padrões, procedimentos e requisitos aplicáveis e são tratadas as não conformidades).
 
 ###Requisitos Funcionais
-![funcionais](http://i.imgur.com/6IcEeAo.jpg)
+![funcionais](http://i.imgur.com/Z8iLRid.png)
 
 ###Regras de Negócio
-![negocio](http://i.imgur.com/W37OL5B.jpg)
+![negocio](http://i.imgur.com/ic17ukE.png)
 
 ###Requisitos Não Funcionais
-![n_funcionais](http://i.imgur.com/M75kYqo.jpg)
+![n_funcionais](http://i.imgur.com/MztB2wk.png)
+
 #Diagramas para exemplificar o domínio
 ##Diagrama de Classe
 ![diagrama de classe](http://i.imgur.com/1grgBpM.png)
