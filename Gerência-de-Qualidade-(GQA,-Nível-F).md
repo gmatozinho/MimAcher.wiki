@@ -43,12 +43,6 @@ Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer da
 
 ![](http://i.imgur.com/V9IhdEs.png)
 
-###Testes de conversão entre tipos para comunicação entre activities
-Por termos um aplicativo Android, precisamos fazer comunicação entre as diversas activities constantemente. Para isso, é utilizado uma classe do Android chamada Bundle.  
-No nosso caso, nós precisamos transmitir os dados de um participante entre as activities, então fizemos funções de conversão entre as classes Participante e Bundle. Esse cenário testa exatamente essas funções.  
-
-![](http://i.imgur.com/WpSVmjP.png)
-
 ### Testes de comunicação com o Banco de Dados
 Nosso aplicativo guarda os dados em um banco de dados, disponível via WebService. Logo, é preciso testar se as funções de comunicação estão gerando o resultado esperado no banco de dados, garantindo assim a integridade dos dados e execução do propósito correto do sistema, já que os matchs são feitos através de comandos SQL no banco.  
 
