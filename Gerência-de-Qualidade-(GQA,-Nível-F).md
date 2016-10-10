@@ -22,7 +22,7 @@ TDD ou Test Driven Development é um processo de escrita e execução de testes,
 * Primeiro escreva o teste
 * Execute todos os testes. O teste recém escrito deve falhar. Se este não falhar, ele não está testando a coisa certa
 * Escreva um código mínimo que faça o teste passar
-* Execute os testes novamento. O novo teste deve passar
+* Execute os testes novamente. O novo teste deve passar
 * Escreva o teste na sua forma final
 * Repita  
 
@@ -32,12 +32,12 @@ Em BDD, ao invés de testarmos a implementação, nós focamos nossos testes no 
 
 ##Ferramentas  
 No nosso sistema, nós utilizamos as seguintes ferramentas para escrever os testes:  
-* Specflow: adapta o Cucumber do java para o C#. Este framework permite que nós escrevamos cenários de acordo com a metodologia BDD, e auxilia na criação e implementação de funções que implementem os testes nessa paradigma
-* NUnit: é um framework de testes unitários para a plataforma .NET. Os cenários do Specflow geram testes unitários que são implementados utilizando este framework
-* Xamarin.UITest: é um framework automatizado de teste baseado no Calabash, que visa auxiliar na implementação de testes para aplicativos Android e iOS
+* _[Specflow](http://www.specflow.org/)_: adapta o Cucumber do java para o C#. Este framework permite que nós escrevamos cenários de acordo com a metodologia BDD, e auxilia na criação e implementação de funções que implementem os testes nessa paradigma.
+* _[NUnit](http://www.nunit.org/)_: é um framework de testes unitários para a plataforma .NET. Os cenários do Specflow geram testes unitários que são implementados utilizando este framework.
+* [Xamarin.UITest](https://developer.xamarin.com/guides/testcloud/uitest/): é um framework automatizado de teste baseado no Calabash, que visa auxiliar na implementação de testes para aplicativos Android e iOS.
 
 ##Principais cenários de teste
-Vamos fazer aqui a descrição dos principais cenários de teste do nosso sistema. Os cenários serão apresentados de acordo com a linguagem Gherkin, utilizada pelo Cucumber e Specflow
+Vamos fazer aqui a descrição dos principais cenários de teste do nosso sistema. Os cenários serão apresentados de acordo com a linguagem Gherkin, utilizada pelo Cucumber e Specflow.
 ###Testes de validação de entradas
 Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer dado que nos seja fornecido. Esse cenário testa se as funções que validam as entradas de dados funcionam da forma correta.  
 
