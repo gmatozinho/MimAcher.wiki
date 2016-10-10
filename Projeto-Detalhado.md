@@ -13,6 +13,9 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * No sistema web, os NAC's buscam informações sobre os participantes, logo estes estão presentes;
 * No sistema mobile, os participantes se associam à campus. Na implementação, como temos uma relação de 1:1 entre NAC e Campus, estas duas entidades são reunidas numa única tabela. Logo, as informações do NAC acabam sendo levadas conjuntamente para o sistema mobile. 
 
+###Diagrama de Visão
+
+[[http://i.imgur.com/AHSZtU3.png]]
 
 ### Diagrama 1 - Participante com Perfil cadastrado
 ![aluno_c/perfil](http://i.imgur.com/Dyi0xS3.png)
