@@ -1,4 +1,4 @@
-#Metodologia (AP 2.1, RAP 2, 3, 4)
+#Metodologia
 
 ##Introdução
 
@@ -173,7 +173,7 @@ Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitH
 
 ![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/2xi5kDG.png)
 
-#Arquitetura (AP 2.1, RAP 8, 10)
+#Arquitetura 
 
 Como ferramentas utilizamos um repositório no GitHub, para que todos os membros da equipe tenham acesso ao código, e também para mantermos um controle de versionamento.  
 
