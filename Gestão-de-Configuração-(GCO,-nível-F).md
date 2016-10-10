@@ -2,12 +2,11 @@
 
 ##Introdução
 
-Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.  
+Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.(Paulo,2016) 
 
-Como vamos seguir as normas da [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf), a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados). 
+Como vamos seguir as normas da [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf), a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados).(Somerville,2011) 
  
-A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades, que estão melhores detalhadas em [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf) e [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
-
+A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.
 _Controle de mudanças (Change Management)_: monitorar as  mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto;
 
 _Controle de versão (Version Management)_: monitorar as mudanças dos componentes do software e assegurar que essas não interfiram no funcionamento de outros componentes;
@@ -18,13 +17,13 @@ _Gestão de Releases (Release management)_: processo preparar o software para en
 
 ![config_management](https://eus-www.sway-cdn.com/s/uWNbW7DXaAfVcCyf/images/lCcjkpTyPPyrq2?quality=691&allowAnimation=true)
 
-Atualmente para versionar o código e armazenar a codificação dos projetos estamos utilizando o GitHub. E uma política para o gerenciamento dos repositórios é necessária. E é isto que este documento define, uma política de trabalho para desenvolvimento, versionamento e administração dos repositórios utilizando o github. Logo, nesse documento serão tratados assuntos como: que branches criar, quando criar, como interagir entre as branches, qual mesclar e quando, dentre outras coisas.
+Atualmente para versionar o código e armazenar a codificação dos projetos estamos utilizando o GitHub. E uma política para o gerenciamento dos repositórios é necessária. E é isto que este documento define, uma política de trabalho para desenvolvimento, versionamento e administração dos repositórios utilizando o github. Logo, neste documento serão tratados assuntos como: que branches criar, quando criar, como interagir entre as branches, qual mesclar e quando, dentre outras coisas.
 
 Optamos por utilizar o Git pois ele é um sistema relativamente simples e pouco custoso de usar e para códigos open source ele é gratuito. Consideramos o git também uma das melhores ferramentas do modelo, pois ele mudou a forma dos desenvolvedores mesclarem e ramificarem seu código. Que são consideradas uma das peças fundamentais do seu diário de fluxo de trabalho.
 
 Como consequência da sua simplicidade e natureza repetitiva, ramificação e mesclagem já não são algo a temer, e essas ferramentas de controle de versão servem justamente para ajudar na ramificação/mesclagem mais do que qualquer outra coisa, e não para atrapalhar este processo.
 
-Caso não entenda algum dos termos utilizados neste documento, é só procurar os conceitos na sessão glossário, no final do documento. Para entender melhor os conceitos utilizamos como base o material contido em: [Política de Versionamento com o Git - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub#h.vuatyddmwmq1).
+Para entender melhor os conceitos utilizamos como base o material contido em: [Política de Versionamento com o Git - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub#h.vuatyddmwmq1).
 
 ##Sobre o git
 
@@ -62,7 +61,7 @@ Caso não entenda algum dos termos utilizados neste documento, é só procurar o
 
 ###Pull Request
 
-> Esse workflow existe para ser combinado com alguns dos outros já citados. Ele apenas especifíca que novas contribuições podem (ou talvez devam) ser integradas ao projeto usando pull requests. Por exemplo, João criou uma branch, no repositório de seu projeto, para desenvolver uma nova funcionalidade. Ao terminar a funcionalidade, ele criará uma pull request solicitando que as suas mudanças sejam revistas e então integradas ao projeto oficial quando forem aceitas.
+> Esse workflow existe para ser combinado com alguns dos outros já citados. Ele apenas especifica que novas contribuições podem (ou talvez devam) ser integradas ao projeto usando pull requests. Por exemplo, João criou uma branch, no repositório de seu projeto, para desenvolver uma nova funcionalidade. Ao terminar a funcionalidade, ele criará uma pull request solicitando que as suas mudanças sejam revistas e então integradas ao projeto oficial quando forem aceitas.
 
 > As pull request também são um ótimo meio de discutir sobre o código, já que referenciam mudanças específicas no projeto. A equipe pode então discutir a contribuição de João e, se necessário, fazer mudanças ao código. E somente quando tudo estiver correto, a pull request será aceita, sendo feito, então, um merge da branch de João à branch master.
 
@@ -109,7 +108,7 @@ ramos de funcionalidade
 ramos de lançamento
 ramos de correção
 
-Cada um desses ramos têm um propósito específico e estão vinculados a regras estritas sobre de quais branchs eles podem se originar e quais branchs devem ser os seus destinos de mesclagem. De nenhuma maneira estes ramos são "especiais" do ponto de vista técnico. Os tipos de branchs são classificados pela forma como usa-los. Eles normalmente seguem o plano de curso do branchs mais velhos do Git. 
+Cada um desses ramos têm um propósito específico e estão vinculados a regras estritas sobre de quais branchs eles podem se originar e quais branchs devem ser os seus destinos de mesclagem. De nenhuma maneira estes ramos são "especiais" do ponto de vista técnico. Os tipos de branchs são classificados pela forma como usa-los. Eles normalmente seguem o plano de curso dos branchs mais velhos do Git. 
 
 ####Ramos de Funcionalidade
 
@@ -135,16 +134,16 @@ release-*
 
 Ramos de lançamento apoiam a preparação de uma nova versão de produção. Eles permitem pequenas correções de bugs e preparação de meta-dados para um release (número da versão, construir datas, etc.). Ao fazer todo esse trabalho em um ramo de lançamento, o ramo _development_ é liberado para receber recursos para o próximo lançamento.
 
-O momento chave para ramificar um novo ramo de lançamento a partir de _development_ é quando o desenvolvimento quase reflete o estado desejado do para um novo lançamento. Pelo menos todos os recursos que são direcionados para o próximo lançamento devem ser mesclados ao _development_ neste momento. Todos os recursos destinados aos futuros lançamentos devem esperar até depois do lançamento do momento para ser ramificado.
+O momento chave para ramificar um novo ramo de lançamento a partir de _development_ é quando o desenvolvimento quase reflete o estado desejado do para um novo lançamento. Pelo menos todos os recursos que são direcionados para o próximo lançamento devem ser mesclados ao _development_ nesse momento. Todos os recursos destinados aos futuros lançamentos devem esperar até depois do lançamento atual para ser ramificado.
 
 É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita no início do ramo de lançamento e é realizado pelas regras do projeto no número da versão de colisão.
 
 ####Ramos de Correção  
-Podem se ramificam a partir de:  
+Podem se ramificar a partir de:  
 _master_  
 Devem mesclar de volta para:  
-_development_ e _master_  
-Filial convenção de nomenclatura:  
+_development_ e _master_    
+Branch - convenção de nomenclatura:    
 hotfix-*  
 
 ![correção](http://nvie.com/img/hotfix-branches@2x.png)
@@ -161,7 +160,7 @@ Um [modelo de branching](http://nvie.com/files/Git-branching-model.pdf) elegante
 
 Escolhemos adotar esta politica, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Cada membro do projeto estará atuando em alguma branch, que será incorporada ao branch _development_ ao fim do seu desenvolvimento, para ser lançado e incorporado ao master como versão de produção.
  
-Também vamos utilizar Pull Requests para controlar a revisão de cada funcionalidade antes de fazer qualquer integração entre ramos. Em vez de dividir o versionamento em Sprints, vamos dividir em releases, sendo que cada release corresponde a uma entrega do trabalho: 
+Também vamos utilizar Pull Requests para controlar a revisão de cada funcionalidade antes de fazer qualquer integração entre ramos. Nosso versionamento irá acompanhar os releases, sendo que cada release corresponde a uma entrega do trabalho: 
  
 * Entrega 1 -> v1.0
 * Entrega 2 -> v2.0
@@ -186,5 +185,5 @@ Utilizamos também o WhatsApp para comunicação e uma pasta compartilhada no dr
 
 Com o lançamento da aba _Projects_ no GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.
 
-Aliado a esta ferramenta de _Projects_, usamos os issues (problemas), já que de certa forma nossos cards são problemas que devemos resolver, aliados a este issues usamos as _labels_ (etiquetas), para registrar a qual domínio ele pertence e também utilizamos as _milestones_ (marcos), que seriam as nossas etapas. O legal destes milestones, é que podemos vincular issues neles e a medida que vamos setando o issue como closed, que indica que o problema foi resolvido, a porcentagem de conclusão do milestone aumenta, o que indica que estamos mais próximos de completar nossa etapa.
+Aliado a esta ferramenta de _Projects_, usamos os issues (problemas), já que de certa forma nossos cards são problemas que devemos resolver, aliados a este issues usamos as _labels_ (etiquetas), para registrar a qual domínio ele pertence e qual sua prioridade, também utilizamos as _milestones_ (marcos), que seriam as nossas etapas. O legal destes milestones, é que podemos vincular issues neles e a medida que vamos setando o issue como closed, que indica que o problema foi resolvido, a porcentagem de conclusão do milestone aumenta, o que indica que estamos mais próximos de completar nossa etapa.
 
