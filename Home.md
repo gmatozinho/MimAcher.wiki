@@ -61,11 +61,36 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  6.1. [Telas Segunda Entrega](https://github.com/gmatozinho/MimAcher/wiki/Telas---Mobile#telas-segunda-entrega)     
 7. [Value Proposition](https://github.com/gmatozinho/MimAcher/wiki/Value-Proposition)   
 
-Tutoriais Seguidos:
+#Material de Apoio:
+##Interface
+[Getting Started- Xamarin](https://developer.xamarin.com/guides/android/getting_started/)    
+[Style a button](https://developer.xamarin.com/recipes/android/resources/general/style_a_button/)    
+[Tela Login](http://stacktips.com/tutorials/xamarin/android-login-screen-using-xamarin)    
+[Material Theme Xamarin](https://developer.xamarin.com/guides/android/user_interface/material_theme/)    
+[Material Design - Android](https://developer.android.com/training/material/index.html)    
+[Action Bar - Xamarin](https://developer.xamarin.com/guides/android/user_interface/toolbar/part-1-replacing-the-action-bar/)      
+[Action Bar com Menus](http://www.nullskull.com/a/10478358/actionbar-with-menus-in-android-xamarin.aspx)  
+[Implement Action Bar - Examples](https://www.learn2crack.com/2014/06/android-action-bar-example.html)    
+[Material Design - Dicas](https://blog.xamarin.com/add-beautiful-material-design-with-the-android-support-design-library/)  
+[Custom CheckBox](http://stackoverflow.com/questions/20015463/defining-custom-checkbox-in-android)  
+[AppCompactStyles - CheckBox](https://forums.xamarin.com/discussion/48815/app-compact-styles-in-checkbox)  
+[SetLogo - ActionBar](http://respostas.guj.com.br/25785-colocar-imagem-logo-na-actionbar-api-level-10-)  
+[FloatingActionButton](https://components.xamarin.com/gettingstarted/fab/true)  
 
-Referências:
+###Icones e Paleta de Cores
+[Material Icons](https://design.google.com/icons/)    
+[Material Colors](https://material.google.com/style/color.html#)  
+
+##Teste
+[Intro to Xamarin.UItest](https://developer.xamarin.com/guides/testcloud/uitest/intro-to-uitest/)  
+[Getting Started - SpecFlow](http://www.specflow.org/getting-started/)  
+[First Steps - SpecFlow](http://www.specflow.org/guidance/first-steps/)     
+
+##Git
+[Politica Versionamento - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub)  
+
+#Referências:
 
 Paulo - [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf)
-
 Somerville - [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
 
