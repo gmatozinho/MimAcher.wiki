@@ -57,7 +57,7 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  5.2. [Descrição das tecnologias utilizadas](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#descri%C3%A7%C3%A3o-das-tecnologias-utilizadas)  
  5.3. [Telas do sistema](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#telas-do-sistema)  
  5.4. [Modelo do banco de dados](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#modelo-do-banco-de-dados) 
-6. [Telas Mobile](https://github.com/gmatozinho/MimAcher/wiki/Telas---Mobile)
+6. [Telas Mobile](https://github.com/gmatozinho/MimAcher/wiki/Telas---Mobile)  
  6.1. [Telas Segunda Entrega](https://github.com/gmatozinho/MimAcher/wiki/Telas---Mobile#telas-segunda-entrega)     
 7. [Value Proposition](https://github.com/gmatozinho/MimAcher/wiki/Value-Proposition)   
 
