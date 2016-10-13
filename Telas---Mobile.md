@@ -1,5 +1,5 @@
 #Diagrama Visão
 
-![diagrama visao](http://i.imgur.com/caFSJK4.jpg)
+![diagrama visao](http://i.imgur.com/6madjOW.png)
 
 #Telas Segunda Entrega
