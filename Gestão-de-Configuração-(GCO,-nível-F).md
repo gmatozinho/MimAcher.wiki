@@ -171,7 +171,7 @@ Os usuários desenvolvem as funcionalidades em suas branchs, que são atualizada
 
 Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitHub, solicitando o merge da branch usada com o seu respectivo destino. Tal merge deve ser autorizado pelo admnistrador do sistema, e só é possível se a branch de funcionalidade estiver com um estado de build **completed** no AppVeyor.
 
-![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/2xi5kDG.png)
+![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/gfh7igR.png)
 
 #Arquitetura 
 
