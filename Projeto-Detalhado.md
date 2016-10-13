@@ -79,4 +79,4 @@ Nesta tela, o usuário pode alterar sua senha preenchendo os campos com o mesmo 
 
 
 #Modelo do banco de dados
-[[http://i.imgur.com/rXfb8wc.png]]
+[[http://http://i.imgur.com/lVSTcEA.jpg]]
