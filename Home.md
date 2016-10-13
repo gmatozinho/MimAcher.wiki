@@ -44,7 +44,7 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  4.3. 1. [Diagrama de Classe](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#diagrama-de-classe)  
  4.3. 2. [Diagramas de Casos de uso](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#diagramas-de-casos-de-uso)  
  4.4. [Rastreabilidade de requisitos](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#rastreabilidade-de-requisitos)  
-5. [Projeto Detalhado](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado) 
+5. [Projeto Detalhado](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado)   
  5.1. [Definição da arquitetura de software](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado/_edit#defini%C3%A7%C3%A3o-da-arquitetura-de-software)    
  5.1. 1. [Diagramas para exemplificar a solução](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagramas-para-exemplificar-a-solu%C3%A7%C3%A3o)  
  5.1. 1. 1. [Diagrama de Projeto de Domínio](https://github.com/gmatozinho/MimAcher/wiki/Projeto-Detalhado#diagrama-de-projeto)  
