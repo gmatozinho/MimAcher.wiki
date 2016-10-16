@@ -36,7 +36,7 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
  4.1. 2. [Introdução](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#introdu%C3%A7%C3%A3o)  
  4.1. 3. [Mini mundo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#mini-mundo)  
  4.1. 4. [NAC](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#nac)  
- 4.2. [Especificação dos requisitos (AP 2.2, RAP 11, 12)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#especifica%C3%A7%C3%A3o-dos-requisitos-ap-22-rap-11-12)  
+ 4.2. [Especificação dos requisitos](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#especifica%C3%A7%C3%A3o-dos-requisitos-ap-22-rap-11-12)  
  4.2. 1. [Requisitos Funcionais](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#requisitos-funcionais)  
  4.2. 2. [Regras de Negócio](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#regras-de-neg%C3%B3cio)  
  4.2. 3. [Requisitos Não Funcionais](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#requisitos-n%C3%A3o-funcionais)  
