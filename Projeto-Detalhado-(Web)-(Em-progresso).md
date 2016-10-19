@@ -43,6 +43,23 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * [_Entity Framework_](https://www.asp.net/entity-framework) - é um framework de mapeamento Objeto-relacional de código aberto que visa facilitar o trabalho com Bancos de dados em serviços que se utilizam do paradigma orientado a objetos.
 * [_Astah_](http://astah.net/download) - Astah é uma ferramenta de design de software livre que suporta diagramas UML.
 
+#Projetos do Sistema Web
+###MimAcher.Infra - Camada de Infraestrutura ou DAO
+Projeto que contém a chamada camada DAO (Data Access Object). Nela estão contidos as classes do sistema, scripts de criação, atualização e limpeza de tabelas, o diagrama do banco de dados e classes de de acesso aos repositórios de dados.
+
+Este projeto segue o padrão chamado de modelo de Domínio e trabalha com o modo de mapeamento de classes do pacote DotNet chamado Database First. Modalidade em que a criação das classes do Domínio são criadas a partir do modelo utilizado no banco de dados.
+
+###MimAcher.Aplicação - Camada de Aplicação
+Projeto baseado no chamado Controle de Gerência de Tarefa (CGT no modelo MVC), na qual se encontra a regra de negócio do sistema. Este projeto também é baseado no modelo de Domínio. Sua função principal é intermediar as requisições feitas por outros projetos para que não tenham acesso direto a camada de repositório de dados.
+
+Basicamente é o local onde a Regra de Negócio do sistema é aplicada.
+
+###MimAcher.Apresentação - Camada de Apresentação ou View
+Projeto responsável pela interface com o usuário. A camada de Apresentação também faz parte do modelo de Domínio e tem função baseada na camada View do modelo MVC e também pode ter denominação de Camada de Interface Humana (CIH). E por conta de projeto se apresentar como do tipo AspNet Web Foms, a parte do código chamada por "Code Behind" faz o papel da Camada de Controle de Interface (CIH), que controla as requisições feitas a entre a Camada View e a Camada de Gerência de Tarefa (CGT).
+
+###MimAcher.WebService - Camada de Webservice
+O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de informações entre cliente e servidor utilizando o protocolo JSON. É nesta camada que serviços são consumidos por um app cliente, tanto por envio ou busca de informações ao servidor.
+
 #Telas do sistema
 ###Tela Inicial
 ![Tela principal](http://i.imgur.com/zECUtnS.png)  
@@ -79,4 +96,4 @@ Nesta tela, o usuário pode alterar sua senha preenchendo os campos com o mesmo 
 
 
 #Modelo do banco de dados
-[[http://i.imgur.com/lVSTcEA.jpg]]
+[[http://i.imgur.com/al2bXwi.png]]
