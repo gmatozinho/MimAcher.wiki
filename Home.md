@@ -94,6 +94,7 @@ Bem-Vindo a wiki do projeto MimAcher! Aqui você encontra informações sobre o 
 [Diagramas Diversos do Projeto](https://www.dropbox.com/sh/70fonh3mgom9fr0/AADwKmyEXigbYOdpaloAlv9aa?dl=0)
 #Referências:
 
-SANTOS, P. S. Gerência de Configuração. Disponível em:< https://sway.com/uWNbW7DXaAfVcCyf >. Acesso em: 20 de out. 2016.
+SANTOS, P. S. Gerência de Configuração.  
+Disponível em:< https://sway.com/uWNbW7DXaAfVcCyf >. Acesso em: 20 de out. 2016.
 
 SOMERVILLE, I. Software Enginnering. 9ª. Pearson, 2010. 792 p.  
