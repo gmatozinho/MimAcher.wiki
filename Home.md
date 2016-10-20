@@ -94,6 +94,6 @@ Bem vindo ao wiki do projeto Mim Acher! Aqui você encontra informações sobre 
 Paulo - [Material de Aula - Professor Paulo](https://sway.com/uWNbW7DXaAfVcCyf)  
 Somerville - [Ian Sommerville - SOFTWARE ENGINEERING - 9ª ed.](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)  
 
-#Diagramação
+#Diagramas
 
 [Diagramas Diversos do Projeto](https://www.dropbox.com/sh/70fonh3mgom9fr0/AADwKmyEXigbYOdpaloAlv9aa?dl=0)
