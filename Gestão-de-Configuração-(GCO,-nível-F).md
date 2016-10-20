@@ -2,9 +2,9 @@
 
 ##Introdução
 
-Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.(Paulo,2016) 
+Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.
 
-Como vamos seguir as normas da [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf), a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados).(Somerville,2011) 
+Como vamos seguir as normas da [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf), a gerência de configuração (GCO) corresponde aos resultados de atributos de processo (RAP) 2 (Existe uma política organizacional estabelecida e mantida para o processo), 3 (A execução do processo é planejada) e 4 ( A execução do processo é monitorada e ajustes são realizados).
  
 A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.
 _Controle de mudanças (Change Management)_: monitorar as  mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto;
