@@ -77,5 +77,4 @@ Já as branches development e derivadas não necessariamente contém código lim
 Além disso, como todo o nosso trabalho foi desenvolvido na plataforma .NET, adotamos as normas de Clean Code padrão para C# do SonarQube.  
 
 ##Estado atual da branch development
-Segue abaixo a imagem mostrando o estado atual da branch developmente na análise do SonarQube:  
 ![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
