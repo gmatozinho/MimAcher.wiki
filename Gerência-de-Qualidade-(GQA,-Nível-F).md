@@ -49,5 +49,31 @@ Nosso aplicativo guarda os dados em um banco de dados, disponível via WebServic
 ![](http://i.imgur.com/IKhNJ82.png)
 
 #Qualidade de código
+##Introdução
+Outro aspecto muito importante na gerência de qualidade é a qualidade do código em si. Código bem feito, seguindo regras pré-estabelecidas que promovem clareza, é muito mais fácil de se fazer manutenção e documentação (Paulo Sérgio, 2016).  
+Nesse parte, podemos destacar duas vertentes: padrões de projeto e clean code.  
+
+###Padrões de projeto
+Segundo o professor da UFMG Jeferson Alex dos Santos, padrões de projeto são combinações recorrentes de elementos de modelagem que ocorrem em algum contexto. Esses padrões podem ser aplicados em diversas etapas do desenvolvimento de software, e nos fornecem modelos à serem seguidos para resolver problemas recorrentes de forma elegante e clara.  
+###Clean Code
+Citando Bjarne Stroustrup, inventor da linguagem C++:  
+> I like my code to be elegant and efficient. The
+logic should be straightforward to make it hard
+for bugs to hide, the dependencies minimal to
+ease maintenance, error handling complete
+according to an articulated strategy, and performance
+close to optimal so as not to tempt
+people to make the code messy with unprincipled
+optimizations. Clean code does one thing
+well.
+
+Segundo Grady Booch, Clean Code deve ser lido como uma prosa: deixando clara a intenção do autor, mas cheia de abstrações e linhas de controle diretas.  
+Ou seja, não há uma definição universal de Clean Code. É apenas um modelo onde deve imperar a clareza e eficiência, de forma a facilitar o entendimento, manutenção, modularização, entre diversos fatores, onde tudo depende do contexto de uso e desenvolvimento do software.  
+
+##Nosso trabalho
+No nosso trabalho, optamos por utilizar um software de análise de código chamado SonarQube. SonaQube é um projeto de código aberto que faz a análise do código à partir de padrões pré-definidos, apontando falhas nas normas escolhidas, falhas lógicas, redundâncias, entre outros fatores que diminuem a clareza e eficiência do software.  
+O SonarQube, no nosso caso, é executado localmente por cada um dos programadores no branch local. A branch master do projeto só deve conter código limpo, ou seja, onde foi feita a análise do código e este foir aprovado.  
+Já as branches development e derivadas não necessariamente contém código limpo. Muitas vezes é mais fácil implementar o código de uma forma mais desordenada e só depois efetur as melhorias, e por esta razão deixamos a análise em aberto nessas branches. Entretanto, antes de qualquer merge para a branch master, deve ser feita a análise completa da branch development e essa obrigatoriamente deve ser aprovada.  
+
 ##Estado atual da branch development
 ![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
