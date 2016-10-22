@@ -74,6 +74,8 @@ Ou seja, não há uma definição universal de Clean Code. É apenas um modelo o
 No nosso trabalho, optamos por utilizar um software de análise de código chamado SonarQube. SonaQube é um projeto de código aberto que faz a análise do código à partir de padrões pré-definidos, apontando falhas nas normas escolhidas, falhas lógicas, redundâncias, entre outros fatores que diminuem a clareza e eficiência do software.  
 O SonarQube, no nosso caso, é executado localmente por cada um dos programadores no branch local. A branch master do projeto só deve conter código limpo, ou seja, onde foi feita a análise do código e este foir aprovado.  
 Já as branches development e derivadas não necessariamente contém código limpo. Muitas vezes é mais fácil implementar o código de uma forma mais desordenada e só depois efetur as melhorias, e por esta razão deixamos a análise em aberto nessas branches. Entretanto, antes de qualquer merge para a branch master, deve ser feita a análise completa da branch development e essa obrigatoriamente deve ser aprovada.  
+Além disso, como todo o nosso trabalho foi desenvolvido na plataforma .NET, adotamos as normas de Clean Code padrão para C# do SonarQube.  
 
 ##Estado atual da branch development
+Segue abaixo a imagem mostrando o estado atual da branch developmente na análise do SonarQube:  
 ![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
