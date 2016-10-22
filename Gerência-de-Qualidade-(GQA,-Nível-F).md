@@ -47,3 +47,7 @@ Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer da
 Nosso aplicativo guarda os dados em um banco de dados, disponível via WebService. Logo, é preciso testar se as funções de comunicação estão gerando o resultado esperado no banco de dados, garantindo assim a integridade dos dados e execução do propósito correto do sistema, já que os matchs são feitos através de comandos SQL no banco.  
 
 ![](http://i.imgur.com/IKhNJ82.png)
+
+#Qualidade de código
+##Estado atual da branch development
+![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
