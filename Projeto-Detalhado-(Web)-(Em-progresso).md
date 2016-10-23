@@ -56,7 +56,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 
 ####URLs e formatos utilizados neste projeto para Entidade/Controller
 #####Usuário 
-###### /usuario/list
+###### /usuario/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_usuario": 1,
@@ -64,7 +65,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"senha": "123"
 	}]
 }
-###### /usuario/add
+###### /usuario/add [POST]
+Parâmetros:
 {
 	"listausuario": [{
 		"cod_usuario": 1,
@@ -74,14 +76,16 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####Item 
-###### /item/list
+###### /item/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_item": 1,
 		"nome": "estrutura de dados"
 	}]
 }
-###### /item/add
+###### /item/add [POST]
+Parâmetros:
 {
 	"listaitem": [{
 		"cod_item": 1,
@@ -91,14 +95,16 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 
 
 #####Campus 
-###### /campus/list
+###### /campus/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_campus": 1,
 		"local": "Serra"
 	}]
 }
-###### /campus/add
+###### /campus/add [POST]
+Parâmetros:
 {
 	"listacampus": [{
 		"cod_campus": 1,
@@ -107,14 +113,16 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####Área de Atuação 
-###### /areaatuacao/list
+###### /areaatuacao/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_area_atuacao": 1,
 		"nome": "Engenharia de Software"
 	}]
 }
-###### /areaatuacao/add
+###### /areaatuacao/add [POST]
+Parâmetros:
 {
 	"listaareaatuacao": [{
 		"cod_area_atuacao": 1,
@@ -123,7 +131,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####NAC 
-###### /nac/list
+###### /nac/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_nac": 1,
@@ -133,7 +142,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"telefone": "32323232"
 	}]
 }
-###### /nac/add
+###### /nac/add [POST]
+Parâmetros:
 {
 	"listnac": [{
 		"cod_nac": 1,
@@ -145,7 +155,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####Participante 
-###### /participante/list
+###### /participante/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_participante": 1,
@@ -157,7 +168,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"longitude": -20.26780147584391
 	}]
 }
-###### /participante/add
+###### /participante/add [POST]
+Parâmetros:
 {
 	"listparticipante": [{
 		"cod_participante": 1,
@@ -171,7 +183,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####Participante Hobbie 
-###### /participantehobbie/list
+###### /participantehobbie/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_p_hobbie": 1,
@@ -179,7 +192,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_item": 1
 	}
 }
-###### /participantehobbie/add
+###### /participantehobbie/add [POST]
+Parâmetros:
 {
 	"listparticipantehobbie": [{
 		"cod_p_hobbie": 1,
@@ -189,7 +203,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####Participante Ensinar 
-###### /participanteensinar/list
+###### /participanteensinar/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_p_ensinar": 1,
@@ -197,7 +212,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_item": 1
 	}]
 }
-###### /participanteensinar/add
+###### /participanteensinar/add [POST]
+Parâmetros:
 {
 	"listparticipanteensinar": [{
 		"cod_p_hobbie": 1,
@@ -207,7 +223,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 }
 
 #####Participante Aprender
-###### /participanteaprender/list
+###### /participanteaprender/list [GET]
+Resultado:
 {
 	"data": [{
 		"cod_p_aprender": 1,
@@ -215,7 +232,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_item": 1
 	}]
 }
-###### /participanteaprender/add
+###### /participanteaprender/add [POST]
+Parâmetros:
 {
 	"listparticipanteaprender": [{
 		"cod_p_aprender": 1,
