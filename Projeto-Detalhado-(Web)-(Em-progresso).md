@@ -33,15 +33,8 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 ![relação_nacs](http://i.imgur.com/aqXYDqL.png)
 
 #Descrição das tecnologias utilizadas
-* [_Visual Studio 2015_](https://www.visualstudio.com/pt-br/vs/community/)  - é um ambiente de desenvolvimento Microsoft, que trabalha muito bem em .NET e oferece suporte a diversos frameworks.  
-* [_Xamarin_](https://www.xamarin.com/download) - é um conjunto de ferramentas integrado ao Visual Studio, utilizado para desenvolvimento de aplicações mobile em C#.  
-* [_C#_](https://msdn.microsoft.com/pt-br/library/kx37x362.aspx)  - é uma linguagem de programação desenvolvida para criar aplicações que rodam na plataforma .NET. C# é simples, type-safe e orientada a objetos.  
-* [_Git_](https://git-scm.com/downloads) -  é um sistema de controle de versão distribuído e um sistema de gerenciamento de código fonte, com ênfase em velocidade. O Git foi inicialmente projetado e desenvolvido por Linus Torvalds para o desenvolvimento do kernel Linux, mas foi adotado por muitos outros projetos.  
-* [_AppVeyor_](https://www.appveyor.com/) - é um sistema de CI focado em desenvolvimento para .NET, tornando a criação e manutenção de um servidor de builds uma ação simples.  
-* [_Slack_](https://slack.com/) - é um sistema de notificação que utilizamos em conjunto com uma ferramenta de CI para obtermos notificações sobre builds do projeto.  
-* [_SQL Server Express 2012_](https://www.microsoft.com/pt-br/download/details.aspx?id=29062) - é um sistema de Bancos de Dados gratuito, ideal para utilização em aplicações pequenas com até 10GB de armazenamento.
-* [_Entity Framework_](https://www.asp.net/entity-framework) - é um framework de mapeamento Objeto-relacional de código aberto que visa facilitar o trabalho com Bancos de dados em serviços que se utilizam do paradigma orientado a objetos.
-* [_Astah_](http://astah.net/download) - Astah é uma ferramenta de design de software livre que suporta diagramas UML.
+* [_Ext.Net_](http://ext.net/) - é uma biblioteca utilizada para desenvolvimento de formulários, gráficos, grid master details e comunicação com servidor AspNet Webforms.  
+* [_Subgurim_](http://en.googlemaps.subgurim.net/) - é uma biblioteca C# para visualização de dados espaciais em mapas do Google em ambiente web.  
 
 #Projetos do Sistema Web
 ###MimAcher.Infra - Camada de Infraestrutura ou DAO
