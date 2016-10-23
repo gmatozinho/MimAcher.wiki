@@ -58,7 +58,9 @@ Basicamente é o local onde a Regra de Negócio do sistema é aplicada.
 Projeto responsável pela interface com o usuário. A camada de Apresentação também faz parte do modelo de Domínio e tem função baseada na camada View do modelo MVC e também pode ter denominação de Camada de Interface Humana (CIH). E por conta de projeto se apresentar como do tipo AspNet Web Foms, a parte do código chamada por "Code Behind" faz o papel da Camada de Controle de Interface (CIH), que controla as requisições feitas a entre a Camada View e a Camada de Gerência de Tarefa (CGT).
 
 ###MimAcher.WebService - Camada de Webservice
+
 O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de informações entre cliente e servidor utilizando o protocolo JSON. É nesta camada que serviços são consumidos por um app cliente, tanto por envio ou busca de informações ao servidor.
+
 ####URLs e formatos
 #####Usuário 
 ###### /usuario/list
@@ -67,7 +69,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_usuario": 1,
 		"e_mail": "fulano@gmail.com",
 		"senha": "123"
-	}
+	}]
 }
 ###### /usuario/add
 {
@@ -84,7 +86,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 	"data": [{
 		"cod_item": 1,
 		"nome": "estrutura de dados"
-	}
+	}]
 }
 ###### /item/add
 {
@@ -101,7 +103,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 	"data": [{
 		"cod_campus": 1,
 		"local": "Serra"
-	}
+	}]
 }
 ###### /campus/add
 {
@@ -117,7 +119,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 	"data": [{
 		"cod_area_atuacao": 1,
 		"nome": "Engenharia de Software"
-	}
+	}]
 }
 ###### /areaatuacao/add
 {
@@ -136,7 +138,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_campus": 1,
 		"nome_representante": "Fulano de Tal",
 		"telefone": "32323232"
-	}
+	}]
 }
 ###### /nac/add
 {
@@ -145,7 +147,8 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_usuario": 1,
 		"cod_campus": 1,
 		"nome_representante": "Fulano de Tal",
-		"telefone": "32323232"	}]
+		"telefone": "32323232"	
+         }]
 }
 
 #####Participante 
@@ -159,7 +162,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"dt_nascimento": "02-08-1999 21:08:930",
 		"latitude": -40.25980143584391,
 		"longitude": -20.26780147584391
-	}
+	}]
 }
 ###### /participante/add
 {
@@ -171,7 +174,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"dt_nascimento": "02-08-1999 21:08:930",
 		"latitude": -40.25980143584391,
 		"longitude": -20.26780147584391
-        }
+        }]
 }
 
 #####Participante Hobbie 
@@ -189,7 +192,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1
-        }
+        }]
 }
 
 #####Participante Ensinar 
@@ -199,7 +202,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
 		"cod_item": 1
-	}
+	}]
 }
 ###### /participanteensinar/add
 {
@@ -207,7 +210,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1
-        }
+        }]
 }
 
 #####Participante Aprender
@@ -217,7 +220,7 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1
-	}
+	}]
 }
 ###### /participanteaprender/add
 {
@@ -225,8 +228,10 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1
-        }
+        }]
 }
+
+Para teste de identação de formato JSON utilize http://jsonlint.com.
 
 #Telas do sistema
 ###Tela Inicial
