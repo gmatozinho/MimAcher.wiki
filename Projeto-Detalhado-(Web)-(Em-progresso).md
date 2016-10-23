@@ -54,7 +54,7 @@ Projeto responsável pela interface com o usuário. A camada de Apresentação t
 
 O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de informações entre cliente e servidor utilizando o protocolo JSON. É nesta camada que serviços são consumidos por um app cliente, tanto por envio ou busca de informações ao servidor.
 
-####URLs e formatos
+####URLs e formatos utilizados neste projeto para Entidade/Controller
 #####Usuário 
 ###### /usuario/list
 {
