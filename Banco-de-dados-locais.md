@@ -51,4 +51,5 @@ O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil 
 Após diversar otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
 ![Tempo total](http://i.imgur.com/8co2DRp.png)
 Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
+Os dados de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
 
