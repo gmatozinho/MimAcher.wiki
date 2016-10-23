@@ -51,5 +51,17 @@ O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil 
 Após diversar otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
 ![Tempo total](http://i.imgur.com/8co2DRp.png)
 Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
-Os dados de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
+Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
 
+#Selects das tabelas
+
+#Selects das views
+
+#Códigos das funções, asserções e triggers
+
+#Aplicação dos índices e testes de performance
+
+#Análise de dados com Orange
+
+#Dificuldades encontradas
+* A idéia inicial não era criar um gerador de dados do zero. Entretando, todas as tecnologias encontradas não iriam gerar mais trabalho para serem implementadas nas tecnologias da Microsoft do que criar o gerador do zero, então escolhemos esse caminho
