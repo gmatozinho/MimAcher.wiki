@@ -46,9 +46,9 @@ Como é possível ver, não há um modelo ideal. Cada um tem suas vantagens e de
 
 ###Incremental
 * Como temos entregas frequentes do trabalho, é necessário que nós tivéssemos alguma coisa nova pronta a cada entrega. Logo, o sistema é desenvolvido cada parte, e em cada "sprint" é entregue o que o professor solicitou.
-* A análise teve de ser refeita diversas vezes ao longo do projeto, e isso acaba impactando na implementação. Logo, tivemos diversos pontos de reanálise, sincronizados com as entregas dos professores, o que se torna muito similar ao modelo incremental.
+* A análise teve de ser refeita diversas vezes ao longo do projeto, e isso acaba impactando na implementação. Logo, tivemos diversos pontos de reanálise, sincronizados com as entregas dos professores, o que se torna muito similar ao modelo incremental.  
 ###Reuso
-* Utilizamos diversas partes de código prontas no nosso trabalho, desde designs de telas mobile à comunicação com banco de dados.
+* Utilizamos diversas partes de código prontas no nosso trabalho, desde designs de telas mobile à comunicação com banco de dados.  
 ###Em cascata
 * Inicialmente, tivemos um grande bloco de análise antes de começar a implementação. Apesar de terem sido feitos diversos ajustes ao longo do trabalho, nenhum desde foi longo como o bloco inicial.
 * O sistema Web foi construído quase que completamente antes de ser integrado ao sistema mobile, levando cerca de três sprints antes de finalmente ser integrado.
