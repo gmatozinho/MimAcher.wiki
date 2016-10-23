@@ -78,6 +78,155 @@ O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de 
 	}]
 }
 
+#####Item 
+###### /item/list
+{
+	"data": [{
+		"cod_item": 1,
+		"nome": "estrutura de dados"
+	}
+}
+###### /item/add
+{
+	"listaitem": [{
+		"cod_item": 1,
+		"nome": "estrutura de dados"
+	}]
+}
+
+
+#####Campus 
+###### /campus/list
+{
+	"data": [{
+		"cod_campus": 1,
+		"local": "Serra"
+	}
+}
+###### /campus/add
+{
+	"listacampus": [{
+		"cod_campus": 1,
+		"local": "Serra"
+	}]
+}
+
+#####Área de Atuação 
+###### /areaatuacao/list
+{
+	"data": [{
+		"cod_area_atuacao": 1,
+		"nome": "Engenharia de Software"
+	}
+}
+###### /areaatuacao/add
+{
+	"listaareaatuacao": [{
+		"cod_area_atuacao": 1,
+		"nome": "Engenharia de Software"
+	}]
+}
+
+#####NAC 
+###### /nac/list
+{
+	"data": [{
+		"cod_nac": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome_representante": "Fulano de Tal",
+		"telefone": "32323232"
+	}
+}
+###### /nac/add
+{
+	"listnac": [{
+		"cod_nac": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome_representante": "Fulano de Tal",
+		"telefone": "32323232"	}]
+}
+
+#####Participante 
+###### /participante/list
+{
+	"data": [{
+		"cod_participante": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome": "Cricano de Tal",
+		"dt_nascimento": "02-08-1999 21:08:930",
+		"latitude": -40.25980143584391,
+		"longitude": -20.26780147584391
+	}
+}
+###### /participante/add
+{
+	"listparticipante": [{
+		"cod_participante": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome": "Cricano de Tal",
+		"dt_nascimento": "02-08-1999 21:08:930",
+		"latitude": -40.25980143584391,
+		"longitude": -20.26780147584391
+        }
+}
+
+#####Participante Hobbie 
+###### /participantehobbie/list
+{
+	"data": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+	}
+}
+###### /participantehobbie/add
+{
+	"listparticipantehobbie": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+        }
+}
+
+#####Participante Ensinar 
+###### /participanteensinar/list
+{
+	"data": [{
+		"cod_p_ensinar": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+	}
+}
+###### /participanteensinar/add
+{
+	"listparticipanteensinar": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+        }
+}
+
+#####Participante Aprender
+###### /participanteaprender/list
+{
+	"data": [{
+		"cod_p_aprender": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+	}
+}
+###### /participanteaprender/add
+{
+	"listparticipanteaprender": [{
+		"cod_p_aprender": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+        }
+}
 
 #Telas do sistema
 ###Tela Inicial
