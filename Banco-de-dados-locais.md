@@ -1,3 +1,5 @@
+Como nosso projeto guarda os dados num webservice, nós optamos por fazer os testes de performance do banco localmente, bem como os testes para implementação de funções, triggers, etc. Para tal, construímos dois bancos de dados locais: um Postgres e um SQL Server.  
+
 #Dicionário de dados
 ###Usuário
 Esta tabela guarda os dados básicos de um usuário qualquer.  
