@@ -263,3 +263,5 @@ Nesta tela, o usuário pode alterar sua senha preenchendo os campos com o mesmo 
 
 #Modelo do banco de dados
 [[http://i.imgur.com/al2bXwi.png]]
+
+#Dicionário de dados
