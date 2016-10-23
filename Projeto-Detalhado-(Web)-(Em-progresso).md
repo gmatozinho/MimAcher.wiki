@@ -1,7 +1,7 @@
 #Definição da arquitetura de software  
 ##Diagramas para exemplificar a solução  
-### Diagrama de Projeto de Domínio 
-![Diagrama de projeto](http://i.imgur.com/Qu7K1RS.png)
+### Diagrama de Projeto de Domínio a partir do EDMX do Entity Framework no modelo Database First.
+![Diagrama de projeto](http://i.imgur.com/pMdLrGT.png)
 
 À nível de projeto, surgem mais algumas classes no nosso sistema:
 
