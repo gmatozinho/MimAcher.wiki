@@ -59,6 +59,25 @@ Projeto responsável pela interface com o usuário. A camada de Apresentação t
 
 ###MimAcher.WebService - Camada de Webservice
 O Projeto de Webservice é do tipo Asp Net MVC 5 e contém URLs para a troca de informações entre cliente e servidor utilizando o protocolo JSON. É nesta camada que serviços são consumidos por um app cliente, tanto por envio ou busca de informações ao servidor.
+####URLs e formatos
+#####Usuário 
+###### /usuario/list
+{
+	"data": [{
+		"cod_usuario": 1,
+		"e_mail": "fulano@gmail.com",
+		"senha": "123"
+	}
+}
+###### /usuario/add
+{
+	"listausuario": [{
+		"cod_usuario": 1,
+		"e_mail": "fulano@gmail.com",
+		"senha": "123"
+	}]
+}
+
 
 #Telas do sistema
 ###Tela Inicial
