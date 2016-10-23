@@ -42,3 +42,13 @@ Esta tabela guarda as relações entre NAC's e áreas de atuação.
 * Participante_Aprender, Participante_Ensinar e Participante_Hobbie: escolhemos centralizar os itens numa única tabela e guardar as relações em tabelas separadas para facilitar a utilização do banco nas funções de match do aplicativo mobile e aumentar a clareza na visualização do banco
 * Usuario: escolhemos centralizar o login tanto de participante quanto NAC em uma única tabela, de forma a facilitar a modularização do código e aplicação de criptografia no futuro
 * Area_atuação: resolvemos guardar as areas de atuação dos NAC separadamente para facilitar a criação de relações entre NAC's num projeto futuro
+
+#Inserts aplicados para carga de dados
+O nosso grupo optou por construir nossa própria biblioteca de geração de dados, focada diretamente no escopo do nosso trabalho. Para tal, foram utilizados três listas contendo todos os nomes, nomes do meio e sobrenomes registrados nos Estados Unidos.  
+Essa biblioteca gera objetos do tipo participante (utilizados pelo sistema mobile para trabalhar com os participantes inscritos no aplicativo), e foi implementado um cursor para cada banco onde são feitas a carga de dados para o banco.  
+Nosso grupo optou por fazer a carga utilizando as funções que serão posteriormente citadas, construídas especificamente para ser utilizadas em testes. Essas funções fazem verificação de dados no banco para validar uma inserção, por isso são bem mais lentas que um INSERT cru.  
+O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil participantes, cada um gerando um total de 1 milhão de linhas em cada uma das três tabelas de relações entre participante/item.  
+Após diversar otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
+![Tempo total](http://i.imgur.com/8co2DRp.png)
+Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
+
