@@ -181,7 +181,6 @@ Parâmetros:
 		"dt_nascimento": "05/08/2015 06:08:396",
 		"latitude": -23.2424242,
 		"longitude": -40.434343
-
         }
     ]
 }
