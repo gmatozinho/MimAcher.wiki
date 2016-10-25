@@ -185,6 +185,27 @@ Parâmetros:
     ]
 }
 
+#####Usuário Participante 
+###### /usuarioparticipante/add [POST]
+Parâmetros:
+{
+    "listausuarioparticipante": [
+        {
+                "e_mail": "xulas@gmail.com",
+                "senha": "xpto132"
+		"cod_participante": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome": "Cicrano de Tal",
+		"telefone": 32323232,
+		"dt_nascimento": "05/08/2015 06:08:39",
+		"latitude": -23.2424242,
+		"longitude": -40.434343
+        }
+    ]
+}
+
+
 #####Participante Hobbie 
 ###### /participantehobbie/list [GET]
 Resultado:
