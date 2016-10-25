@@ -192,7 +192,7 @@ Parâmetros:
     "listausuarioparticipante": [
         {
                 "e_mail": "xulas@gmail.com",
-                "senha": "xpto132"
+                "senha": "xpto132",
 		"cod_participante": 1,
 		"cod_usuario": 1,
 		"cod_campus": 1,
