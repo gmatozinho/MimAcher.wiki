@@ -52,4 +52,4 @@ Todas as telas do sistema se encontram no link abaixo, pois queremos representar
 #Modelo do banco de dados
 [[http://i.imgur.com/lVSTcEA.jpg]]
 
-Mais informações com relação ao banco de dados se encontram no link a seguir: [Banco de Dados](https://github.com/gmatozinho/MimAcher/wiki/Banco-de-dados)
+Mais informações com relação ao banco de dados se encontram no link a seguir: [Banco de Dados](https://github.com/gmatozinho/MimAcher/wiki/Banco-de-Dados-para-Testes)
