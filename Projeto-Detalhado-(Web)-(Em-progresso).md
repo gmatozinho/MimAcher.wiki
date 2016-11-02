@@ -74,6 +74,15 @@ Parâmetros:
 		"senha": "123"
 	}]
 }
+###### /usuario/update [POST]
+Parâmetros:
+{
+	"listausuario": [{
+		"cod_usuario": 1,
+		"e_mail": "fulano@gmail.com",
+		"senha": "123"
+	}]
+}
 
 #####Item 
 ###### /item/list [GET]
@@ -92,7 +101,14 @@ Parâmetros:
 		"nome": "estrutura de dados"
 	}]
 }
-
+###### /item/update [POST]
+Parâmetros:
+{
+	"listaitem": [{
+		"cod_item": 1,
+		"nome": "estrutura de dados"
+	}]
+}
 
 #####Campus 
 ###### /campus/list [GET]
@@ -111,6 +127,15 @@ Parâmetros:
 		"local": "Serra"
 	}]
 }
+###### /campus/update [POST]
+Parâmetros:
+{
+	"listacampus": [{
+		"cod_campus": 1,
+		"local": "Serra"
+	}]
+}
+
 
 #####Área de Atuação 
 ###### /areaatuacao/list [GET]
@@ -129,6 +154,15 @@ Parâmetros:
 		"nome": "Engenharia de Software"
 	}]
 }
+###### /areaatuacao/update [POST]
+Parâmetros:
+{
+	"listaareaatuacao": [{
+		"cod_area_atuacao": 1,
+		"nome": "Engenharia de Software"
+	}]
+}
+
 
 #####NAC 
 ###### /nac/list [GET]
@@ -153,6 +187,18 @@ Parâmetros:
 		"telefone": "32323232"	
          }]
 }
+###### /nac/update [POST]
+Parâmetros:
+{
+	"listnac": [{
+		"cod_nac": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome_representante": "Fulano de Tal",
+		"telefone": "32323232"	
+         }]
+}
+
 
 #####Participante 
 ###### /participante/list [GET]
@@ -184,6 +230,23 @@ Parâmetros:
         }
     ]
 }
+###### /participante/update [POST]
+Parâmetros:
+{
+    "listaparticipante": [
+        {
+		"cod_participante": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome": "Cicrano de Tal",
+		"telefone": 32323232,
+		"dt_nascimento": "05/08/2015 06:08:39",
+		"latitude": -23.2424242,
+		"longitude": -40.434343
+        }
+    ]
+}
+
 
 #####Usuário Participante 
 ###### /usuarioparticipante/add [POST]
@@ -242,6 +305,15 @@ Parâmetros:
 		"cod_item": 1
         }]
 }
+###### /participantehobbie/update [POST]
+Parâmetros:
+{
+	"listparticipantehobbie": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+        }]
+}
 
 #####Participante Ensinar 
 ###### /participanteensinar/list [GET]
@@ -254,6 +326,15 @@ Resultado:
 	}]
 }
 ###### /participanteensinar/add [POST]
+Parâmetros:
+{
+	"listparticipanteensinar": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+        }]
+}
+###### /participanteensinar/update [POST]
 Parâmetros:
 {
 	"listparticipanteensinar": [{
@@ -282,6 +363,16 @@ Parâmetros:
 		"cod_item": 1
         }]
 }
+###### /participanteaprender/update [POST]
+Parâmetros:
+{
+	"listparticipanteaprender": [{
+		"cod_p_aprender": 1,
+		"cod_participante": 1,
+		"cod_item": 1
+        }]
+}
+
 
 Para teste de identação de formato JSON utilize http://jsonlint.com.
 
