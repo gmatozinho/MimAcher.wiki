@@ -1,6 +1,31 @@
+#Introdução e motivação
+
+[Introdução](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#introdu%C3%A7%C3%A3o)
+
 Como nosso projeto guarda os dados num banco de dados disponível via webservice, nós optamos por fazer os testes de performance de banco localmente, bem como os testes para implementação de funções, triggers, etc. Para tal, construímos dois bancos de dados locais: um Postgres e um SQL Server.  
 
-#Dicionário de dados
+#Mini-Mundo
+
+[Descrição do Mini-Mundo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#mini-mundo)
+
+#Interface
+
+[Telas do Sistema Mobile](https://github.com/gmatozinho/MimAcher/wiki/Telas-Mobile)
+
+#Modelo Conceitual
+##Notação Entidade Relacionamento
+![Modelo Conceitual](http://i.imgur.com/wTWrzs3.jpg)
+
+##Notacao UML
+![diagrama de classe](http://i.imgur.com/1grgBpM.png)
+
+#Decisões de projeto
+* Imagem: decidimos guardar as imagens em uma tabela separada. Na verdade, não guardamos a imagem no banco de dados, e sim o path onde esta imagem pode ser encontrada no diretório do servidor
+* Participante_Aprender, Participante_Ensinar e Participante_Hobbie: escolhemos centralizar os itens numa única tabela e guardar as relações em tabelas separadas para facilitar a utilização do banco nas funções de match do aplicativo mobile e aumentar a clareza na visualização do banco
+* Usuario: escolhemos centralizar o login tanto de participante quanto NAC em uma única tabela, de forma a facilitar a modularização do código e aplicação de criptografia no futuro
+* Area_atuação: resolvemos guardar as areas de atuação dos NAC separadamente para facilitar a criação de relações entre NAC's num projeto futuro
+
+#Descrição dos dados
 ###Usuário
 Esta tabela guarda os dados básicos de um usuário qualquer.  
 * email: guarda o email de um usuário, utilizado para fazer login no sistema
@@ -35,33 +60,41 @@ Esta classe guarda as diversas áreas de atuação dos NAC.
 Estas tabelas guardam as diferentes relações entre participantes e itens.  
 
 ###Nac_Area_Atuação
-Esta tabela guarda as relações entre NAC's e áreas de atuação.  
+Esta tabela guarda as relações entre NAC's e áreas de atuação.
 
-#Decisões de projeto
-* Imagem: decidimos guardar as imagens em uma tabela separada. Na verdade, não guardamos a imagem no banco de dados, e sim o path onde esta imagem pode ser encontrada no diretório do servidor
-* Participante_Aprender, Participante_Ensinar e Participante_Hobbie: escolhemos centralizar os itens numa única tabela e guardar as relações em tabelas separadas para facilitar a utilização do banco nas funções de match do aplicativo mobile e aumentar a clareza na visualização do banco
-* Usuario: escolhemos centralizar o login tanto de participante quanto NAC em uma única tabela, de forma a facilitar a modularização do código e aplicação de criptografia no futuro
-* Area_atuação: resolvemos guardar as areas de atuação dos NAC separadamente para facilitar a criação de relações entre NAC's num projeto futuro
+#Modelo Lógico
+![Modelo Lógico](http://i.imgur.com/lVSTcEA.jpg)
 
-#Inserts aplicados para carga de dados
+#Modelo Físico
+
+
+#Insert Aplicado nas Tabelas do Banco de Dados
+
+##Detalhamento das Informações
+
 O nosso grupo optou por construir nossa própria biblioteca de geração de dados, focada diretamente no escopo do nosso trabalho. Para tal, foram utilizados três listas contendo todos os nomes, nomes do meio e sobrenomes registrados nos Estados Unidos.  
 Essa biblioteca gera objetos do tipo participante (utilizados pelo sistema mobile para trabalhar com os participantes inscritos no aplicativo), e foi implementado um cursor para cada banco onde são feitas a carga de dados para o banco.  
 Nosso grupo optou por fazer a carga utilizando as funções que serão posteriormente citadas, construídas especificamente para ser utilizadas em testes. Essas funções fazem verificação de dados no banco para validar uma inserção, por isso são bem mais lentas que um INSERT cru.  
 O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil participantes, cada um gerando um total de 1 milhão de linhas em cada uma das três tabelas de relações entre participante/item.  
 Após diversar otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
+
 ![Tempo total](http://i.imgur.com/8co2DRp.png)
 Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
 Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
 
-#Selects das tabelas
+##Inclusão do Script para criação de tabela e inserção dos dados
 
-#Selects das views
+#Tabelas e Principais consultas
 
-#Códigos das funções, asserções e triggers
+##Selects das tabelas
 
-#Aplicação dos índices e testes de performance
+##Selects das views
 
-#Análise de dados com Orange
+##Códigos das funções, asserções e triggers
+
+##Aplicação dos índices e testes de performance
+
+##Análise de dados com Orange
 
 #Dificuldades encontradas
 * A idéia inicial não era criar um gerador de dados do zero. Entretando, todas as tecnologias encontradas não iriam gerar mais trabalho para serem implementadas nas tecnologias da Microsoft do que criar o gerador do zero, então escolhemos esse caminho
