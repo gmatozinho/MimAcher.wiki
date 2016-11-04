@@ -50,6 +50,6 @@ Todas as telas do sistema se encontram no link abaixo, pois queremos representar
 [Telas Mobile](https://github.com/gmatozinho/MimAcher/wiki/Telas-Mobile)
 
 #Modelo do banco de dados
-[[http://i.imgur.com/lVSTcEA.jpg]]
+[[http://i.imgur.com/wTWrzs3.jpg]]
 
 Mais informações com relação ao banco de dados se encontram no link a seguir: [Banco de Dados](https://github.com/gmatozinho/MimAcher/wiki/Banco-de-Dados-para-Testes)
