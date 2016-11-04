@@ -40,7 +40,7 @@ Bem-Vindo a wiki do projeto MimAcher! Aqui você encontra informações sobre o 
  4.1. 4. 3. 3. [Ramos de Correção](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#ramos-de-corre%C3%A7%C3%A3o)  
  4.1. 4. 4. [Utilidade](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#utilidade)  
  4.1. 5. [Resumo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#resumo)  
- 4.2. [Arquitetura](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#arquitetura-ap-21-rap-8-10)  
+ 4.2. [Arquitetura](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#arquitetura)  
  
 5. [Gestão de Processos](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Processos)  
   
