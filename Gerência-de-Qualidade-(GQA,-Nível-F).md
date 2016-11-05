@@ -37,16 +37,22 @@ No nosso sistema, nós utilizamos as seguintes ferramentas para escrever os test
 * _[Xamarin.UITest](https://developer.xamarin.com/guides/testcloud/uitest/)_: é um framework automatizado de teste baseado no Calabash, que visa auxiliar na implementação de testes para aplicativos Android e iOS.
 
 ##Principais cenários de teste
-Vamos fazer aqui a descrição dos principais cenários de teste do nosso sistema. Os cenários serão apresentados de acordo com a linguagem Gherkin, utilizada pelo Cucumber e Specflow.
-###Testes de validação de entradas
-Como nosso sistema lida com bancos de dados, nós precisamos validar qualquer dado que nos seja fornecido. Esse cenário testa se as funções que validam as entradas de dados funcionam da forma correta.  
+Vamos fazer aqui a descrição dos principais cenários de teste do nosso sistema. Os cenários serão apresentados de acordo com a linguagem Gherkin, utilizada pelo Cucumber e Specflow. Cada cenário representa um caso de uso do nosso sistema.
 
-![](http://i.imgur.com/V9IhdEs.png)
+###Fazer Cadastro
+Quando o usuário faz seu cadastro no nosso sistema, os dados informados devem ser válidos. Além disso, não podem haver emails duplicados na nossa base de dados.  
 
-### Testes de comunicação com o Banco de Dados
-Nosso aplicativo guarda os dados em um banco de dados, disponível via WebService. Logo, é preciso testar se as funções de comunicação estão gerando o resultado esperado no banco de dados, garantindo assim a integridade dos dados e execução do propósito correto do sistema, já que os matchs são feitos através de comandos SQL no banco.  
+![](http://i.imgur.com/BxHPvIO.png)
 
-![](http://i.imgur.com/IKhNJ82.png)
+### Fazer login
+Os usuários cadastrados fazem seu login no sistema no início da sessão.
+
+![](http://i.imgur.com/Nj6al1J.png)
+
+### Checar combinações
+Um usuário logado no sistema pode checar as suas combinações (pessoas com um interesse compatível com o do usuário em relação a cada item).
+
+![](http://i.imgur.com/uc6BYrN.png)
 
 #Qualidade de código
 ##Introdução
