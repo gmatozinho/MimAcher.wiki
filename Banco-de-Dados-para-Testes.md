@@ -87,7 +87,17 @@ Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/Wor
 #Tabelas e Principais consultas
 
 ##Selects das tabelas
+###Usuario
+SELECT * FROM ma_usuario fetch first 10 rows only
+![](http://i.imgur.com/4UrOn9y.png)
 
+###Participante
+![]()
+
+###NAC
+![]()
+
+###
 ##Selects das views
 
 ##Códigos das funções, asserções e triggers
