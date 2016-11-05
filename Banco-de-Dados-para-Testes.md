@@ -117,11 +117,12 @@ Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas ca
 ![](http://i.imgur.com/YGOXBuL.png) 
 
 ##Selects das views
-Não identificamos a necessidade de utilização de Views no nosso trabalho. As tabelas estão bem modularizadas e as informações necessárias ou podem ser obtidas através de um único Join, ou através de functions.
+Temos uma única view no nosso trabalho, que junta os dados de um participante que são informados em caso de combinação.
+![](http://i.imgur.com/Px347iP.png)
 
 ##Códigos das funções, asserções e triggers
 O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
-Temos, no total, 5 functions e uma trigger.
+Temos, no total, 7 functions (1 para inserir novo usuario, 3 para inserir as relações de interesse desse novo usuário e 3 para obter os diferentes casos de match) e uma trigger (que impede que um email esteja associado tanto a um usuario quanto a um NAC).  
 
 ##Aplicação dos índices e testes de performance
 
