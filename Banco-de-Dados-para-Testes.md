@@ -118,6 +118,7 @@ Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas ca
 
 ##Selects das views
 Temos uma única view no nosso trabalho, que junta os dados de um participante que são informados em caso de combinação.  
+`SELECT * FROM dados_participante fetch first 10 rows only;`  
 ![](http://i.imgur.com/l1QeRh4.png)
 
 ##Códigos das funções, asserções e triggers
