@@ -117,8 +117,8 @@ Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas ca
 ![](http://i.imgur.com/YGOXBuL.png) 
 
 ##Selects das views
-Temos uma única view no nosso trabalho, que junta os dados de um participante que são informados em caso de combinação.
-![](http://i.imgur.com/Px347iP.png)
+Temos uma única view no nosso trabalho, que junta os dados de um participante que são informados em caso de combinação.  
+![](http://i.imgur.com/l1QeRh4.png)
 
 ##Códigos das funções, asserções e triggers
 O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
