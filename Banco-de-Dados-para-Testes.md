@@ -66,6 +66,7 @@ Esta tabela guarda as relações entre NAC's e áreas de atuação.
 ![Modelo Lógico](http://i.imgur.com/lVSTcEA.jpg)
 
 #Modelo Físico
+O SQL de criação do banco pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
 
 
 #Insert Aplicado nas Tabelas do Banco de Dados
@@ -88,30 +89,30 @@ Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/Wor
 
 ##Selects das tabelas
 ###Usuario
-SELECT * FROM ma_usuario fetch first 10 rows only  
+'SELECT * FROM ma_usuario fetch first 10 rows only'  
 ![](http://i.imgur.com/4UrOn9y.png)
 
 ###Participante
-SELECT * FROM ma_participante fetch first 10 rows only  
+'SELECT * FROM ma_participante fetch first 10 rows only'  
 ![](http://i.imgur.com/Q6Vr5pE.png)
 
 ###NAC e NAC_AREA_ATUACAO
 Referente ao sistema Web. Não impacta nos testes e a quantidade é pequena (menor que 20), e por isso não preenchemos.
 
 ###Item
-SELECT * FROM ma_item fetch first 10 rows only  
+'SELECT * FROM ma_item fetch first 10 rows only'  
 ![](http://i.imgur.com/uRelUJo.png)
 
 ###Campus
 Só temos 6 campus cadastrados manualmente.  
-SELECT * FROM ma_campus fetch first 10 rows only  
+'SELECT * FROM ma_campus fetch first 10 rows only'  
 ![](http://i.imgur.com/16h4FpJ.png)
 
 ###Participante_Aprender, Participante_Ensinar, Participante_Hobbie
 Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas cada uma. As três tabelas são idênticas, só especificam relações diferentes, por isso coloquei aqui o print de apenas uma.  
-SELECT * FROM ma_participante_aprender fetch first 10 rows only  
-SELECT * FROM ma_participante_ensinar fetch first 10 rows only  
-SELECT * FROM ma_participante_hobbie fetch first 10 rows only  
+'SELECT * FROM ma_participante_aprender fetch first 10 rows only;  
+SELECT * FROM ma_participante_ensinar fetch first 10 rows only;  
+SELECT * FROM ma_participante_hobbie fetch first 10 rows only;'  
 ![](http://i.imgur.com/YGOXBuL.png) 
 
 ##Selects das views
