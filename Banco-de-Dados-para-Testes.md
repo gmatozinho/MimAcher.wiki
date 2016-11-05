@@ -141,6 +141,18 @@ Tamanho do arquivo gerado (backup)
 Tamanho do arquivo gerado (sql)  
 ![](http://i.imgur.com/7MGxfUq.png)
 
+Comando restore (backup)  
+![](http://i.imgur.com/uIJrx7B.png)
+
+Tempo restore (backup)  
+Aproximadamente 40 segundos.  
+
+Comando restore (sql)  
+![](http://i.imgur.com/JBpeL4x.png)
+
+Tempo restore (sql)  
+Aproximadamente 54 segundos.
+
 ##Aplicação dos índices e testes de performance
 
 ##Análise de dados com Orange
