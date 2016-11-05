@@ -125,6 +125,22 @@ Temos uma única view no nosso trabalho, que junta os dados de um participante q
 O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
 Temos, no total, 7 functions (1 para inserir novo usuario, 3 para inserir as relações de interesse desse novo usuário e 3 para obter os diferentes casos de match) e uma trigger (que impede que um email esteja associado tanto a um usuario quanto a um NAC).  
 
+##Backup do banco de dados
+Comando (backup)  
+![](http://i.imgur.com/jWrmWuS.png)
+
+Comando (sql)  
+![](http://i.imgur.com/yqZbBQ7.png)
+
+Tempo de execução  
+Aproximadamente 15 segundos nos 2 casos  
+
+Tamanho do arquivo gerado (backup)  
+![](http://i.imgur.com/gzp6s5f.png)
+
+Tamanho do arquivo gerado (sql)  
+![](http://i.imgur.com/7MGxfUq.png)
+
 ##Aplicação dos índices e testes de performance
 
 ##Análise de dados com Orange
