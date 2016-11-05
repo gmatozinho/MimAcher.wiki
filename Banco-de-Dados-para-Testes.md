@@ -120,7 +120,8 @@ Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas ca
 Não identificamos a necessidade de utilização de Views no nosso trabalho. As tabelas estão bem modularizadas e as informações necessárias ou podem ser obtidas através de um único Join, ou através de functions.
 
 ##Códigos das funções, asserções e triggers
-O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).
+O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
+Temos, no total, 5 functions e uma trigger.
 
 ##Aplicação dos índices e testes de performance
 
