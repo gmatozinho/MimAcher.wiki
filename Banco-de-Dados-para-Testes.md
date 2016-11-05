@@ -66,7 +66,7 @@ Esta tabela guarda as relações entre NAC's e áreas de atuação.
 ![Modelo Lógico](http://i.imgur.com/lVSTcEA.jpg)
 
 #Modelo Físico
-O SQL de criação do banco pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
+O SQL de criação do banco pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0). O nome do arquivo é CreateDBPostgres.sql.
 
 
 #Insert Aplicado nas Tabelas do Banco de Dados
@@ -84,6 +84,7 @@ Lembrando que a segunda carga foi feita com o banco já populado, enquanto a pri
 Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
 
 ##Inclusão do Script para criação de tabela e inserção dos dados
+O script de geração de dados está neste repositório do github, na pasta [MimAcher.GeradorDados](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.GeradorDados). O script de inserção está em [MimAcher.Postgres](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.Postgres). Conforme dito anteriormente, os Insert's foram feitos utilizando as functions do banco, que serão detalhadas posteriormente.
 
 #Tabelas e Principais consultas
 
