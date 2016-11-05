@@ -117,8 +117,10 @@ Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas ca
 ![](http://i.imgur.com/YGOXBuL.png) 
 
 ##Selects das views
+Não identificamos a necessidade de utilização de Views no nosso trabalho. As tabelas estão bem modularizadas e as informações necessárias ou podem ser obtidas através de um único Join, ou através de functions.
 
 ##Códigos das funções, asserções e triggers
+O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).
 
 ##Aplicação dos índices e testes de performance
 
