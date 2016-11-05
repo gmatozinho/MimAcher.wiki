@@ -111,8 +111,8 @@ Só temos 6 campus cadastrados manualmente.
 
 ###Participante_Aprender, Participante_Ensinar, Participante_Hobbie
 Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas cada uma. As três tabelas são idênticas, só especificam relações diferentes, por isso coloquei aqui o print de apenas uma.  
-`SELECT * FROM ma_participante_aprender fetch first 10 rows only;  `
-`SELECT * FROM ma_participante_ensinar fetch first 10 rows only;  `
+`SELECT * FROM ma_participante_aprender fetch first 10 rows only;  `  
+`SELECT * FROM ma_participante_ensinar fetch first 10 rows only;  `  
 `SELECT * FROM ma_participante_hobbie fetch first 10 rows only;`  
 ![](http://i.imgur.com/YGOXBuL.png) 
 
