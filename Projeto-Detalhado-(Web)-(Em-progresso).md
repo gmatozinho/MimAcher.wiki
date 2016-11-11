@@ -329,7 +329,7 @@ Resultado:
 Parâmetros:
 {
 	"listparticipanteensinar": [{
-		"cod_p_hobbie": 1,
+		"cod_p_ensinar": 1,
 		"cod_participante": 1,
 		"cod_item": 1
         }]
@@ -338,7 +338,7 @@ Parâmetros:
 Parâmetros:
 {
 	"listparticipanteensinar": [{
-		"cod_p_hobbie": 1,
+		"cod_p_ensinar": 1,
 		"cod_participante": 1,
 		"cod_item": 1
         }]
