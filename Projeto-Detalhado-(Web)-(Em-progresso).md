@@ -420,14 +420,62 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Descrição: Guardar a identificação do campus
 - Observação: A tabela permite identificar o campus por sua descrição
 
-####Campo: cod_campus
+####Coluna: cod_campus
 - Descrição: Código do campus
 - Tipo: Integer
 - Tamanho: Padrão Integer
 - Observações (PK/FK): PK, auto increment de passo 1
 
-####Campo: local
+####Coluna: local
 - Descrição: Descrição do nome do campus
 - Tipo: Varchar
 - Tamanho: 100
+- Observações (PK/FK): NOT NULL
+
+##Tabela Item 
+- Descrição: Guardar a identificação do Item
+- Observação: A tabela permite identificar o item por sua descrição
+
+####Coluna: cod_item
+- Descrição: Código do item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: nome
+- Descrição: Descrição do nome do item
+- Tipo: Varchar
+- Tamanho: 50
+- Observações (PK/FK): NOT NULL
+
+##Tabela Status_Relacao 
+- Descrição: Guardar a identificação do status da relação
+- Observação: A tabela permite identificar o status da relação por sua descrição
+
+####Coluna: cod_s_relacao
+- Descrição: Código do status da relação
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: nome
+- Descrição: Descrição do nome do status da relação
+- Tipo: Varchar
+- Tamanho: 50
+- Observações (PK/FK): NOT NULL
+
+##Tabela Area_Atuacao 
+- Descrição: Guardar a identificação da área de atuação
+- Observação: A tabela permite identificar a área de atuação por sua descrição
+
+####Coluna: cod_area_atuacao
+- Descrição: Código da área de atuação
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: nome
+- Descrição: Descrição do nome da área de atuação
+- Tipo: Varchar
+- Tamanho: 50
 - Observações (PK/FK): NOT NULL
