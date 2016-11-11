@@ -421,23 +421,23 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Observação: A tabela permite identificar o campus por sua descrição
 
 ###Campo:
-cod_campus
+- cod_campus
 ###Decrição:
-Código do campus
+- Código do campus
 ###Tipo:
-Integer
+- Integer
 ###Tamanho:
---
+- Padrão Integer
 ###Observações (PK/FK):
-PK, auto increment de passo 1
+- PK, auto increment de passo 1
 
 ###Campo:
-local
+- local
 ###Decrição:
-Descrição do nome do campus
+- Descrição do nome do campus
 ###Tipo:
-Varchar
+- Varchar
 ###Tamanho:
-100
+- 100
 ###Observações (PK/FK):
-NOT NULL
+- NOT NULL
