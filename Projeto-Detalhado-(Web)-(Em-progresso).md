@@ -376,40 +376,60 @@ Parâmetros:
 
 Para teste de identação de formato JSON utilize http://jsonlint.com.
 
-#Telas do sistema
-###Tela Inicial
-![Tela principal](http://i.imgur.com/zECUtnS.png)  
-Ao entrar no sistema, o usuário é levado a esta tela. Casos já esteja cadastrado, ele deve preencher os campos e clicar em Entrar. Caso contrário, deve clicar em Inscreva-se e será direcionado à tela de novo cadastro.
+#Telas do sistema Web
+###Tela Login
+![Tela Login](http://i.imgur.com/4Rafuva.png)  
+Ao acessar o sistema, o usuário é levado a esta tela e deverá digitar seu login (email) e senha para entrar no sistema.
 
-###Tela de Novo Cadastro
-![Tela Novo cadastro](http://i.imgur.com/aQlBbo9.png)  
-Nesta tela, o usuário preenche os dados de cadastro e deve clicar em Avançar para pular para a tela de escolher foto.
+###Tela de Gerenciamento de Usuário
+![Tela de Grid de Usuário](http://i.imgur.com/vWtYgBJ.png)  
+![Tela de Cadastro/Edição de Usuário](http://i.imgur.com/K6mRdK1.png)  
+Nestas telas são exibidos na grid os usuários já cadastros e uma tela de cadastro/edição de Usuário contendo os campos de email e senha.
 
-###Tela de Escolher Foto
-![Tela de escolher foto](http://i.imgur.com/2yK4iRn.png)  
-Nesta tela o usuário pode (ou não) escolher uma foto clicando na imagem vazia, e clicar em avançar para ir para a tela de cadastrar gostos.
+###Tela de Gerenciamento de Participante
+![Tela de Grid de Participante](http://i.imgur.com/WyE9sEc.png)  
+![Tela de Cadastro/Edição de Participante](http://i.imgur.com/NKqfOxw.png)  
+Nestas telas são exibidos na grid os participantes já cadastros e uma tela de cadastro/edição de Participante contendo os campos de nome, data de nascimento, telefone, latitude, longitude, email e campus.
 
-###Telas de cadastrar gostos, aprender e ensinar
-![Gostos, ensinar, aprender](http://i.imgur.com/3KQErRR.png)  
-Nessas telas, o usuário indica do que gosta, o que quer aprender e o que pode ensinar, nesta sequencia. Após passar pelas 3 telas clicando em OK, o usuário é direcionado para a tela de matchs (WIP)
+###Tela de Gerenciamento de NAC
+![Tela de Grid de NAC](http://i.imgur.com/Z6KVGVw.png)  
+![Tela de Cadastro/Edição de NAC](http://i.imgur.com/OTGICMD.png)  
+Nestas telas são exibidos na grid os NACs já cadastros e uma tela de cadastro/edição de NAC contendo os campos de nome do representante, telefone, email e campus.
 
-###Tela dos Resultados do match
-![Tela Resultados](http://i.imgur.com/mRdd62C.png)  
-Nessa tela será exibido os usuários com interesses compatíveis, dentre outras palavras, serão listados usuários que tenham gostos iguais aos seus, usuários que queiram ensinar o que você quer aprender e usuários que querem aprender o que você quer ensinar.
-Você poderá selecionar qual categoria você quer através deste TabHost, que está dividido em gosto, aprender e ensinar.
+###Tela de Gerenciamento de Área de Atuação
+![Tela de Grid de Área de Atuação](http://i.imgur.com/EY3GooY.png)  
+![Tela de Cadastro/Edição de Área de Atuação](http://i.imgur.com/8xNLLAc.png)  
+Nestas telas são exibidos na grid das Áreas de Atuação já cadastros e uma tela de cadastro/edição de Área de Atuação contendo os campos de nome da Área de Atuação.
 
-###Perfil do match
-![Perfil match](http://i.imgur.com/8iMGp3k.png)  
-Ao encontrar alguém com interesses compatíveis, o usuário pode clicar na foto ou nome do match para visualizar seus dados nesta tela.
+###Tela de Gerenciamento de NAC e Área de Atuação
+![Tela de Grid de NAC e Área de Atuação](http://i.imgur.com/hfSsnb6.png)  
+![Tela de Cadastro/Edição de NAC e Área de Atuação](http://i.imgur.com/oVQw424.png)  
+Nestas telas são exibidos na grid de NACs e Áreas de Atuação já cadastros e uma tela de cadastro/edição de NAC e Área de Atuação contendo os campos de nome do representante e da Área de Atuação.
 
-###Perfil do usuário
-![Tela perfil](http://i.imgur.com/Lsr5V1d.png)  
-Ao clicar na sua própria foto, o usuário é direcionado a esta tela, onde pode visualizar seus dados e solicitar alteração de senha.
+###Tela de Gerenciamento de Campus
+![Tela de Grid de Campus](http://i.imgur.com/cyMnCkz.png)  
+![Tela de Cadastro/Edição de Campus](http://i.imgur.com/XLUAyUR.png)  
+Nestas telas são exibidos na grid de Campus já cadastros e uma tela de cadastro/edição de Campus contendo o campo de nome do Campus.
 
-###Tela de alterar senha
-![Tela alterar senha](http://i.imgur.com/sh3tlBq.png)  
-Nesta tela, o usuário pode alterar sua senha preenchendo os campos com o mesmo valor e clicando em Confirmar.
+###Tela de Gerenciamento de Item
+![Tela de Grid de Item](http://i.imgur.com/realS9N.png)  
+![Tela de Cadastro/Edição de Item](http://i.imgur.com/R7FyhOw.png)  
+Nestas telas são exibidos na grid de Item já cadastros e uma tela de cadastro/edição de Item contendo o campo de nome do Item.
 
+###Tela de Gerenciamento de Participante/Aprender
+![Tela de Grid de Participante/Aprender](http://i.imgur.com/DXOXqom.png)  
+![Tela de Cadastro/Edição de Participante/Aprender](http://i.imgur.com/nESoCQJ.png)  
+Nestas telas são exibidos na grid de Participante/Aprender contendo uma associação de o nome do participante com o item que deseja para aprender.
+
+###Tela de Gerenciamento de Participante/Ensinar
+![Tela de Grid de Participante/Ensinar](http://i.imgur.com/I0yRgS7.png)  
+![Tela de Cadastro/Edição de Participante/Ensinar](http://i.imgur.com/xyBnPDA.png)  
+Nestas telas são exibidos na grid de Participante/Ensinar os registros já cadastros e uma tela de cadastro/edição de Participante/Ensinar contendo uma associação de o nome do participante com o item que deseja para ensinar.
+
+###Tela de Gerenciamento de Participante/Hobbie
+![Tela de Grid de Participante/Hobbie](http://i.imgur.com/nXYL9IE.png)  
+![Tela de Cadastro/Edição de Participante/Hobbie](http://i.imgur.com/ZZ8sw4p.png)  
+Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadastros e uma tela de cadastro/edição de Participante/Hobbie contendo uma associação de o nome do participante com o item que deseja para hobbie.
 
 #Modelo do banco de dados
 [[http://i.imgur.com/al2bXwi.png]]
