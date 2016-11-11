@@ -13,25 +13,6 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * No sistema web, os NAC's buscam informações sobre os participantes, logo estes estão presentes;
 * No sistema mobile, os participantes se associam à campus. Na implementação, como temos uma relação de 1:1 entre NAC e Campus, estas duas entidades são reunidas numa única tabela. Logo, as informações do NAC acabam sendo levadas conjuntamente para o sistema mobile. 
 
-###Diagrama de Projeto de Visão
-
-[[http://i.imgur.com/AHSZtU3.png]]
-
-### Diagrama 1 - Participante com Perfil cadastrado
-![aluno_c/perfil](http://i.imgur.com/Dyi0xS3.png)
-
-### Diagrama 2 - Participante sem Perfil cadastrado
-![aluno_s/perfil](http://i.imgur.com/D0An7Jb.png)
-
-### Diagrama 3 - NAC cadastrado
-![nac_cadastrado](http://i.imgur.com/mSoAMuQ.png)
-
-### Diagrama 4 - Combinações de Alunos
-![match](http://i.imgur.com/CgrGlig.png)
-
-### Diagrama 5 - Relação de NACs
-![relação_nacs](http://i.imgur.com/aqXYDqL.png)
-
 #Descrição das tecnologias utilizadas
 * [_Ext.Net_](http://ext.net/) - é uma biblioteca utilizada para desenvolvimento de formulários, gráficos, grid master details e comunicação com servidor AspNet Webforms.  
 * [_Subgurim_](http://en.googlemaps.subgurim.net/) - é uma biblioteca C# para visualização de dados espaciais em mapas do Google em ambiente web.  
@@ -435,3 +416,27 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 [[http://i.imgur.com/al2bXwi.png]]
 
 #Dicionário de dados
+##Tabela Campus 
+- Descrição: Guardar a identificação do campus
+- Observação: A tabela permite identificar o campus por sua descrição;
+###Campo:
+####cod_campus
+###Decrição:
+####Código do campus
+###Tipo:
+####Integer
+###Tamanho:
+#####--
+####Observações (PK/FK):
+####PK, auto increment de passo 1;
+
+###Campo:
+####local
+###Decrição:
+####Descrição do nome do campus
+###Tipo:
+####Varchar
+###Tamanho:
+#####100
+####Observações (PK/FK):
+####NOT NULL
