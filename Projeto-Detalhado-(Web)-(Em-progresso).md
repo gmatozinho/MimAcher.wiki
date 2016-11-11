@@ -418,7 +418,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 #Dicionário de dados
 ##Tabela Campus 
 - Descrição: Guardar a identificação do campus
-- Observação: A tabela permite identificar o campus por sua descrição;
+- Observação: A tabela permite identificar o campus por sua descrição
 ###Campo:
 ####cod_campus
 ###Decrição:
@@ -428,7 +428,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 ###Tamanho:
 #####--
 ####Observações (PK/FK):
-####PK, auto increment de passo 1;
+####PK, auto increment de passo 1
 
 ###Campo:
 ####local
