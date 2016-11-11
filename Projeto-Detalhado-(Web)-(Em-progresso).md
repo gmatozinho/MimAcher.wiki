@@ -419,24 +419,25 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 ##Tabela Campus 
 - Descrição: Guardar a identificação do campus
 - Observação: A tabela permite identificar o campus por sua descrição
-###Campo:
-####cod_campus
-###Decrição:
-####Código do campus
-###Tipo:
-####Integer
-###Tamanho:
-#####--
-####Observações (PK/FK):
-####PK, auto increment de passo 1
 
 ###Campo:
-####local
+cod_campus
 ###Decrição:
-####Descrição do nome do campus
+Código do campus
 ###Tipo:
-####Varchar
+Integer
 ###Tamanho:
-#####100
-####Observações (PK/FK):
-####NOT NULL
+--
+###Observações (PK/FK):
+PK, auto increment de passo 1
+
+###Campo:
+local
+###Decrição:
+Descrição do nome do campus
+###Tipo:
+Varchar
+###Tamanho:
+100
+###Observações (PK/FK):
+NOT NULL
