@@ -420,13 +420,13 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Descrição: Guardar a identificação do campus
 - Observação: A tabela permite identificar o campus por sua descrição
 
-###Campo: cod_campus
+####Campo: cod_campus
 - Descrição: Código do campus
 - Tipo: Integer
 - Tamanho: Padrão Integer
 - Observações (PK/FK): PK, auto increment de passo 1
 
-###Campo: local
+####Campo: local
 - Descrição: Descrição do nome do campus
 - Tipo: Varchar
 - Tamanho: 100
