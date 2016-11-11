@@ -413,7 +413,7 @@ Nestas telas são exibidos na grid de Participante/Ensinar os registros já cada
 Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadastros e uma tela de cadastro/edição de Participante/Hobbie contendo uma associação de o nome do participante com o item que deseja para hobbie.
 
 #Modelo do banco de dados
-[[http://i.imgur.com/v4EIb7W.png]]
+[[http://i.imgur.com/gtEHrKV.png]]
 
 #Dicionário de dados
 ##Tabela Campus 
