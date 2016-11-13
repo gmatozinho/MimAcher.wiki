@@ -81,6 +81,10 @@ Após diversar otimizações nas procedures visando aumento na performance, o te
 
 ![Tempo total](http://i.imgur.com/8co2DRp.png)
 Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
+Já no SQL Server, tivemos o seguinte resultado:  
+![](http://i.imgur.com/T6CiZNA.png)
+Diferença razoável, né?  
+
 Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
 
 ##Inclusão do Script para criação de tabela e inserção dos dados
