@@ -274,7 +274,8 @@ Resultado:
 	"data": [{
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
 	}
 }
 ###### /participantehobbie/add [POST]
@@ -283,7 +284,8 @@ Parâmetros:
 	"listparticipantehobbie": [{
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
         }]
 }
 ###### /participantehobbie/update [POST]
@@ -292,7 +294,18 @@ Parâmetros:
 	"listparticipantehobbie": [{
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
+        }]
+}
+###### /participantehobbie/delete [POST]
+Parâmetros:
+{
+	"listparticipantehobbie": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 1,
+		"cod_item": 1,
+		"cod_s_relacao": 2
         }]
 }
 
@@ -303,7 +316,8 @@ Resultado:
 	"data": [{
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
 	}]
 }
 ###### /participanteensinar/add [POST]
@@ -312,7 +326,8 @@ Parâmetros:
 	"listparticipanteensinar": [{
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
         }]
 }
 ###### /participanteensinar/update [POST]
@@ -321,7 +336,18 @@ Parâmetros:
 	"listparticipanteensinar": [{
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
+        }]
+}
+###### /participanteensinar/delete [POST]
+Parâmetros:
+{
+	"listparticipanteensinar": [{
+		"cod_p_ensinar": 1,
+		"cod_participante": 1,
+		"cod_item": 1,
+		"cod_s_relacao": 2
         }]
 }
 
@@ -332,7 +358,8 @@ Resultado:
 	"data": [{
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
 	}]
 }
 ###### /participanteaprender/add [POST]
@@ -341,7 +368,8 @@ Parâmetros:
 	"listparticipanteaprender": [{
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
         }]
 }
 ###### /participanteaprender/update [POST]
@@ -350,10 +378,21 @@ Parâmetros:
 	"listparticipanteaprender": [{
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
-		"cod_item": 1
+		"cod_item": 1,
+		"cod_s_relacao": 1
         }]
 }
+###### /participanteaprender/delete [POST]
+Parâmetros:
+{
+	"listparticipanteaprender": [{
+		"cod_p_aprender": 1,
+		"cod_participante": 1,
+		"cod_item": 1,
+		"cod_s_relacao": 2
 
+        }]
+}
 
 Para teste de identação de formato JSON utilize http://jsonlint.com.
 
@@ -430,7 +469,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Descrição: Descrição do nome do campus
 - Tipo: Varchar
 - Tamanho: 100
-- Observações (PK/FK): NOT NULL
+- Observações NOT NULL
 
 ##Tabela Item 
 - Descrição: Guardar a identificação do Item
@@ -446,7 +485,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Descrição: Descrição do nome do item
 - Tipo: Varchar
 - Tamanho: 50
-- Observações (PK/FK): NOT NULL
+- Observações NOT NULL
 
 ##Tabela Status_Relacao 
 - Descrição: Guardar a identificação do status da relação
@@ -462,7 +501,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Descrição: Descrição do nome do status da relação
 - Tipo: Varchar
 - Tamanho: 50
-- Observações (PK/FK): NOT NULL
+- Observações NOT NULL
 
 ##Tabela Area_Atuacao 
 - Descrição: Guardar a identificação da área de atuação
@@ -478,4 +517,178 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Descrição: Descrição do nome da área de atuação
 - Tipo: Varchar
 - Tamanho: 50
-- Observações (PK/FK): NOT NULL
+- Observações NOT NULL
+
+##Tabela NAC_Area_Atuacao 
+- Descrição: Guardar a relação entre um NAC e uma de área de atuação
+- Observação: A tabela permite identificar a relação entre NAC e área de atuação por relação entre chaves estrangeiras.
+
+####Coluna: cod_nac_area_atuacao
+- Descrição: Código que identifica uma relação de NAC e área de atuação
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: cod_nac
+- Descrição: Código que identifica um NAC
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_area_atuacao
+- Descrição: Código que identifica uma área de atuação
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+##Tabela Participante_Ensinar 
+- Descrição: Guardar a relação entre o que um participante deseja ensinar para alguém
+- Observação: A tabela permite identificar a relação entre Participante e item por relação entre chaves estrangeiras
+
+####Coluna: cod_p_ensinar
+- Descrição: Código que identifica uma relação de Participante e item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: cod_participante
+- Descrição: Código que identifica um Participante
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_item
+- Descrição: Código que identifica um item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_s_relacao
+- Descrição: Código que identifica o status da relação que a entidade representa
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+##Tabela Participante_Aprender 
+- Descrição: Guardar a relação entre o que um participante deseja aprender
+- Observação: A tabela permite identificar a relação entre Participante e item por relação entre chaves estrangeiras
+
+####Coluna: cod_p_aprender
+- Descrição: Código que identifica uma relação de Participante e item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: cod_participante
+- Descrição: Código que identifica um Participante
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_item
+- Descrição: Código que identifica um item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_s_relacao
+- Descrição: Código que identifica o status da relação que a entidade representa
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+##Tabela Participante_hobbie
+- Descrição: Guardar a relação entre o que um participante deseja ter como hobbie
+- Observação: A tabela permite identificar a relação entre Participante e item por relação entre chaves estrangeiras
+
+####Coluna: cod_p_hobbie
+- Descrição: Código que identifica uma relação de Participante e item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: cod_participante
+- Descrição: Código que identifica um Participante
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_item
+- Descrição: Código que identifica um item
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_s_relacao
+- Descrição: Código que identifica o status da relação que a entidade representa
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+##Tabela Usuario
+- Descrição: Guardar informação pertinente a um usuário que pode logar no sistema
+- Observação: A tabela permite identificar quais são os usuário que podem logar no sistema
+
+####Coluna: cod_usuario
+- Descrição: Código que identifica um usuário
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: e_mail
+- Descrição: Descrição do email do usuário
+- Tipo: Varchar
+- Tamanho: 100
+- Observações NOT NULL
+
+####Coluna: senha
+- Descrição: Descrição da senha do usuário
+- Tipo: Varchar
+- Tamanho: 50
+- Observações NOT NULL
+
+##Tabela Participante
+- Descrição: Guardar a informação pertinente um participante
+- Observação: A tabela permite identificar quais serão os participantes envolvidos no sistema
+
+####Coluna: cod_participante
+- Descrição: Código que identifica um participante
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+####Coluna: cod_usuario
+- Descrição: Código que identifica um usuário a que o participante está associado
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: cod_campus
+- Descrição: Código que identifica um campus a que o participante está associado
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK NOT NULL
+
+####Coluna: nome
+- Descrição: Campo que armazena o nome do participante
+- Tipo: Varchar
+- Tamanho: 100
+- Observações NOT NULL
+
+####Coluna: telefone
+- Descrição: Campo que armazena o número de telefone do participante
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações NOT NULL
+
+####Coluna: dt_nascimento
+- Descrição: Campo que armazena a data de nascimento do participante
+- Tipo: Datetime
+- Tamanho: Padrão Datetime
+- Observações NOT NULL
+
+####Coluna: geolocalizacao
+- Descrição: Campo que armazena a coordenada de onde o participante está localizado
+- Tipo: GEOMETRY
+- Tamanho: Padrão Geometry
+- Observações NOT NULL
