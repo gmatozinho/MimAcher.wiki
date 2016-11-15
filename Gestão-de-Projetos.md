@@ -1,12 +1,18 @@
 #Introdução
 
-O propósito do processo Gestão de Projetos é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto. Com o lançamento da aba Projects no GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.
+O propósito do processo Gestão de Projetos é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto.
+
+#Metodologia
+
+Com o lançamento da aba Projects no GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.
 
 Aliado a esta ferramenta de Projects, utilizamos os issues (problemas), já que de certa forma nossos cards são problemas que devemos resolver e/ou tarefas que devemos concluir, aliados a este issues usamos as labels (etiquetas), para registrar a qual domínio ele pertence, sua prioridade e também seu estado(em progresso, finalizado, pronto para iniciar,etc). Também utilizamos as milestones (marcos), que seriam as nossos sprints (etapas). 
 
 O interessante destes milestones, é que podemos vincular issues neles e a medida que vamos setando o issue como closed, que indica que o problema foi resolvido, a porcentagem de conclusão do milestone aumenta, o que indica que estamos mais próximos de completar nossa etapa, podemos assim acompanhar nossa situação em determinado sprint. Aliado a este sistema do github, utilizamos o [waffle](https://waffle.io/) que é semelhante ao Kanban, e utilizamos ele para controlar nosso projeto, pois torna a visualização mais clara e é mais simples de utilizar, e também possui sincronia automática com o github. 
  
 Logicamente nossa gestão de projeto sofre modificações antes do término do projeto. Todo projeto evolui e é necessário se adequar e para isso inserimos novas tarefas e/ou modificamos as tarefas existentes.
+
+# Objetivos
 
 Preparamos todo este aparato, buscando obter os seguintes resultados, descritos pela MPS.BR:
 
