@@ -20,7 +20,6 @@ Preparamos todo este aparato, buscando obter os seguintes resultados, descritos 
 * GPR 2. As tarefas e os produtos de trabalho do projeto são dimensionados utilizando métodos apropriados;
 * GPR 3. O modelo e as fases do ciclo de vida do projeto são definidos;
 * GPR 4. O esforço e o custo para a execução das tarefas e dos produtos de trabalho são estimados com base em dados históricos ou referências técnicas;
-* GPR 4. O planejamento e as estimativas das tarefas do projeto são feitos baseados no repositório de estimativas e no conjunto de ativos de processo organizacional;
 * GPR 5. O cronograma do projeto, incluindo a definição de marcos e pontos de controle, são estabelecidos e mantidos;
 * GPR 6. Os riscos do projeto são identificados e o seu impacto, probabilidade de ocorrência e prioridade de tratamento são determinados e documentados;
 * GPR 7. Os recursos humanos para o projeto são planejados considerando o perfil e o conhecimento necessários para executá-lo;
