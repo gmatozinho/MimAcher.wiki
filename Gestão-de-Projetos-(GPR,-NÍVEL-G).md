@@ -35,7 +35,9 @@ Preparamos todo este aparato, buscando obter os seguintes resultados, descritos 
 * GPR 18. Registros de problemas identificados e o resultado da análise de questões pertinentes, incluindo dependências críticas, são estabelecidos e tratados com as partes interessadas;
 * GPR 19. Ações para corrigir desvios em relação ao planejado e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão; 
 
+Links para acompanhar Nossa Gestão de Projetos:
 
-Waffle : [MimAcher](https://waffle.io/gmatozinho/MimAcher)  
+[Waffle](https://waffle.io/gmatozinho/MimAcher)  
 [Projects](https://github.com/gmatozinho/MimAcher/projects) (* Os processos finalizados tiveram cards excluídos)  
-[Milestones](https://github.com/gmatozinho/MimAcher/milestones)  
+[Milestones](https://github.com/gmatozinho/MimAcher/milestones)
+  
