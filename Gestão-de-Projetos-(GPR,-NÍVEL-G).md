@@ -36,6 +36,6 @@ Preparamos todo este aparato, buscando obter os seguintes resultados, descritos 
 * GPR 19. Ações para corrigir desvios em relação ao planejado e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão; 
 
 
-Waffle : [MimAcher](https://waffle.io/gmatozinho/MimAcher)
-[Projects](https://github.com/gmatozinho/MimAcher/projects) (* Os processos finalizados tiveram cards excluídos)
-[Milestones](https://github.com/gmatozinho/MimAcher/milestones)
+Waffle : [MimAcher](https://waffle.io/gmatozinho/MimAcher)  
+[Projects](https://github.com/gmatozinho/MimAcher/projects) (* Os processos finalizados tiveram cards excluídos)  
+[Milestones](https://github.com/gmatozinho/MimAcher/milestones)  
