@@ -158,21 +158,34 @@ Tempo restore (sql)
 Aproximadamente 54 segundos.
 
 ##Aplicação dos índices e testes de performance
-###Definição dos índices
+###Definição dos índices potenciais
 O grupo fez uma análise das principais operações à serem utilizadas no bancos. Como nós optamos por criar funções para as principais consultas e operações, foram levadas em conta principalmente as consultas realizadas por tais funções. Segue abaixo a lista de campos com índices e suas justificativas:
 
-* email (ma_usuario): a busca por email é realizada constantemente nos procedimentos de cadastro de novo usuário e login de usuário existente;
-* cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente;
-* cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuário. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante.  
+* email (ma_usuario): a busca por email é realizada constantemente nos procedimentos de cadastro de novo usuário e login de usuário existente. O impacto maior seria no tempo de cadastro de usuário, mas este processo é mais raro que o login, logo deve haver ganho de performance geral;
+* cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente. Novamento, o impacto é no tempo de cadastro, mas os ganhos nos casos de uso mais comuns (login e match) justificam o índice;
+* cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuário. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante. Entretanto, esse índice foi descartado, já que os itens de interesse de um participante podem ser alterados à qualquer instante, então o ganho na busca pode não compensar o suficiente já que a alteração pode ocorrer à qualquer momento. Além disso, esse índice impactaria ainda mais no tempo de cadastro de novo participante, e como os dois primeiros índices já impactam nesse tempo, preferimos descartar este índice para diminuir o risco de fugir das nossas métricas de qualidade (ver seção de Gerência de Qualidade para mais detalhes).
 
 ###Testes realizados
 * Carga de 20 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
 * Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
-* Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_item.
+* Consulta dos matchs em 3 itens diferentes: para testar o impacto dos índices na velocidade de consulta na view dados_participante.  
+
+###Testes realizados
+* Teste 1: Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
+* Teste 2: Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
+* Teste 3: Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_item.
+As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e set statistics time on/off para o SQL Server.  
+Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
 
 ###Performance sem índices
-
-
+Postgres
+* Tempo teste 1: 376ms
+* Tempo teste 2: 352.275ms
+* Tempo teste 3: 2.321ms
+  SQL Server
+* Tempo teste 1: 102s
+* Tempo teste 2: 615ms
+* Tempo teste 3: 1494ms
 ###Performance com índices
 
 
