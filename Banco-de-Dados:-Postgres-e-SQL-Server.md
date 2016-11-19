@@ -165,6 +165,11 @@ O grupo fez uma análise das principais operações à serem utilizadas no banco
 * cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente;
 * cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuário. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante.  
 
+###Testes realizados
+* Carga de 20 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
+* Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
+* Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_item.
+
 ###Performance sem índices
 
 
