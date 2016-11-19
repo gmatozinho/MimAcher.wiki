@@ -171,7 +171,7 @@ As comparação dos campos com índice lida apenas com comparação de igualdade
 * Teste 1 - Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
 * Teste 2 - Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
 * Teste 3 - Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_usario ao montar a View dados_participante para o procedimento de match.
-As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e as queries foram executadas normalmante no SQL Server, limpando o cache entre uma execução e outra.  
+As consultas foram feitas no PGAdmin3 e SQL Server Management Studio.    
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
 O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 3 encontram-se no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
