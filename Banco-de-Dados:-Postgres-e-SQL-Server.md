@@ -196,7 +196,16 @@ SQL Server
 
 
 ###Performance com índices
+Postgres
+* Tempo teste 1: 43s
+* Tempo teste 2: 343ms
+* Tempo teste 3: 5404ms
 
+
+SQL Server
+* Tempo teste 1: 79s
+* Tempo teste 2: 165ms
+* Tempo teste 3: 1225ms
 
 ###Conclusão
 
