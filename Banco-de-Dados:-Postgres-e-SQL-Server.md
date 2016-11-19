@@ -199,7 +199,7 @@ SQL Server
 Postgres
 * Tempo teste 1: 43s
 * Tempo teste 2: 343ms
-* Tempo teste 3: 5404ms
+* Tempo teste 3: 2634ms
 
 
 SQL Server
@@ -218,7 +218,7 @@ Novamente, o Postgres obteve um ganho de performance massivo graças aos índice
 
 
 ###Teste 3
-Esse teste foi o que mais surpreendeu. Nós havíamos suposto que a performance aumentaria, já que a view de onde obtemos os dados de match é "montada" utilizando um join entre as tabelas ma_usuario e ma_participante no campo cod_usuario, onde foram criados os dois índices. Entretanto, não houve ganho algum. A queda de performance no Postgres foi provavelmente pontual, já que não há razão para tal.  
+Esse teste foi o que mais surpreendeu. Nós havíamos suposto que a performance aumentaria, já que a view de onde obtemos os dados de match é "montada" utilizando um join entre as tabelas ma_usuario e ma_participante no campo cod_usuario, onde foram criados os dois índices. Entretanto, não houve ganho algum.  
 Pesquisando sobre como é feita a implementação de Views em ambos os bancos, não obtivemos resultados conclusivos. No caso do Postgres, Views são implementadas como Rules, que deveriam refletir o ganho de performance com o índice (visto que, na prática, acaba sendo utilizada um subconsulta). O mesmo ocorre com o SQL Server. Em ambos os casos, poderiam ser utilizadas Views Materializadas com índices, o que com certeza geraria o ganho de performance esperado, mas em contrapartida geraria duplicidade de dados no banco e consequentemente aumento no tamanho do mesmo.  
 
 ##Análise de dados com Orange
