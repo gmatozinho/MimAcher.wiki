@@ -168,14 +168,9 @@ O grupo fez uma análise das principais operações à serem utilizadas no banco
 As comparação dos campos com índice lida apenas com comparação de igualdade, logo foi considerado o tipo de índice HASH para ambos os índices aplicados. Entretanto, conforme ensinado pelo professor, os índices HASH podem gerar falhas onde as transações ficariam comprometidas. Como nosso sistema é de alta disponibilidade e com uma alta taxa de transações, optamos então pelo tipo de índice BTREE. Não foram utilizados índices concorrentes.  
 
 ###Testes realizados
-* Carga de 20 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
-* Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
-* Consulta dos matchs em 3 itens diferentes: para testar o impacto dos índices na velocidade de consulta na view dados_participante.  
-
-###Testes realizados
-* Teste 1: Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
-* Teste 2: Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
-* Teste 3: Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_usario ao montar a View dados_participante para o procedimento de match.
+* Teste 1 - Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
+* Teste 2 - Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
+* Teste 3 - Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_usario ao montar a View dados_participante para o procedimento de match.
 As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e set statistics time on/off para o SQL Server.  
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
