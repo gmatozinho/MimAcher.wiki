@@ -16,14 +16,14 @@ Como nosso projeto guarda os dados num banco de dados disponível via webservice
 ##Notação Entidade Relacionamento
 ![Modelo Conceitual](http://i.imgur.com/wTWrzs3.jpg)
 
-##Notacao UML
+##Notação UML
 ![diagrama de classe](http://i.imgur.com/1grgBpM.png)
 
 #Decisões de projeto
 * Imagem: decidimos guardar as imagens em uma tabela separada. Na verdade, não guardamos a imagem no banco de dados, e sim o path onde esta imagem pode ser encontrada no diretório do servidor
 * Participante_Aprender, Participante_Ensinar e Participante_Hobbie: escolhemos centralizar os itens numa única tabela e guardar as relações em tabelas separadas para facilitar a utilização do banco nas funções de match do aplicativo mobile e aumentar a clareza na visualização do banco
-* Usuario: escolhemos centralizar o login tanto de participante quanto NAC em uma única tabela, de forma a facilitar a modularização do código e aplicação de criptografia no futuro
-* Area_atuação: resolvemos guardar as areas de atuação dos NAC separadamente para facilitar a criação de relações entre NAC's num projeto futuro
+* Usuario: escolhemos centralizar o login tanto de participante quanto NAC em uma única tabela, para facilitar modularizar o código e a aplicação de criptografia no futuro
+* Area_atuação: resolvemos guardar as áreas de atuação dos NAC separadamente para facilitar a criação de relações entre NAC's num projeto futuro
 
 #Descrição dos dados
 ###Usuário
@@ -71,141 +71,175 @@ O SQL de criação do banco pode ser encontrado no nosso [Dropbox](https://www.d
 
 #Insert Aplicado nas Tabelas do Banco de Dados
 
-##Detalhamento das Informações
+##Detalhamento das Informações  
 
 O nosso grupo optou por construir nossa própria biblioteca de geração de dados, focada diretamente no escopo do nosso trabalho. Para tal, foram utilizados três listas contendo todos os nomes, nomes do meio e sobrenomes registrados nos Estados Unidos.  
+
 Essa biblioteca gera objetos do tipo participante (utilizados pelo sistema mobile para trabalhar com os participantes inscritos no aplicativo), e foi implementado um cursor para cada banco onde são feitas a carga de dados para o banco.  
 Nosso grupo optou por fazer a carga utilizando as funções que serão posteriormente citadas, construídas especificamente para ser utilizadas em testes. Essas funções fazem verificação de dados no banco para validar uma inserção, por isso são bem mais lentas que um INSERT cru.  
-O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil participantes, cada um gerando um total de 1 milhão de linhas em cada uma das três tabelas de relações entre participante/item.  
-Após diversar otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
 
-![Tempo total](http://i.imgur.com/8co2DRp.png)
+O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil participantes, cada um gerando um total de 1 milhão de linhas em cada uma das três tabelas de relações entre participante/item.  
+Após diversas otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
+
+![Tempo total](http://i.imgur.com/8co2DRp.png)  
+
 Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
 Já no SQL Server, tivemos o seguinte resultado:  
-![](http://i.imgur.com/T6CiZNA.png)
+
+![](http://i.imgur.com/T6CiZNA.png)  
 Diferença razoável, né?  
 
 Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.
 
-##Inclusão do Script para criação de tabela e inserção dos dados
+##Inclusão do Script para criação de tabela e inserção dos dados  
+
 O script de geração de dados está neste repositório do github, na pasta [MimAcher.GeradorDados](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.GeradorDados). O script de inserção está em [MimAcher.Postgres](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.Postgres). Conforme dito anteriormente, os Insert's foram feitos utilizando as functions do banco, que serão detalhadas posteriormente.
 
 #Tabelas e Principais consultas
 
-##Selects das tabelas
-###Usuario
+##Selects das tabelas  
+
+###Usuario 
+
 `SELECT * FROM ma_usuario fetch first 10 rows only`   
 ![](http://i.imgur.com/4UrOn9y.png)
 
-###Participante
+###Participante  
+
 `SELECT * FROM ma_participante fetch first 10 rows only`  
 ![](http://i.imgur.com/Q6Vr5pE.png)
 
-###NAC e NAC_AREA_ATUACAO
+###NAC e NAC_AREA_ATUACAO  
+
 Referente ao sistema Web. Não impacta nos testes e a quantidade é pequena (menor que 20), e por isso não preenchemos.
 
-###Item
+###Item  
+
 `SELECT * FROM ma_item fetch first 10 rows only`  
 ![](http://i.imgur.com/uRelUJo.png)
 
-###Campus
+###Campus  
+
 Só temos 6 campus cadastrados manualmente.  
 `SELECT * FROM ma_campus fetch first 10 rows only`  
 ![](http://i.imgur.com/16h4FpJ.png)
 
-###Participante_Aprender, Participante_Ensinar, Participante_Hobbie
+###Participante_Aprender, Participante_Ensinar, Participante_Hobbie  
+
 Essas são as principais tabelas, contendo no mínimo 1.5 milhão de entradas cada uma. As três tabelas são idênticas, só especificam relações diferentes, por isso coloquei aqui o print de apenas uma.  
 `SELECT * FROM ma_participante_aprender fetch first 10 rows only;  `  
 `SELECT * FROM ma_participante_ensinar fetch first 10 rows only;  `  
 `SELECT * FROM ma_participante_hobbie fetch first 10 rows only;`  
 ![](http://i.imgur.com/YGOXBuL.png) 
 
-##Selects das views
+##Selects das views  
+
 Temos uma única view no nosso trabalho, que junta os dados de um participante que são informados em caso de combinação.  
 `SELECT * FROM dados_participante fetch first 10 rows only;`  
 ![](http://i.imgur.com/l1QeRh4.png)
 
-##Códigos das funções, asserções e triggers
-O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
-Temos, no total, 7 functions (1 para inserir novo usuario, 3 para inserir as relações de interesse desse novo usuário e 3 para obter os diferentes casos de match) e uma trigger (que impede que um email esteja associado tanto a um usuario quanto a um NAC).  
+##Códigos das funções, asserções e triggers  
 
-##Backup do banco de dados
+O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
+Temos, no total, 7 functions (1 para inserir novo usuário, 3 para inserir as relações de interesse desse novo usuário e 3 para obter os diferentes casos de match) e uma trigger (que impede que um email esteja associado tanto a um usuário quanto a um NAC).  
+
+##Backup do banco de dados  
+
 Comando (backup)  
+
 ![](http://i.imgur.com/jWrmWuS.png)
 
 Comando (sql)  
+
 ![](http://i.imgur.com/yqZbBQ7.png)
 
-Tempo de execução  
+Tempo de execução 
+ 
 Aproximadamente 15 segundos nos 2 casos  
 
 Tamanho do arquivo gerado (backup)  
+  
 ![](http://i.imgur.com/gzp6s5f.png)
 
 Tamanho do arquivo gerado (sql)  
+  
 ![](http://i.imgur.com/7MGxfUq.png)
 
 Comando restore (backup)  
+  
 ![](http://i.imgur.com/uIJrx7B.png)
 
 Tempo restore (backup)  
+ 
 Aproximadamente 40 segundos.  
 
 Comando restore (sql)  
+  
 ![](http://i.imgur.com/JBpeL4x.png)
 
 Tempo restore (sql)  
+  
 Aproximadamente 54 segundos.
 
-##Aplicação dos índices e testes de performance
-###Definição dos índices potenciais
+##Aplicação dos índices e testes de performance  
+
+###Definição dos índices potenciais  
+
 O grupo fez uma análise das principais operações à serem utilizadas no bancos. Como nós optamos por criar funções para as principais consultas e operações, foram levadas em conta principalmente as consultas realizadas por tais funções. Segue abaixo a lista de campos com índices e suas justificativas:
 
 * email (ma_usuario): a busca por email é realizada constantemente nos procedimentos de cadastro de novo usuário e login de usuário existente. O impacto maior seria no tempo de cadastro de usuário, mas este processo é mais raro que o login, logo deve haver ganho de performance geral;
-* cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente. Novamento, o impacto é no tempo de cadastro, mas os ganhos nos casos de uso mais comuns (login e match) justificam o índice;
 
- 
+* cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente. Novamente, o impacto é no tempo de cadastro, mas os ganhos nos casos de uso mais comuns (login e match) justificam o índice;
+
 As comparação dos campos com índice lida apenas com comparação de igualdade, logo foi considerado o tipo de índice HASH para ambos os índices aplicados. Entretanto, conforme ensinado pelo professor, os índices HASH podem gerar falhas onde as transações ficariam comprometidas. Como nosso sistema é de alta disponibilidade e com uma alta taxa de transações, optamos então pelo tipo de índice BTREE. Não foram utilizados índices concorrentes.  
 
-###Testes realizados
+###Testes realizados  
+
 * Teste 1 - Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
 * Teste 2 - Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
 * Teste 3 - Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_usario ao montar a View dados_participante para o procedimento de match.
 As consultas foram feitas no PGAdmin3 e SQL Server Management Studio.    
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
+  
 O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 3 encontram-se no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
 
-###Tempos de execução
+###Tempos de execução  
+
 ![Tempos](http://i.imgur.com/iO9K3Qu.png)
 
-##Conclusões dos testes
-###Teste 1
-Neste teste, o ganho foi massivo para o Postgres. Nós tinhamos feito a suposição de que haveria uma perda de performance, mas nos esquecemos de que o processo de carga de dados, no nosso caso, também faz diversas consultas para validação dos dados. E eram exatamente essas consultas o gargalo do processo de carga. Com a aplicação dos índices, tal gargalo desapareceu e o Postgres ultrapassou a performance do SQL Server.  
+##Conclusões dos testes  
+
+###Teste 1  
+
+Neste teste, o ganho foi massivo para o Postgres. Nós tínhamos feito a suposição de que haveria uma perda de performance, mas nos esquecemos de que o processo de carga de dados, no nosso caso, também faz diversas consultas para validação dos dados. E eram exatamente essas consultas o gargalo do processo de carga. Com a aplicação dos índices, tal gargalo desapareceu e o Postgres ultrapassou a performance do SQL Server.  
+  
 O SQL Server obteve ganhos na performance, mas se mostrou inferior ao Postgres. Nossa suposição é de que o SQL Server já aplica algum tipo de índice em background. Assim, quando acrescentamos índices extras, melhoramos algumas consultas mas outras se mantiveram pois já existia um índice sendo utilizado ocultamente. E por fim, como agora o SQL Server está criando mais índices em background (os ocultos e os que nós criamos), provavelmente é por isso que a performance da carga de dados é pior que a do Postgres.  
+  
 O motivo da lentidão no Postgres (sem índices) é principalmente a comparação entre campos do tipo VARCHAR ao avaliar se um email já existe. Com o índice criado, esse problema é removido e o ganho de performance é alto.  
 
+###Teste 2  
 
-###Teste 2
 Novamente, o Postgres obteve um ganho de performance muito bom graças aos índices. O SQL Server também obteve um ganho excelente e se manteve melhor que o Postgres. Os resultados deste teste foram dentro do esperado: ganho considerável de performance devido à aplicação dos índices nas tabelas.  
 
+###Teste 3  
 
-###Teste 3
-Esse teste teve um resultado um pouco diferente do esperado. Não houve ganho de performance no Postgres e o ganho no SQL Server foi bem pequeno. Isso deve-se ao fato de que o grande gargalo do procedimento de match não se deve à formação da View dados_participante (onde são utilizados os índices), e sim no join feito com as tabelas ma_participante_X e comparação entre os códigos dos itens. Assim, o maior gargalo continua existindo.  
-Foi considerado criar um índice para este gargalo, mas foi descartado (vide seção "Erros").
+Esse teste teve um resultado um pouco diferente do esperado. Não houve ganho de performance no Postgres e o ganho no SQL Server foi bem pequeno. Isso deve-se ao fato de que o grande gargalo do procedimento de match não se deve à formação da View dados_participante (onde são utilizados os índices), e sim no join feito com as tabelas ma_participante_X e comparação entre os códigos dos itens. Assim, o maior gargalo continua existindo. Foi considerado criar um índice para este gargalo, mas foi descartado (vide seção "Erros").
 
 ##Análise de dados com Orange
 
 #Dificuldades encontradas
-* A idéia inicial não era criar um gerador de dados do zero. Entretando, todas as tecnologias encontradas não iriam gerar mais trabalho para serem implementadas nas tecnologias da Microsoft do que criar o gerador do zero, então escolhemos esse caminho
+* A ideia inicial não era criar um gerador de dados do zero. Entretanto, todas as tecnologias encontradas não iriam gerar mais trabalho para serem implementadas nas tecnologias da Microsoft do que criar o gerador do zero, então escolhemos esse caminho
 
-#Erros
-##Determinação dos índices
+#Erros  
+
+##Determinação dos índices  
+
 Haviam sido considerados os seguintes índices e sua justificativa:
 * cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuários. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante.  
 
-
 Entretanto, existiam os seguintes problemas:
+
 * cod_item não é único na tabela. Muito pelo contrário, se repete diversas vezes;
 * Foi considerado criar um índice composto, usando os campos cod_item e cod_participante. ENTRETANTO, esse índice ajudaria muito pouco, visto que para a comparação na função de match apenas interessa o campo cod_item.
 
