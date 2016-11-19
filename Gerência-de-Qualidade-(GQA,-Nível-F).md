@@ -82,5 +82,9 @@ O SonarQube, no nosso caso, é executado localmente por cada um dos programadore
 Já as branches development e derivadas não necessariamente contém código limpo. Muitas vezes é mais fácil implementar o código de uma forma mais desordenada e só depois efetur as melhorias, e por esta razão deixamos a análise em aberto nessas branches. Entretanto, antes de qualquer merge para a branch master, deve ser feita a análise completa da branch development e essa obrigatoriamente deve ser aprovada.  
 Além disso, como todo o nosso trabalho foi desenvolvido na plataforma .NET, adotamos as normas de Clean Code padrão para C# do SonarQube.  
 
+#Métricas de qualidade do projeto
+A tabela abaixo mostra a definição das métricas de qualidade para o nosso projeto.
+![](http://i.imgur.com/RrL4zay.png)
+
 ##Estado atual da branch development
 ![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
