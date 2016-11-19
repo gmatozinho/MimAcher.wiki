@@ -182,7 +182,8 @@ O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 
 ##Conclusões dos testes
 ###Teste 1
 Neste teste, o ganho foi massivo para o Postgres. Nós tinhamos feito a suposição de que haveria uma perda de performance, mas nos esquecemos de que o processo de carga de dados, no nosso caso, também faz diversas consultas para validação dos dados. E eram exatamente essas consultas o gargalo do processo de carga. Com a aplicação dos índices, tal gargalo desapareceu e o Postgres ultrapassou a performance do SQL Server.  
-O SQL Server obteve ganhos na performance, mas se mostrou inferior ao Postgres. Nossa suposição é de que o SQL Server já aplica algum tipo de índice em background. Assim, quando acrescentamos índices extras, melhoramos algumas consultas mas outras se mantiveram pois já existia um índice sendo utilizado ocultamente. E por fim, como agora o SQL Server está criando mais índices em background (os ocultos e os que nós criamos), provavelmente é por isso que a performance da carga de dados é pior que a do Postgres.
+O SQL Server obteve ganhos na performance, mas se mostrou inferior ao Postgres. Nossa suposição é de que o SQL Server já aplica algum tipo de índice em background. Assim, quando acrescentamos índices extras, melhoramos algumas consultas mas outras se mantiveram pois já existia um índice sendo utilizado ocultamente. E por fim, como agora o SQL Server está criando mais índices em background (os ocultos e os que nós criamos), provavelmente é por isso que a performance da carga de dados é pior que a do Postgres.  
+O motivo da lentidão no Postgres (sem índices) é principalmente a comparação entre campos do tipo VARCHAR ao avaliar se um email já existe. Com o índice criado, esse problema é removido e o ganho de performance é alto.  
 
 
 ###Teste 2
