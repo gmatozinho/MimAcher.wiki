@@ -189,8 +189,12 @@ SQL Server
 * Tempo teste 1: 102s
 * Tempo teste 2: 615ms
 * Tempo teste 3: 1494ms
+
+
 ###Performance com índices
 
+
+#Conclusão
 
 ##Análise de dados com Orange
 
