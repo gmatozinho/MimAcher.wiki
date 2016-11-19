@@ -163,11 +163,9 @@ O grupo fez uma análise das principais operações à serem utilizadas no banco
 
 * email (ma_usuario): a busca por email é realizada constantemente nos procedimentos de cadastro de novo usuário e login de usuário existente. O impacto maior seria no tempo de cadastro de usuário, mas este processo é mais raro que o login, logo deve haver ganho de performance geral;
 * cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente. Novamento, o impacto é no tempo de cadastro, mas os ganhos nos casos de uso mais comuns (login e match) justificam o índice;
-* cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuário. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante. Entretanto, esse índice foi descartado, já que os itens de interesse de um participante podem ser alterados à qualquer instante, então o ganho na busca pode não compensar o suficiente já que a alteração pode ocorrer à qualquer momento. Além disso, esse índice impactaria ainda mais no tempo de cadastro de novo participante, e como os dois primeiros índices já impactam nesse tempo, preferimos descartar este índice para diminuir o risco de fugir das nossas métricas de qualidade (ver seção de Gerência de Qualidade para mais detalhes). 
 
  
-O grupo decidiu criar índices concorrentes, considerando que o aplicativo que usará o banco permitirá inclusões e alterações em tempo real, logo não podemos travar a tabela e potencialmente impedir um participante de efetuar seu cadastro.  
-As comparação dos campos com índice lida apenas com comparação de igualdade, logo foi considerado o tipo de índice HASH para ambos os índices aplicados. Entretanto, conforme ensinado pelo professor, os índices HASH podem gerar falhas onde as transações ficariam comprometidas. Como nosso sistema é de alta disponibilidade e com uma alta taxa de transações, optamos então pelo tipo de índice BTREE.   
+As comparação dos campos com índice lida apenas com comparação de igualdade, logo foi considerado o tipo de índice HASH para ambos os índices aplicados. Entretanto, conforme ensinado pelo professor, os índices HASH podem gerar falhas onde as transações ficariam comprometidas. Como nosso sistema é de alta disponibilidade e com uma alta taxa de transações, optamos então pelo tipo de índice BTREE. Não foram utilizados índices concorrentes.  
 
 ###Testes realizados
 * Carga de 20 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
@@ -177,7 +175,7 @@ As comparação dos campos com índice lida apenas com comparação de igualdade
 ###Testes realizados
 * Teste 1: Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
 * Teste 2: Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
-* Teste 3: Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_item.
+* Teste 3: Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_usario ao montar a View dados_participante para o procedimento de match.
 As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e set statistics time on/off para o SQL Server.  
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
@@ -219,10 +217,22 @@ Novamente, o Postgres obteve um ganho de performance massivo graças aos índice
 
 
 ###Teste 3
-Esse teste foi o que mais surpreendeu. Nós havíamos suposto que a performance aumentaria, já que a view de onde obtemos os dados de match é "montada" utilizando um join entre as tabelas ma_usuario e ma_participante no campo cod_usuario, onde foram criados os dois índices. Entretanto, não houve ganho algum.  
-Pesquisando sobre como é feita a implementação de Views em ambos os bancos, não obtivemos resultados conclusivos. No caso do Postgres, Views são implementadas como Rules, que deveriam refletir o ganho de performance com o índice (visto que, na prática, acaba sendo utilizada um subconsulta). O mesmo ocorre com o SQL Server. Em ambos os casos, poderiam ser utilizadas Views Materializadas com índices, o que com certeza geraria o ganho de performance esperado, mas em contrapartida geraria duplicidade de dados no banco e consequentemente aumento no tamanho do mesmo.  
+Esse teste teve um resultado um pouco diferente do esperado. Não houve ganho de performance no Postgres e o ganho no SQL Server foi bem pequeno. Isso deve-se ao fato de que o grande gargalo do procedimento de match não se deve à formação da View dados_participante (onde são utilizados os índices), e sim no join feito com as tabelas ma_participante_X e comparação entre os códigos dos itens. Assim, o maior gargalo continua existente.  
+Como a performance da carga de dados obteve MELHORIA com os índices, seria interessante aplicar o terceiro índice proposto, que melhoraria o tempo do procedimento de match. Aplicando o índice cod_item nas tabelas ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar, o tempo de execução desse procedimento no Postgres caiu de aproximadamente 2500ms para 
 
 ##Análise de dados com Orange
 
 #Dificuldades encontradas
 * A idéia inicial não era criar um gerador de dados do zero. Entretando, todas as tecnologias encontradas não iriam gerar mais trabalho para serem implementadas nas tecnologias da Microsoft do que criar o gerador do zero, então escolhemos esse caminho
+
+#Erros
+##Determinação dos índices
+Haviam sido considerados os seguintes índices e sua justificativa:
+* cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuários. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante.  
+
+
+Entretanto, existiam os seguintes problemas:
+* cod_item não é único na tabela. Muito pelo contrário, se repete diversas vezes;
+* Foi considerado criar um índice composto, usando os campos cod_item e cod_participante. ENTRETANTO, esse índice ajudaria muito pouco, visto que para a comparação na função de match apenas interessa o campo cod_item.
+
+Por causa desses fatores, esses índices não foram implementados.
