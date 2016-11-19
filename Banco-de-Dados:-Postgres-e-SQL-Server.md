@@ -171,35 +171,13 @@ As comparação dos campos com índice lida apenas com comparação de igualdade
 * Teste 1 - Carga de 5 mil participantes: para testar o impacto negativo dos índices no procedimento de carga de dados;
 * Teste 2 - Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
 * Teste 3 - Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_usario ao montar a View dados_participante para o procedimento de match.
-As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e set statistics time on/off para o SQL Server.  
+As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e as queries foram executadas normalmante no SQL Server, limpando o cache entre uma execução e outra.  
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
 O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 3 encontram-se no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
 
-###Performance sem índices
-Postgres
-* Tempo teste 1: 376ms
-* Tempo teste 2: 352.275ms
-* Tempo teste 3: 2.321ms
-
-
-SQL Server
-* Tempo teste 1: 102s
-* Tempo teste 2: 615ms
-* Tempo teste 3: 1494ms
-
-
-###Performance com índices
-Postgres
-* Tempo teste 1: 43s
-* Tempo teste 2: 343ms
-* Tempo teste 3: 2634ms
-
-
-SQL Server
-* Tempo teste 1: 79s
-* Tempo teste 2: 165ms
-* Tempo teste 3: 1225ms
+###Tempos de execução
+![Tempos](http://i.imgur.com/iO9K3Qu.png)
 
 ##Conclusões dos testes
 ###Teste 1
@@ -208,7 +186,7 @@ O SQL Server obteve ganhos na performance, mas se mostrou inferior ao Postgres. 
 
 
 ###Teste 2
-Novamente, o Postgres obteve um ganho de performance massivo graças aos índices. O SQL Server também obteve um ganho considerável e se manteve melhor que o Postgres. Os resultados deste teste foram dentro do esperado: ganho considerável de performance devido à aplicação dos índices nas tabelas.  
+Novamente, o Postgres obteve um ganho de performance muito bom graças aos índices. O SQL Server também obteve um ganho excelente e se manteve melhor que o Postgres. Os resultados deste teste foram dentro do esperado: ganho considerável de performance devido à aplicação dos índices nas tabelas.  
 
 
 ###Teste 3
