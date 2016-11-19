@@ -217,8 +217,8 @@ Novamente, o Postgres obteve um ganho de performance massivo graças aos índice
 
 
 ###Teste 3
-Esse teste teve um resultado um pouco diferente do esperado. Não houve ganho de performance no Postgres e o ganho no SQL Server foi bem pequeno. Isso deve-se ao fato de que o grande gargalo do procedimento de match não se deve à formação da View dados_participante (onde são utilizados os índices), e sim no join feito com as tabelas ma_participante_X e comparação entre os códigos dos itens. Assim, o maior gargalo continua existente.  
-Como a performance da carga de dados obteve MELHORIA com os índices, seria interessante aplicar o terceiro índice proposto, que melhoraria o tempo do procedimento de match. Aplicando o índice cod_item nas tabelas ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar, o tempo de execução desse procedimento no Postgres caiu de aproximadamente 2500ms para 
+Esse teste teve um resultado um pouco diferente do esperado. Não houve ganho de performance no Postgres e o ganho no SQL Server foi bem pequeno. Isso deve-se ao fato de que o grande gargalo do procedimento de match não se deve à formação da View dados_participante (onde são utilizados os índices), e sim no join feito com as tabelas ma_participante_X e comparação entre os códigos dos itens. Assim, o maior gargalo continua existindo.  
+Foi considerado criar um índice para este gargalo, mas foi descartado (vide seção "Erros").
 
 ##Análise de dados com Orange
 
