@@ -207,7 +207,19 @@ SQL Server
 * Tempo teste 2: 165ms
 * Tempo teste 3: 1225ms
 
-###Conclusão
+##Conclusões dos testes
+###Teste 1
+Neste teste, o ganho foi massivo para o Postgres. Nós tinhamos feito a suposição de que haveria uma perda de performance, mas nos esquecemos de que o processo de carga de dados, no nosso caso, também faz diversas consultas para validação dos dados. E eram exatamente essas consultas o gargalo do processo de carga. Com a aplicação dos índices, tal gargalo desapareceu e o Postgres ultrapassou a performance do SQL Server.  
+O SQL Server obteve ganhos na performance, mas se mostrou inferior ao Postgres. Nossa suposição é de que o SQL Server já aplica algum tipo de índice em background. Assim, quando acrescentamos índices extras, melhoramos algumas consultas mas outras se mantiveram pois já existia um índice sendo utilizado ocultamente. E por fim, como agora o SQL Server está criando mais índices em background (os ocultos e os que nós criamos), provavelmente é por isso que a performance da carga de dados é pior que a do Postgres.
+
+
+###Teste 2
+Novamente, o Postgres obteve um ganho de performance massivo graças aos índices. O SQL Server também obteve um ganho considerável e se manteve melhor que o Postgres. Os resultados deste teste foram dentro do esperado: ganho considerável de performance devido à aplicação dos índices nas tabelas.  
+
+
+###Teste 3
+Esse teste foi o que mais surpreendeu. Nós havíamos suposto que a performance aumentaria, já que a view de onde obtemos os dados de match é "montada" utilizando um join entre as tabelas ma_usuario e ma_participante no campo cod_usuario, onde foram criados os dois índices. Entretanto, não houve ganho algum. A queda de performance no Postgres foi provavelmente pontual, já que não há razão para tal.  
+Pesquisando sobre como é feita a implementação de Views em ambos os bancos, não obtivemos resultados conclusivos. No caso do Postgres, Views são implementadas como Rules, que deveriam refletir o ganho de performance com o índice (visto que, na prática, acaba sendo utilizada um subconsulta). O mesmo ocorre com o SQL Server. Em ambos os casos, poderiam ser utilizadas Views Materializadas com índices, o que com certeza geraria o ganho de performance esperado, mas em contrapartida geraria duplicidade de dados no banco e consequentemente aumento no tamanho do mesmo.  
 
 ##Análise de dados com Orange
 
