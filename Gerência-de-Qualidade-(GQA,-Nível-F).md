@@ -84,7 +84,7 @@ Além disso, como todo o nosso trabalho foi desenvolvido na plataforma .NET, ado
 
 #Métricas de qualidade do projeto
 A tabela abaixo mostra a definição das métricas de qualidade para o nosso projeto.
-![](http://i.imgur.com/RrL4zay.png)
+![](http://i.imgur.com/V4tB4bH.png)
 
 ##Estado atual da branch development
 ![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
