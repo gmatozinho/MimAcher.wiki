@@ -158,6 +158,18 @@ Tempo restore (sql)
 Aproximadamente 54 segundos.
 
 ##Aplicação dos índices e testes de performance
+###Definição dos índices
+O grupo fez uma análise das principais operações à serem utilizadas no bancos. Como nós optamos por criar funções para as principais consultas e operações, foram levadas em conta principalmente as consultas realizadas por tais funções. Segue abaixo a lista de campos com índices e suas justificativas:
+
+* email (ma_usuario): a busca por email é realizada constantemente nos procedimentos de cadastro de novo usuário e login de usuário existente;
+* cod_usuario (ma_participante, ma_usuario): é o campo de junção entre as tabelas ma_usuário e ma_participante. Ambas são acessadas à cada login (para validação do email e senha), e o join entre alguns campos dessas tabelas forma a view dados_participante, que é utilizada no procedimento de obter os matchs de um participante (que ocorre também ocorre toda vez que um usuário loga no sistema). Esse campo também é utilizado na consulta da trigger que verifica se há algum email associado a um nac e a um participante simultaneamente;
+* cod_item (ma_participante_hobbie, ma_participante_aprender, ma_participante_ensinar): esses campos são responsáveis por definir os matchs entre usuário. Como foi dito anteriormente, o procedimento de match é feito à cada login de um usuário no sistema, logo esse também é um índice interessante.  
+
+###Performance sem índices
+
+
+###Performance com índices
+
 
 ##Análise de dados com Orange
 
