@@ -175,6 +175,7 @@ O grupo fez uma análise das principais operações à serem utilizadas no banco
 * Teste 2: Consulta de dados de 5 participantes por email: para testar o aumento de velocidade obtido com os índices no campo email e cod_usuario;
 * Teste 3: Consulta dos matchs em 3 itens diferentes: para testar o aumento de velocidade obtido com os índices nos campos cod_item.
 As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e set statistics time on/off para o SQL Server.  
+
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
 
 ###Performance sem índices
