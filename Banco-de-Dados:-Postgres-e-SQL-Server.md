@@ -183,7 +183,9 @@ Postgres
 * Tempo teste 1: 376ms
 * Tempo teste 2: 352.275ms
 * Tempo teste 3: 2.321ms
-  SQL Server
+
+
+SQL Server
 * Tempo teste 1: 102s
 * Tempo teste 2: 615ms
 * Tempo teste 3: 1494ms
