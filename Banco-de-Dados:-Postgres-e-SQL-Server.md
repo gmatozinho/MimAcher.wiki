@@ -181,6 +181,7 @@ As comparação dos campos com índice lida apenas com comparação de igualdade
 As consultas foram feitas no PGAdmin3 e SQL Server Management Studio. Foi utilizado EXPLAIN ANALYZE para o Postgres e set statistics time on/off para o SQL Server.  
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
+O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 3 encontram-se no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
 
 ###Performance sem índices
 Postgres
