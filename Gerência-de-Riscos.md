@@ -3,3 +3,7 @@ A tabela à seguir apresenta os riscos para o projeto, feita numa adaptação da
 
 ![](http://i.imgur.com/O7lLPtH.png)
 
+#Propostas para solução e mitigação de riscos
+A tabela abaixo mostra soluções para os problemas gerados pelos riscos descritos e formas de mitigação dos mesmos.
+
+![](http://i.imgur.com/iCUmntQ.png)
