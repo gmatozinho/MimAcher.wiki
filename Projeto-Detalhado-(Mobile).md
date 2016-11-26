@@ -57,16 +57,20 @@ Mais informações com relação ao banco de dados se encontram no link a seguir
 #Descrição dos padrões de projeto utilizados
 
 ###Padrão: Builder
-**Onde foi utilizado:** Projeto MimAcher.GeradorDados: gerador de dados utilizado para testes.
+**Onde foi utilizado:** Projeto MimAcher.GeradorDados: gerador de dados utilizado para testes.  
+
 **Justificativa:** Temos diversos componentes independentes que juntos formam objetos do tipo item e participante. Utilizando o padrão builder com um diretor, os builders formam os objetos Item e Participante, cada um chamando os seus respectivos geradores. Além disso, os dois builders foram centralizados num diretor (que funciona com uma Fachada), de forma que a criação desses objetos fica centralizada.
 
 ###Padrão: Fábrica Abstrata/Fabrica
-**Onde foi utilizado:** Projeto MimAcher.CursorBDLocal: montador de comandos para carga de dados no banco local.
+**Onde foi utilizado:** Projeto MimAcher.CursorBDLocal: montador de comandos para carga de dados no banco local.  
+
 **Justificativa:** escolhemos utilizar o padrão fábrica nesta parte pelo fato de que todas as requisições ao banco são feitas através de procedures. Cada procedure possui diversos parâmetros, que possuem as mesmas etapas de configuração mas com valores diferentes (string, date, etc). Então, foram utilizadas fábricas para cada um dos tipos de parâmetro, e as requisições de criação desses vários tipos foram centralizadas numa fábrica abstrata estática (que mais uma vez funciona como uma Fachada).
 
-**Onde foi utilizado:** Projeto MimAcher.Mobile: projeto contendo o código do aplicativo mobile.
+**Onde foi utilizado:** Projeto MimAcher.Mobile: projeto contendo o código do aplicativo mobile.  
+
 **Justificativa:** Como todas as telas possuem métodos em comum, foi decidido usar uma interface IFabricaTelas, contendo os métodos dessas telas, e algumas classe Fabrica implementando esses métodos com base na funcionalidade desejada para cada uma telas do sistema, sendo herdada então em outro momento pela classe responsável por determinada tela.
 
 ###Padrão: Cadeia de Responsabilidade
-**Onde foi utilizado:** Projeto MimAcher.Mobile: projeto contendo o código do aplicativo mobile.
+**Onde foi utilizado:** Projeto MimAcher.Mobile: projeto contendo o código do aplicativo mobile.  
+
 **Justificativa:** Foi utilizado em dois momentos, uma cadeia de responsabilidade para o validador de informações inseridas, e em outro momento para o checador de conexões, já que em ambos momentos eu possuo classes com certa responsabilidade, e desejo interromper a execução de acordo com o resultado dessa tarefa.
