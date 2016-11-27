@@ -42,6 +42,7 @@ Apesar da exclusividade de acesso de cada sistema (participantes só acessam mob
 * [_SQL Server Express 2012_](https://www.microsoft.com/pt-br/download/details.aspx?id=29062) - é um sistema de Bancos de Dados gratuito, ideal para utilização em aplicações pequenas com até 10GB de armazenamento.
 * [_Entity Framework_](https://www.asp.net/entity-framework) - é um framework de mapeamento Objeto-relacional de código aberto que visa facilitar o trabalho com Bancos de dados em serviços que se utilizam do paradigma orientado a objetos.
 * [_Astah_](http://astah.net/download) - Astah é uma ferramenta de design de software livre que suporta diagramas UML.
+* [_.NET_](https://msdn.microsoft.com/pt-br/library/5a4x27ek(v=vs.110).aspx) - .NET é parte integrante de vários aplicativos em execução no Windows e fornece a funcionalidade comum para esses aplicativos sejam executados. Para desenvolvedores, o .NET Framework fornece um modelo de programação abrangente e consistente para a criação de aplicativos que têm visualmente impressionantes experiências de usuário e uma comunicação direta e segura.
 
 #Telas do sistema
 
