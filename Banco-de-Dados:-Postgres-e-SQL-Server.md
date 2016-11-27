@@ -228,8 +228,48 @@ Esse teste teve um resultado um pouco diferente do esperado. Não houve ganho de
 
 ##Análise de dados com Orange
 
+Inicialmente pensamos em vários formatos de análise, porém as coisas não saíram como esperamos(problemas envolvendo a ferramenta orange e algumas vezes o próprio banco de dados). Por fim conseguimos realizar duas análises, uma envolvendo os itens (nas relações aprender, ensinar e hobbies) mais frequentes em determinado campus, e em outra os itens mais frequentes pra quem possui o item futebol, serão exibidas algumas imagens abaixo e tentar explicar melhor a nossa ideia.
+
+
+![tabela_itemxcampus](http://i.imgur.com/CDubWb7.jpg)
+
+Essa tabela exemplifica nosso select nome item x local campus
+
+
+![distribuition_itemxcampus](http://i.imgur.com/V15spMw.jpg)
+
+Neste gráfico, conseguimos comparar a quantidade de participantes x campus, ou seja, conseguimos relacionar qual campus possui mais usuários do sistema, porém nossa base de dados foi gerada utilizando um algoritmo de random na hora de inserir, pelo fato de ser um algoritmo o random não é tão aleatório assim, então é de se visualizar que após determinada quantidade de inserções a base de dados vai se normalizando, tendo variações bem pequenas em torno de 5000 a 1000 participantes, por isso as barras parecem ser praticamente iguais.
+
+
+![mosaic_display_itemxcampus](http://i.imgur.com/Fbx3oc7.jpg)
+
+Neste mosaic display (nome da ferramenta no aplicativo orange), a ideia era exibir a incidência de items x campus, porém novamente percebemos que possuímos pouco desvio do padrão, tendo só 3 incidências mais notáveis, novamente devido ao nosso random ir se equilibrando durante a execução. Estes 3 pontos em vermelho/rosa (não conseguimos distinguir a cor), mostra que para os campus do eixo x, os itens marcados no eixo y possuem maior incidência.
+
+
+![tabela_futebol](http://i.imgur.com/6Fnjobd.jpg)
+
+Nesta outra tabela, é para mostrarmos nossa análise em relação ao futebol.
+
+
+![distribuition_futebol](http://i.imgur.com/9GPGI6T.jpg)
+
+Novamente, neste gráfico mostra a quantidade de participantes para cada item, futebol esta drasticamente na frente, pois são as pessoas que possuem ele como item em alguma relação que queremos analisar( visando entendes o que as pessoas que gostam de futebol gostam além de futebol, buscando traçar um perfil das mesmas), e abaixo possuímos os outros itens de quem possui futebol numa relação, novamente é complicado apontar um segundo colocado, pois o random se normalizou, mantendo o equilíbrio tendo uma variação baixa em torno de 500 a 1000.
+
+
+![distribuition_cod](http://i.imgur.com/ebza7Bc.jpg)
+
+Após pensar um pouco, consideramos o gráfico acima bem interessante, pois como nossa base de dados é serial, ou seja vai auto incrementando a medida que possuímos novos cadastros, podemos partir do principio que ele é como se fosse nosso histograma da linha do tempo. Sendo que a medida que o tempo passa os códigos (do eixo x) foram incrementados, podemos dizer que em determinado tempo (entre o código 200000 e 300000), possuímos a maior quantidade de pessoas com o item futebol inserido. Claro essa analise é meio confusa e meio que um palpite da equipe, mas foi a conclusão a qual chegamos, e achamos deveras interessante.
+
+
+![distribuition nome](http://i.imgur.com/BVgfNQL.jpg)
+
+Este outro achamos bem interessante também e mais visual, nele futebol está de verde, cobrindo praticamente todo o gráfico, tendo também seu pico entre o código 200000 e 300000, ele está muito acima dos outros, pois é a chave da nossa analise. Mais abaixo possuímos os outros itens, cada um de uma cor. Da pra ter pouca noção do que cada um significa, mas a ideia é semelhante da analise acima, neste gráfico podemos visualizar, em qual faixa as pessoas tinham em sua maioria o item futebol registrado e qual o outro item mais registrado, inclusive a visualização é melhor, pois podemos perceber que entre o código 0 e o código 100000 bem no inicio que deve ser em torno do 30000~40000, para as pessoas que cadastraram o item futebol, também cadastraram o item NFL. Podemos concluir então que naquele momento as pessoas que possuíam alguma relação com futebol também tinham relação com NFL, nos dando uma visão melhor do perfil de nossos participantes.
+
+
 #Dificuldades encontradas
 * A ideia inicial não era criar um gerador de dados do zero. Entretanto, todas as tecnologias encontradas não iriam gerar mais trabalho para serem implementadas nas tecnologias da Microsoft do que criar o gerador do zero, então escolhemos esse caminho
+
+* As análises foram complexas, devido a problemas de software na instalação do banco de dados, a bugs de memory error na ferramenta orange, e problema na hora de planejar melhor as análises.
 
 #Erros  
 
