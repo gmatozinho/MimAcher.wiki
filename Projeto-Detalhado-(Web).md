@@ -399,10 +399,7 @@ Parâmetros:
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 2
-
-        }]
-}
+		"cod_s_relacao": 2 }] }
 
 Para teste de identação de formato JSON utilize http://jsonlint.com.
 
