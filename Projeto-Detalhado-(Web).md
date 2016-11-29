@@ -47,6 +47,10 @@ Parâmetros:
         }
     ]
 }
+Resultado (código do participante):
+{
+    "codigo":4
+}
 
 #####Usuário 
 ###### /usuario/list [GET]
@@ -67,6 +71,10 @@ Parâmetros:
 		"senha": "123"
 	}]
 }
+Resultado (código do usuário):
+{
+    "codigo":3
+}
 ###### /usuario/update [POST]
 Parâmetros:
 {
@@ -76,7 +84,10 @@ Parâmetros:
 		"senha": "123"
 	}]
 }
-
+Resultado (código do usuário):
+{
+    "codigo":3
+}
 #####Item 
 ###### /item/list [GET]
 Resultado:
@@ -94,6 +105,10 @@ Parâmetros:
 		"nome": "estrutura de dados"
 	}]
 }
+Resultado (código do item):
+{
+    "codigo":3
+}
 ###### /item/update [POST]
 Parâmetros:
 {
@@ -102,7 +117,10 @@ Parâmetros:
 		"nome": "estrutura de dados"
 	}]
 }
-
+Resultado (código do item):
+{
+    "codigo":3
+}
 #####Campus 
 ###### /campus/list [GET]
 Resultado:
@@ -120,6 +138,10 @@ Parâmetros:
 		"local": "Serra"
 	}]
 }
+Resultado (código do campus):
+{
+    "codigo":3
+}
 ###### /campus/update [POST]
 Parâmetros:
 {
@@ -128,7 +150,10 @@ Parâmetros:
 		"local": "Serra"
 	}]
 }
-
+Resultado (código do campus):
+{
+    "codigo":3
+}
 #####Área de Atuação 
 ###### /areaatuacao/list [GET]
 Resultado:
@@ -146,6 +171,10 @@ Parâmetros:
 		"nome": "Engenharia de Software"
 	}]
 }
+Resultado (código de área de atuação):
+{
+    "codigo":3
+}
 ###### /areaatuacao/update [POST]
 Parâmetros:
 {
@@ -154,8 +183,10 @@ Parâmetros:
 		"nome": "Engenharia de Software"
 	}]
 }
-
-
+Resultado (código de área de atuação):
+{
+    "codigo":3
+}
 #####NAC 
 ###### /nac/list [GET]
 Resultado:
@@ -179,6 +210,10 @@ Parâmetros:
 		"telefone": "32323232"	
          }]
 }
+Resultado (código de nac):
+{
+    "codigo":3
+}
 ###### /nac/update [POST]
 Parâmetros:
 {
@@ -190,8 +225,10 @@ Parâmetros:
 		"telefone": "32323232"	
          }]
 }
-
-
+Resultado (código de nac):
+{
+    "codigo":3
+}
 #####Participante 
 ###### /participante/list [GET]
 Resultado:
@@ -222,7 +259,11 @@ Parâmetros:
         }
     ]
 }
-###### /participante/update [POST]
+Resultado (código do participante):
+{
+    "codigo":3
+}
+##### /participante/update [POST]
 Parâmetros:
 {
     "listaparticipante": [
@@ -238,7 +279,10 @@ Parâmetros:
         }
     ]
 }
-
+Resultado (código do participante):
+{
+    "codigo":3
+}
 #####Usuário Participante 
 ###### /usuarioparticipante/add [POST]
 Parâmetros:
@@ -254,9 +298,13 @@ Parâmetros:
 		"telefone": 32323232,
 		"dt_nascimento": "05/08/2015 06:08:39",
 		"latitude": -23.2424242,
-		"longitude": -40.434343
+  		"longitude": -40.434343
         }
     ]
+}
+Resultado (código do participante):
+{
+    "codigo":3
 }
 ###### /usuarioparticipante/update [POST]
 Parâmetros:
@@ -276,7 +324,10 @@ Parâmetros:
         }
     ]
 }
-
+Resultado (código do participante):
+{
+    "codigo":3
+}
 #####Participante Hobbie 
 ###### /participantehobbie/list [GET]
 Resultado:
@@ -291,34 +342,64 @@ Resultado:
 ###### /participantehobbie/add [POST]
 Parâmetros:
 {
-	"listparticipantehobbie": [{
+	"listaparticipantehobbie": [{
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 1
         }]
+}
+Resultado (código do hobbie de participante):
+{
+    "codigo":3
 }
 ###### /participantehobbie/update [POST]
 Parâmetros:
 {
-	"listparticipantehobbie": [{
+	"listaparticipantehobbie": [{
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 1
         }]
 }
+Resultado (código do hobbie de participante):
+{
+    "codigo":3
+}
 ###### /participantehobbie/delete [POST]
 Parâmetros:
 {
-	"listparticipantehobbie": [{
+	"listaparticipantehobbie": [{
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 2
         }]
 }
-
+Resultado (código do hobbie de participante):
+{
+    "codigo":3
+}
+###### /participantehobbie/match [POST]
+Parâmetros:
+{
+	"listaparticipantehobbie": [{
+		"cod_p_hobbie": 0,
+		"cod_participante": 0,
+		"cod_item": 2, 
+		"cod_s_relacao": 0  
+        }]
+}
+Resultado:
+{
+	"listaparticipantehobbie": [{
+		"cod_p_hobbie": 1,
+		"cod_participante": 25,
+		"cod_item": 2,
+		"cod_s_relacao": 0
+	}]
+}
 #####Participante Ensinar 
 ###### /participanteensinar/list [GET]
 Resultado:
@@ -340,6 +421,10 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+Resultado (código da relação participante/ensinar):
+{
+    "codigo":3
+}
 ###### /participanteensinar/update [POST]
 Parâmetros:
 {
@@ -349,6 +434,10 @@ Parâmetros:
 		"cod_item": 1,
 		"cod_s_relacao": 1
         }]
+}
+Resultado (código da relação participante/ensinar):
+{
+    "codigo":3
 }
 ###### /participanteensinar/delete [POST]
 Parâmetros:
@@ -360,7 +449,29 @@ Parâmetros:
 		"cod_s_relacao": 2
         }]
 }
-
+Resultado (código da relação participante/ensinar):
+{
+    "codigo":3
+}
+###### /participanteensinar/match [POST]
+Parâmetros:
+{
+	"listaparticipanteensinar": [{
+		"cod_p_ensinar": 0,
+		"cod_participante": 0,
+		"cod_item": 2, 
+		"cod_s_relacao": 0  
+        }]
+}
+Resultado:
+{
+	"listaparticipanteensinar": [{
+		"cod_p_ensinar": 1,
+		"cod_participante": 25,
+		"cod_item": 2,
+		"cod_s_relacao": 0
+	}]
+}
 #####Participante Aprender
 ###### /participanteaprender/list [GET]
 Resultado:
@@ -382,6 +493,10 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+Resultado (código da relação participante/aprender):
+{
+    "codigo":3
+}
 ###### /participanteaprender/update [POST]
 Parâmetros:
 {
@@ -392,6 +507,10 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+Resultado (código da relação participante/aprender):
+{
+    "codigo":3
+}
 ###### /participanteaprender/delete [POST]
 Parâmetros:
 {
@@ -399,8 +518,33 @@ Parâmetros:
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 2 }] }
+		"cod_s_relacao": 2
 
+        }]
+}
+Resultado (código da relação participante/aprender):
+{
+    "codigo":3
+}
+###### /participantehobbie/match [POST]
+Parâmetros:
+{
+	"listaparticipanteaprender": [{
+		"cod_p_aprender": 0,
+		"cod_participante": 0,
+		"cod_item": 2, 
+		"cod_s_relacao": 0  
+        }]
+}
+Resultado:
+{
+	"listaparticipanteaprender": [{
+		"cod_p_aprender": 1,
+		"cod_participante": 25,
+		"cod_item": 2,
+		"cod_s_relacao": 0
+	}]
+}
 Para teste de identação de formato JSON utilize http://jsonlint.com.
 
 #Telas do sistema Web
