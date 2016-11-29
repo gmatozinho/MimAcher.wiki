@@ -571,6 +571,33 @@ Resultado:
 		"cod_s_relacao": 0
 	}]
 }
+#####Erro 
+###### /erro/list [GET]
+Resultado:
+{
+	"data": [{
+		"cod_erro": 1,
+		"tipo": "Aquele erro básico",
+		"aconteceu": "Enquanto você dormia",
+  		"incidencia": 1
+	}]
+}
+###### /erro/add [POST]
+Parâmetros:
+{
+	"listerro": [{
+		"cod_erro": 1,
+		"tipo": "Aquele erro",
+		"aconteceu": "Naquela hora",
+		"incidencia": 3
+         }]
+}
+
+Resultado (código do erro):
+{
+    "codigo":3
+}
+
 Para teste de identação de formato JSON utilize http://jsonlint.com.
 
 #Telas do sistema Web
