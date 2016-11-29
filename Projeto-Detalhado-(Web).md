@@ -519,7 +519,6 @@ Parâmetros:
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 2
-
         }]
 }
 Resultado (código da relação participante/aprender):
