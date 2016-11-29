@@ -47,6 +47,7 @@ Parâmetros:
         }
     ]
 }
+
 Resultado (código do participante):
 {
     "codigo":4
@@ -71,6 +72,7 @@ Parâmetros:
 		"senha": "123"
 	}]
 }
+
 Resultado (código do usuário):
 {
     "codigo":3
@@ -84,6 +86,7 @@ Parâmetros:
 		"senha": "123"
 	}]
 }
+
 Resultado (código do usuário):
 {
     "codigo":3
@@ -105,6 +108,7 @@ Parâmetros:
 		"nome": "estrutura de dados"
 	}]
 }
+
 Resultado (código do item):
 {
     "codigo":3
@@ -117,6 +121,7 @@ Parâmetros:
 		"nome": "estrutura de dados"
 	}]
 }
+
 Resultado (código do item):
 {
     "codigo":3
@@ -138,6 +143,7 @@ Parâmetros:
 		"local": "Serra"
 	}]
 }
+
 Resultado (código do campus):
 {
     "codigo":3
@@ -150,6 +156,7 @@ Parâmetros:
 		"local": "Serra"
 	}]
 }
+
 Resultado (código do campus):
 {
     "codigo":3
@@ -171,6 +178,7 @@ Parâmetros:
 		"nome": "Engenharia de Software"
 	}]
 }
+
 Resultado (código de área de atuação):
 {
     "codigo":3
@@ -183,6 +191,7 @@ Parâmetros:
 		"nome": "Engenharia de Software"
 	}]
 }
+
 Resultado (código de área de atuação):
 {
     "codigo":3
@@ -210,6 +219,7 @@ Parâmetros:
 		"telefone": "32323232"	
          }]
 }
+
 Resultado (código de nac):
 {
     "codigo":3
@@ -225,6 +235,7 @@ Parâmetros:
 		"telefone": "32323232"	
          }]
 }
+
 Resultado (código de nac):
 {
     "codigo":3
@@ -259,6 +270,7 @@ Parâmetros:
         }
     ]
 }
+
 Resultado (código do participante):
 {
     "codigo":3
@@ -279,6 +291,7 @@ Parâmetros:
         }
     ]
 }
+
 Resultado (código do participante):
 {
     "codigo":3
@@ -302,6 +315,7 @@ Parâmetros:
         }
     ]
 }
+
 Resultado (código do participante):
 {
     "codigo":3
@@ -324,6 +338,7 @@ Parâmetros:
         }
     ]
 }
+
 Resultado (código do participante):
 {
     "codigo":3
@@ -349,6 +364,7 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+
 Resultado (código do hobbie de participante):
 {
     "codigo":3
@@ -363,6 +379,7 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+
 Resultado (código do hobbie de participante):
 {
     "codigo":3
@@ -377,6 +394,7 @@ Parâmetros:
 		"cod_s_relacao": 2
         }]
 }
+
 Resultado (código do hobbie de participante):
 {
     "codigo":3
@@ -391,6 +409,7 @@ Parâmetros:
 		"cod_s_relacao": 0  
         }]
 }
+
 Resultado:
 {
 	"listaparticipantehobbie": [{
@@ -421,6 +440,7 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+
 Resultado (código da relação participante/ensinar):
 {
     "codigo":3
@@ -435,6 +455,7 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+
 Resultado (código da relação participante/ensinar):
 {
     "codigo":3
@@ -449,6 +470,7 @@ Parâmetros:
 		"cod_s_relacao": 2
         }]
 }
+
 Resultado (código da relação participante/ensinar):
 {
     "codigo":3
@@ -463,11 +485,12 @@ Parâmetros:
 		"cod_s_relacao": 0  
         }]
 }
+
 Resultado:
 {
 	"listaparticipanteensinar": [{
 		"cod_p_ensinar": 1,
-		"cod_participante": 25,
+		 "cod_participante": 25,
 		"cod_item": 2,
 		"cod_s_relacao": 0
 	}]
@@ -493,6 +516,7 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+
 Resultado (código da relação participante/aprender):
 {
     "codigo":3
@@ -507,6 +531,7 @@ Parâmetros:
 		"cod_s_relacao": 1
         }]
 }
+
 Resultado (código da relação participante/aprender):
 {
     "codigo":3
@@ -521,6 +546,7 @@ Parâmetros:
 		"cod_s_relacao": 2
         }]
 }
+
 Resultado (código da relação participante/aprender):
 {
     "codigo":3
@@ -535,6 +561,7 @@ Parâmetros:
 		"cod_s_relacao": 0  
         }]
 }
+
 Resultado:
 {
 	"listaparticipanteaprender": [{
