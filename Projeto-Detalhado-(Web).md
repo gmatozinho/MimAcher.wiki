@@ -296,6 +296,27 @@ Resultado (código do participante):
 {
     "codigo":3
 }
+##### /participante/get [POST]
+Parâmetros:
+{
+    "listaparticipante": [
+        {
+		"cod_participante": 1,
+		"cod_usuario": 0,
+		"cod_campus": 0,
+		"nome": "",
+		"telefone": 00000000,
+		"dt_nascimento": "00/00/0000 00:00:00",
+		"latitude": 00.00,
+		"longitude": 00.00
+        }
+    ]
+}
+
+Resultado (código do participante):
+{
+    "codigo":3
+}
 #####Usuário Participante 
 ###### /usuarioparticipante/add [POST]
 Parâmetros:
@@ -318,7 +339,16 @@ Parâmetros:
 
 Resultado (código do participante):
 {
-    "codigo":3
+	"participante": [{
+		"cod_participante": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome": "Janio Quadros",
+		"telefone": 32323232,
+		"dt_nascimento": "\/Date(1477188000000)\/",
+		"latitude": -23.2424242,
+		"longitude": -40.434343
+	}]
 }
 ###### /usuarioparticipante/update [POST]
 Parâmetros:
