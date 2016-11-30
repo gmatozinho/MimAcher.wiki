@@ -88,5 +88,9 @@ A tabela abaixo mostra a definição das métricas de qualidade para o nosso pro
 
 Essas métricas estão sendo validadas e acompanhadas através do SonarQube e testes internos entre os desenvolvedores.
 
+#Táticas para tratar atributos de qualidade
+Segue abaixo uma tabela mostrando as táticas adotadas pela equipe ao tratar de atributos de qualidade.  
+![](http://i.imgur.com/Diyb1gc.png)
+
 ##Estado atual da branch development
 ![Estado Sonar](http://i.imgur.com/xsVhvPr.png)
