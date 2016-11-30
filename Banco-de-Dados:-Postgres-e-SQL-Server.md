@@ -66,7 +66,7 @@ Esta tabela guarda as relações entre NAC's e áreas de atuação.
 ![Modelo Lógico](http://i.imgur.com/lVSTcEA.jpg)
 
 #Modelo Físico
-O SQL de criação do banco pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0). O nome do arquivo é CreateDBPostgres.sql.
+O SQL de criação do banco pode ser encontrado no [GitHub forkado do Prof. Moisés](https://github.com/cayodonatti/Topicos-Trabalho-BD2). O nome do arquivo é CreateDBPostgres.sql.
 
 
 #Insert Aplicado nas Tabelas do Banco de Dados
@@ -140,7 +140,7 @@ Temos uma única view no nosso trabalho, que junta os dados de um participante q
 
 ##Códigos das funções, asserções e triggers  
 
-O código das functions, assertions e triggers pode ser encontrado no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0).  
+O código das functions, assertions e triggers pode ser encontrado no [GitHub forkado do Prof. Moisés](https://github.com/cayodonatti/Topicos-Trabalho-BD2).  
 Temos, no total, 7 functions (1 para inserir novo usuário, 3 para inserir as relações de interesse desse novo usuário e 3 para obter os diferentes casos de match) e uma trigger (que impede que um email esteja associado tanto a um usuário quanto a um NAC).  
 
 ##Backup do banco de dados  
@@ -202,7 +202,7 @@ As consultas foram feitas no PGAdmin3 e SQL Server Management Studio.
 
 Os resultados registrados são a média em 5 execuções (exceto a carga, que só foi executada 3 vezes).  
   
-O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 3 encontram-se no nosso [Dropbox](https://www.dropbox.com/sh/jcpmb6l3upjss9q/AABtfa4x8QNAhj-Un5X8tdDba?dl=0)
+O teste 1 foi feito utilizando nosso gerador de dados. O código dos testes 2 e 3 encontram-se no nosso [GitHub forkado do Prof. Moisés](https://github.com/cayodonatti/Topicos-Trabalho-BD2).
 
 ###Tempos de execução  
 
