@@ -284,3 +284,5 @@ Entretanto, existiam os seguintes problemas:
 * Foi considerado criar um índice composto, usando os campos cod_item e cod_participante. ENTRETANTO, esse índice ajudaria muito pouco, visto que para a comparação na função de match apenas interessa o campo cod_item.
 
 Por causa desses fatores, esses índices não foram implementados.
+
+Caso tenha problemas para acessar as informações do [GitHub forkado do Prof. Moisés](https://github.com/cayodonatti/Topicos-Trabalho-BD2) tente acessar este link  [Dropbox SQL](https://www.dropbox.com/sh/j35dtkoon4cd7hf/AABRREhDmUVmPSkhAt1mPP06a?dl=0).
