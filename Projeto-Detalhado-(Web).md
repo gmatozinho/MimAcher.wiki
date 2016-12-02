@@ -388,10 +388,10 @@ Resultado:
 Parâmetros:
 {
 	"listaparticipantehobbie": [{
-		"cod_p_hobbie": 1,
+		"cod_p_hobbie": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_s_relacao": 0
         }]
 }
 
@@ -406,7 +406,7 @@ Parâmetros:
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_s_relacao": 0
         }]
 }
 
@@ -421,7 +421,7 @@ Parâmetros:
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 2
+		"cod_s_relacao": 0
         }]
 }
 
@@ -464,10 +464,10 @@ Resultado:
 Parâmetros:
 {
 	"listparticipanteensinar": [{
-		"cod_p_ensinar": 1,
+		"cod_p_ensinar": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_s_relacao": 0
         }]
 }
 
@@ -482,7 +482,7 @@ Parâmetros:
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_s_relacao": 0
         }]
 }
 
@@ -497,7 +497,7 @@ Parâmetros:
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 2
+		"cod_s_relacao": 0
         }]
 }
 
@@ -540,10 +540,10 @@ Resultado:
 Parâmetros:
 {
 	"listparticipanteaprender": [{
-		"cod_p_aprender": 1,
+		"cod_p_aprender": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_s_relacao": 0
         }]
 }
 
@@ -558,7 +558,7 @@ Parâmetros:
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_s_relacao": 0
         }]
 }
 
@@ -573,7 +573,7 @@ Parâmetros:
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 2
+		"cod_s_relacao": 0
         }]
 }
 
@@ -598,7 +598,7 @@ Resultado:
 		"cod_p_aprender": 1,
 		"cod_participante": 25,
 		"cod_item": 2,
-		"cod_s_relacao": 0
+		"cod_s_relacao": 1
 	}]
 }
 #####Erro 
