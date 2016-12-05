@@ -1,7 +1,7 @@
 #Definição da arquitetura de software  
 ##Diagramas para exemplificar a solução  
 ### Diagrama de Projeto de Domínio a partir do EDMX do Entity Framework no modelo Database First.
-![Diagrama de projeto](http://i.imgur.com/jVcJZQx.png)
+![Diagrama de projeto](http://i21.photobucket.com/albums/b295/pombo666/sistemas/diagrama_entity_framework_zpspevoyltl.png)
 
 À nível de projeto, surgem mais algumas classes no nosso sistema:
 
@@ -686,7 +686,7 @@ Nestas telas são exibidos na grid de Participante/Ensinar os registros já cada
 Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadastros e uma tela de cadastro/edição de Participante/Hobbie contendo uma associação de o nome do participante com o item que deseja para hobbie.
 
 #Modelo do banco de dados
-[[http://i.imgur.com/gtEHrKV.png]]
+[[http://i21.photobucket.com/albums/b295/pombo666/sistemas/diagrama_bd_sql_developer_zpselnmy8ka.png]]
 
 #Dicionário de dados
 ##Tabela Campus 
