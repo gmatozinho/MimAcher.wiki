@@ -329,7 +329,7 @@ Parâmetros:
 		"cod_usuario": 1,
 		"cod_campus": 1,
 		"nome": "Cicrano de Tal",
-		"telefone": 32323232,
+		"telefone": "32323232",
 		"dt_nascimento": "05/08/2015 06:08:39",
 		"latitude": -23.2424242,
   		"longitude": -40.434343
@@ -361,7 +361,7 @@ Parâmetros:
 		"cod_usuario": 1,
 		"cod_campus": 1,
 		"nome": "Cicrano de Tal",
-		"telefone": 32323232,
+		"telefone": "32323232",
 		"dt_nascimento": "05/08/2015 06:08:39",
 		"latitude": -23.2424242,
 		"longitude": -40.434343
