@@ -313,17 +313,19 @@ Parâmetros:
     ]
 }
 
-Resultado (código do participante):
+Resultado (dados completos de participante):
 {
 	"participante": [{
 		"cod_participante": 1,
-		"cod_usuario": 1,
+		"nome_participante": "Fulano de Tal",
 		"cod_campus": 1,
-		"nome": "Janio Quadros",
-		"telefone": 32323232,
-		"dt_nascimento": "\/Date(1477188000000)\/",
-		"latitude": -23.2424242,
-		"longitude": -40.434343
+		"nome_campus": "Serra",
+		"cod_usuario": 1,
+		"e_mail": "fulano@gmail.com",
+		"telefone": "32323232",
+		"dt_nascimento": "23/10/2016 00:00:00",
+		"latitude": "-23,2424242",
+		"longitude": "-40,434343"
 	}]
 }
 #####Usuário Participante 
