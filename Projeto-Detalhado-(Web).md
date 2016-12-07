@@ -315,7 +315,16 @@ Parâmetros:
 
 Resultado (código do participante):
 {
-    "codigo":3
+	"participante": [{
+		"cod_participante": 1,
+		"cod_usuario": 1,
+		"cod_campus": 1,
+		"nome": "Janio Quadros",
+		"telefone": 32323232,
+		"dt_nascimento": "\/Date(1477188000000)\/",
+		"latitude": -23.2424242,
+		"longitude": -40.434343
+	}]
 }
 #####Usuário Participante 
 ###### /usuarioparticipante/add [POST]
@@ -339,16 +348,7 @@ Parâmetros:
 
 Resultado (código do participante):
 {
-	"participante": [{
-		"cod_participante": 1,
-		"cod_usuario": 1,
-		"cod_campus": 1,
-		"nome": "Janio Quadros",
-		"telefone": 32323232,
-		"dt_nascimento": "\/Date(1477188000000)\/",
-		"latitude": -23.2424242,
-		"longitude": -40.434343
-	}]
+    "codigo":3
 }
 ###### /usuarioparticipante/update [POST]
 Parâmetros:
