@@ -64,10 +64,10 @@ Resultado:
 	}]
 }
 ###### /usuario/add [POST]
-Parâmetros:
+Parâmetros (e_mail, senha):
 {
 	"listausuario": [{
-		"cod_usuario": 1,
+		"cod_usuario": 0,
 		"e_mail": "fulano@gmail.com",
 		"senha": "123"
 	}]
@@ -78,7 +78,7 @@ Resultado (código do usuário):
     "codigo":3
 }
 ###### /usuario/update [POST]
-Parâmetros:
+Parâmetros (cod_usuario, e_mail, senha):
 {
 	"listausuario": [{
 		"cod_usuario": 1,
@@ -101,10 +101,10 @@ Resultado:
 	}]
 }
 ###### /item/add [POST]
-Parâmetros:
+Parâmetros (nome):
 {
 	"listaitem": [{
-		"cod_item": 1,
+		"cod_item": 0,
 		"nome": "estrutura de dados"
 	}]
 }
@@ -114,7 +114,7 @@ Resultado (código do item):
     "codigo":3
 }
 ###### /item/update [POST]
-Parâmetros:
+Parâmetros (cod_item, nome):
 {
 	"listaitem": [{
 		"cod_item": 1,
@@ -136,10 +136,10 @@ Resultado:
 	}]
 }
 ###### /campus/add [POST]
-Parâmetros:
+Parâmetros (local):
 {
 	"listacampus": [{
-		"cod_campus": 1,
+		"cod_campus": 0,
 		"local": "Serra"
 	}]
 }
@@ -149,7 +149,7 @@ Resultado (código do campus):
     "codigo":3
 }
 ###### /campus/update [POST]
-Parâmetros:
+Parâmetros (cod_campus, local):
 {
 	"listacampus": [{
 		"cod_campus": 1,
@@ -171,10 +171,10 @@ Resultado:
 	}]
 }
 ###### /areaatuacao/add [POST]
-Parâmetros:
+Parâmetros (nome):
 {
 	"listaareaatuacao": [{
-		"cod_area_atuacao": 1,
+		"cod_area_atuacao": 0,
 		"nome": "Engenharia de Software"
 	}]
 }
@@ -184,7 +184,7 @@ Resultado (código de área de atuação):
     "codigo":3
 }
 ###### /areaatuacao/update [POST]
-Parâmetros:
+Parâmetros (cod_area_atuacao, nome):
 {
 	"listaareaatuacao": [{
 		"cod_area_atuacao": 1,
@@ -209,10 +209,10 @@ Resultado:
 	}]
 }
 ###### /nac/add [POST]
-Parâmetros:
+Parâmetros (cod_usuario, cod_campus, nome_representante, telefone):
 {
 	"listnac": [{
-		"cod_nac": 1,
+		"cod_nac": 0,
 		"cod_usuario": 1,
 		"cod_campus": 1,
 		"nome_representante": "Fulano de Tal",
@@ -225,7 +225,7 @@ Resultado (código de nac):
     "codigo":3
 }
 ###### /nac/update [POST]
-Parâmetros:
+Parâmetros (cod_nac, cod_usuario, cod_campus, nome_representante, telefone):
 {
 	"listnac": [{
 		"cod_nac": 1,
@@ -255,11 +255,11 @@ Resultado:
 	}]
 }
 ###### /participante/add [POST]
-Parâmetros:
+Parâmetros (cod_usuario, cod_campus, nome, telefone, dt_nascimento, latitude, longitude):
 {
     "listaparticipante": [
         {
-		"cod_participante": 1,
+		"cod_participante": 0,
 		"cod_usuario": 1,
 		"cod_campus": 1,
 		"nome": "Cicrano de Tal",
@@ -276,7 +276,7 @@ Resultado (código do participante):
     "codigo":3
 }
 ##### /participante/update [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_usuario, cod_campus, nome, telefone, dt_nascimento, latitude, longitude):
 {
     "listaparticipante": [
         {
@@ -297,7 +297,7 @@ Resultado (código do participante):
     "codigo":3
 }
 ##### /participante/get [POST]
-Parâmetros:
+Parâmetros (cod_participante):
 {
     "listaparticipante": [
         {
@@ -330,14 +330,14 @@ Resultado (dados completos de participante):
 }
 #####Usuário Participante 
 ###### /usuarioparticipante/add [POST]
-Parâmetros:
+Parâmetros (e_mail, senha, cod_campus, nome, telefone, dt_nascimento, latitude, longitude):
 {
     "listausuarioparticipante": [
         {
                 "e_mail": "xulas@gmail.com",
                 "senha": "xpto132",
-		"cod_participante": 1,
-		"cod_usuario": 1,
+		"cod_participante": 0,
+		"cod_usuario": 0,
 		"cod_campus": 1,
 		"nome": "Cicrano de Tal",
 		"telefone": "32323232",
@@ -353,7 +353,7 @@ Resultado (código do participante):
     "codigo":3
 }
 ###### /usuarioparticipante/update [POST]
-Parâmetros:
+Parâmetros (e_mail, senha, cod_participante, cod_usuario, cod_campus, nome, telefone, dt_nascimento, latitude, longitude):
 {
     "listausuarioparticipante": [
         {
@@ -387,7 +387,7 @@ Resultado:
 	}
 }
 ###### /participantehobbie/add [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_item):
 {
 	"listaparticipantehobbie": [{
 		"cod_p_hobbie": 0,
@@ -401,26 +401,11 @@ Resultado (código do hobbie de participante):
 {
     "codigo":3
 }
-###### /participantehobbie/update [POST]
-Parâmetros:
-{
-	"listaparticipantehobbie": [{
-		"cod_p_hobbie": 1,
-		"cod_participante": 1,
-		"cod_item": 1,
-		"cod_s_relacao": 0
-        }]
-}
-
-Resultado (código do hobbie de participante):
-{
-    "codigo":3
-}
 ###### /participantehobbie/delete [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_item):
 {
 	"listaparticipantehobbie": [{
-		"cod_p_hobbie": 1,
+		"cod_p_hobbie": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 0
@@ -432,7 +417,7 @@ Resultado (código do hobbie de participante):
     "codigo":3
 }
 ###### /participantehobbie/match [POST]
-Parâmetros:
+Parâmetros (cod_item):
 {
 	"listaparticipantehobbie": [{
 		"cod_p_hobbie": 0,
@@ -463,7 +448,7 @@ Resultado:
 	}]
 }
 ###### /participanteensinar/add [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_item):
 {
 	"listparticipanteensinar": [{
 		"cod_p_ensinar": 0,
@@ -477,26 +462,11 @@ Resultado (código da relação participante/ensinar):
 {
     "codigo":3
 }
-###### /participanteensinar/update [POST]
-Parâmetros:
-{
-	"listparticipanteensinar": [{
-		"cod_p_ensinar": 1,
-		"cod_participante": 1,
-		"cod_item": 1,
-		"cod_s_relacao": 0
-        }]
-}
-
-Resultado (código da relação participante/ensinar):
-{
-    "codigo":3
-}
 ###### /participanteensinar/delete [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_item):
 {
 	"listparticipanteensinar": [{
-		"cod_p_ensinar": 1,
+		"cod_p_ensinar": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 0
@@ -508,7 +478,7 @@ Resultado (código da relação participante/ensinar):
     "codigo":3
 }
 ###### /participanteensinar/match [POST]
-Parâmetros:
+Parâmetros (cod_item):
 {
 	"listaparticipanteensinar": [{
 		"cod_p_ensinar": 0,
@@ -539,7 +509,7 @@ Resultado:
 	}]
 }
 ###### /participanteaprender/add [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_item):
 {
 	"listparticipanteaprender": [{
 		"cod_p_aprender": 0,
@@ -553,26 +523,11 @@ Resultado (código da relação participante/aprender):
 {
     "codigo":3
 }
-###### /participanteaprender/update [POST]
-Parâmetros:
-{
-	"listparticipanteaprender": [{
-		"cod_p_aprender": 1,
-		"cod_participante": 1,
-		"cod_item": 1,
-		"cod_s_relacao": 0
-        }]
-}
-
-Resultado (código da relação participante/aprender):
-{
-    "codigo":3
-}
 ###### /participanteaprender/delete [POST]
-Parâmetros:
+Parâmetros (cod_participante, cod_item):
 {
 	"listparticipanteaprender": [{
-		"cod_p_aprender": 1,
+		"cod_p_aprender": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
 		"cod_s_relacao": 0
@@ -584,7 +539,7 @@ Resultado (código da relação participante/aprender):
     "codigo":3
 }
 ###### /participantehobbie/match [POST]
-Parâmetros:
+Parâmetros (cod_item):
 {
 	"listaparticipanteaprender": [{
 		"cod_p_aprender": 0,
@@ -609,16 +564,16 @@ Resultado:
 {
 	"data": [{
 		"cod_erro": 1,
-		"tipo": "Aquele erro básico",
+ 		"tipo": "Aquele erro básico",
 		"aconteceu": "Enquanto você dormia",
   		"incidencia": 1
 	}]
 }
 ###### /erro/add [POST]
-Parâmetros:
+Parâmetros (tipo, aconteceu, incidencia):
 {
 	"listerro": [{
-		"cod_erro": 1,
+		"cod_erro": 0,
 		"tipo": "Aquele erro",
 		"aconteceu": "Naquela hora",
 		"incidencia": 3
