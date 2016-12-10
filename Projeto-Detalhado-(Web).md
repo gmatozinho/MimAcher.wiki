@@ -465,7 +465,7 @@ Resultado (código da relação participante/ensinar):
 ###### /participanteensinar/delete [POST]
 Parâmetros (cod_participante, cod_item):
 {
-	"listparticipanteensinar": [{
+	"listaparticipanteensinar": [{
 		"cod_p_ensinar": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
@@ -511,7 +511,7 @@ Resultado:
 ###### /participanteaprender/add [POST]
 Parâmetros (cod_participante, cod_item):
 {
-	"listparticipanteaprender": [{
+	"listaparticipanteaprender": [{
 		"cod_p_aprender": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
