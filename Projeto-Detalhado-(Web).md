@@ -693,11 +693,11 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Tamanho: 50
 - Observações NOT NULL
 
-##Tabela Status_Relacao 
-- Descrição: Guardar a identificação do status da relação
+##Tabela Status
+- Descrição: Guardar a identificação do status
 - Observação: A tabela permite identificar o status da relação por sua descrição
 
-####Coluna: cod_s_relacao
+####Coluna: cod_status
 - Descrição: Código do status da relação
 - Tipo: Integer
 - Tamanho: Padrão Integer
@@ -706,7 +706,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 ####Coluna: nome
 - Descrição: Descrição do nome do status da relação
 - Tipo: Varchar
-- Tamanho: 50
+- Tamanho: 10
 - Observações NOT NULL
 
 ##Tabela Area_Atuacao 
@@ -769,7 +769,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Tamanho: Padrão Integer
 - Observações (PK/FK): FK NOT NULL
 
-####Coluna: cod_s_relacao
+####Coluna: cod_status
 - Descrição: Código que identifica o status da relação que a entidade representa
 - Tipo: Integer
 - Tamanho: Padrão Integer
@@ -797,7 +797,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Tamanho: Padrão Integer
 - Observações (PK/FK): FK NOT NULL
 
-####Coluna: cod_s_relacao
+####Coluna: cod_status
 - Descrição: Código que identifica o status da relação que a entidade representa
 - Tipo: Integer
 - Tamanho: Padrão Integer
@@ -825,7 +825,7 @@ Nestas telas são exibidos na grid de Participante/Hobbie os registros já cadas
 - Tamanho: Padrão Integer
 - Observações (PK/FK): FK NOT NULL
 
-####Coluna: cod_s_relacao
+####Coluna: cod_status
 - Descrição: Código que identifica o status da relação que a entidade representa
 - Tipo: Integer
 - Tamanho: Padrão Integer
