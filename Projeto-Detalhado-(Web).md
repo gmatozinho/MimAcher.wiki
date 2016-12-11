@@ -91,6 +91,21 @@ Resultado (código do usuário):
 {
     "codigo":3
 }
+###### /usuario/delete [POST]
+Parâmetros (cod_usuario, e_mail, senha):
+{
+	"listausuario": [{
+		"cod_usuario": 3,
+		"e_mail": "",
+		"senha": ""
+	}]
+}
+
+Resultado (código do usuário):
+{
+    "codigo":3
+}
+
 #####Item 
 ###### /item/list [GET]
 Resultado:
@@ -383,7 +398,7 @@ Resultado:
 		"cod_p_hobbie": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_status": 1
 	}
 }
 ###### /participantehobbie/add [POST]
@@ -393,7 +408,7 @@ Parâmetros (cod_participante, cod_item):
 		"cod_p_hobbie": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 0
+		"cod_status": 0
         }]
 }
 
@@ -408,7 +423,7 @@ Parâmetros (cod_participante, cod_item):
 		"cod_p_hobbie": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 0
+		"cod_status": 0
         }]
 }
 
@@ -423,7 +438,7 @@ Parâmetros (cod_item):
 		"cod_p_hobbie": 0,
 		"cod_participante": 0,
 		"cod_item": 2, 
-		"cod_s_relacao": 0  
+		"cod_status": 0  
         }]
 }
 
@@ -433,7 +448,7 @@ Resultado:
 		"cod_p_hobbie": 1,
 		"cod_participante": 25,
 		"cod_item": 2,
-		"cod_s_relacao": 0
+		"cod_status": 0
 	}]
 }
 #####Participante Ensinar 
@@ -444,7 +459,7 @@ Resultado:
 		"cod_p_ensinar": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_status": 1
 	}]
 }
 ###### /participanteensinar/add [POST]
@@ -454,7 +469,7 @@ Parâmetros (cod_participante, cod_item):
 		"cod_p_ensinar": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 0
+		"cod_status": 0
         }]
 }
 
@@ -469,7 +484,7 @@ Parâmetros (cod_participante, cod_item):
 		"cod_p_ensinar": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 0
+		"cod_status": 0
         }]
 }
 
@@ -484,7 +499,7 @@ Parâmetros (cod_item):
 		"cod_p_ensinar": 0,
 		"cod_participante": 0,
 		"cod_item": 2, 
-		"cod_s_relacao": 0  
+		"cod_status": 0  
         }]
 }
 
@@ -494,7 +509,7 @@ Resultado:
 		"cod_p_ensinar": 1,
 		 "cod_participante": 25,
 		"cod_item": 2,
-		"cod_s_relacao": 0
+		"cod_status": 0
 	}]
 }
 #####Participante Aprender
@@ -505,7 +520,7 @@ Resultado:
 		"cod_p_aprender": 1,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 1
+		"cod_status": 1
 	}]
 }
 ###### /participanteaprender/add [POST]
@@ -515,7 +530,7 @@ Parâmetros (cod_participante, cod_item):
 		"cod_p_aprender": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 0
+		"cod_status": 0
         }]
 }
 
@@ -530,7 +545,7 @@ Parâmetros (cod_participante, cod_item):
 		"cod_p_aprender": 0,
 		"cod_participante": 1,
 		"cod_item": 1,
-		"cod_s_relacao": 0
+		"cod_status": 0
         }]
 }
 
@@ -545,7 +560,7 @@ Parâmetros (cod_item):
 		"cod_p_aprender": 0,
 		"cod_participante": 0,
 		"cod_item": 2, 
-		"cod_s_relacao": 0  
+		"cod_status": 0  
         }]
 }
 
@@ -555,7 +570,7 @@ Resultado:
 		"cod_p_aprender": 1,
 		"cod_participante": 25,
 		"cod_item": 2,
-		"cod_s_relacao": 1
+		"cod_status": 1
 	}]
 }
 #####Erro 
