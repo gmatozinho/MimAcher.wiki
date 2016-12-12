@@ -475,9 +475,9 @@ Parâmetros (cod_participante, cod_item):
 {
 	"listaparticipanteensinar": [{
 		"cod_p_ensinar": 0,
-		"cod_participante": 1,
-		"cod_item": 1
-        }]
+		"cod_participante": 25,
+		"cod_item": 5
+	}]
 }
 
 Resultado (código da relação participante/ensinar):
