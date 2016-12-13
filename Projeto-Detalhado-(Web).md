@@ -572,7 +572,7 @@ Resultado:
 ###### /erro/add [POST]
 Parâmetros (tipo, aconteceu, incidencia):
 {
-	"listerro": [{
+	"listaerro": [{
 		"cod_erro": 0,
 		"tipo": "Aquele erro",
 		"aconteceu": "Naquela hora",
