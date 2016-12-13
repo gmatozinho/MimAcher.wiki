@@ -94,9 +94,17 @@ Tela Inativa nessa etapa do projeto.
 Tela Inativa nessa etapa do projeto.
 
 #Telas v3.0 (Final)
+As telas se mantiveram semelhantes a da etapa 2.0 com pequenos ajustes e novas telas foram inseridas.
 
+##Tela de Combinações
+![combinacoes](http://i.imgur.com/YGD56nT.png)
 
+Tela que vai exibir todas as combinações para determinada relacao/item
 
+##Perfil da Combinação
+![](http://i.imgur.com/XVUs8GS.png)
+
+Tela que exibira as informações sobre cada combinação.
 
 
 
