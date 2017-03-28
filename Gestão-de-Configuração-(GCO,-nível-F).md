@@ -1,6 +1,6 @@
-#Metodologia
+# Metodologia
 
-##Introdução
+## Introdução
 
 Como vemos na disciplina de Engenharia de Software, é necessário criar uma gerência de configuração, já que estamos preocupados em entregar o software correto e com as modificações corretas.
 
@@ -25,7 +25,7 @@ Como consequência da sua simplicidade e natureza repetitiva, ramificação e me
 
 Para entender melhor os conceitos utilizamos como base o material contido em: [Política de Versionamento com o Git - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub#h.vuatyddmwmq1).
 
-##Sobre o git
+## Sobre o git
 
 > Se você é novo usando o git, ou precisa de mais informações sobre a forma como o git funciona, você pode ir ao [site do git](https://git-scm.com/) para buscar informação, bem como buscar por downloads, e ver a documentação.
 
@@ -33,43 +33,43 @@ Para entender melhor os conceitos utilizamos como base o material contido em: [P
 
 > Uma outra fonte muito boa são os [tutoriais de git da Atlassian](https://www.google.com/url?q=https://www.atlassian.com/git/&sa=D&ust=1475029330822000&usg=AFQjCNHuhHuo-onFDacwHw3xrOLvYc9kDQ) (empresa que desenvolve o Bitbucket). Além de informações sobre o funciomento do git, ele recomenda uma série de dinâmicas de trabalho (workflows) que podem ser utilizadas no desenvolvimento de software.
 
-##Dinâmicas de trabalho
+## Dinâmicas de trabalho
 
 > Para definir uma política de versionamento, precisamos conhecer quais são as formas usuais de se trabalhar com o git. Como já foi citado na seção anterior, a Atlassian recomenda uma série de dinâmicas de trabalho para o uso do git. E são em algumas dessas dinâmicas que iremos basear a nossa politica de trabalho. Para ter ideia, a seguir está um pequeno resumo de algumas das dinâmicas.
 
-###Centralizado
+### Centralizado
 
 > Aqui, a equipe centraliza todo o seu trabalho em um único repositório e em um único branch desse repositório (master). É bom para equipes que estão iniciando com o uso do git ou nunca usaram um versionador antes. Porém é muito simples e limitada.
 
-###Branch de funcionalidade
+### Branch de funcionalidade
 
 > Aperfeiçoa um pouco a dinâmica centralizada acrescentando flexibilidade. Nessa dinâmica, há o branch principal (master) que detém a estória oficial do projeto. Quando uma nova funcionalidade for iniciada, uma nova branch deve ser criada na ponta de master.
 
 > Assim, as pessoas que vão trabalhar nessa funcionalidade, poderão trabalhar independentemente dos outros, e sem se preocupar em atrapalhar o funcionamento do projeto principal.
 > Essa dinâmica pode ser utilizada junto com a dinâmica de Pull Request para que haja maior controle do repositório.
 
-###Gitflow
+### Gitflow
 
 > O Gitflow define um modelo voltado para as releases do projeto. Ele se baseia no trabalho de Vincent Driessen originalmente postado no seu blog, porém com algumas modificações por parte da Atlassian. Enquanto ele é um pouco mais complicado que a dinâmica de Branches de Funcionalidade, ele é bom para gerenciar grandes projetos.
 
 > Nessa dinâmica, há categorias especias para cada branch. Essas categorias de branch tem significados especiais e, apenas para enumerar aqui, elas são: branch principal (master), branch de desenvolvimento, branches de releases, de funcionalidades e de reparos. Como é possível notar, essas novas branches adicionam uma certa complexidade. E por isso é normalmente usada com equipes mais experientes e projetos mais robustos.
 
-###Forking
+### Forking
 
 > Nessa dinâmica, ao invés de todo o código do projeto estar centralizado em um único repositório, cada contribuidor tem o seu repositório. Sendo que existe um repositório oficial que está em posse dos mantenedores oficiais do projeto.
 > Essa dinâmica combina muito com projetos open source, pois enquanto mantém o controle da versão oficial é possível aceitar contribuições de várias partes.
 
-###Pull Request
+### Pull Request
 
 > Esse workflow existe para ser combinado com alguns dos outros já citados. Ele apenas especifica que novas contribuições podem (ou talvez devam) ser integradas ao projeto usando pull requests. Por exemplo, João criou uma branch, no repositório de seu projeto, para desenvolver uma nova funcionalidade. Ao terminar a funcionalidade, ele criará uma pull request solicitando que as suas mudanças sejam revistas e então integradas ao projeto oficial quando forem aceitas.
 
 > As pull request também são um ótimo meio de discutir sobre o código, já que referenciam mudanças específicas no projeto. A equipe pode então discutir a contribuição de João e, se necessário, fazer mudanças ao código. E somente quando tudo estiver correto, a pull request será aceita, sendo feito, então, um merge da branch de João à branch master.
 
-##Política de trabalho
+## Política de trabalho
 
 Após uma introdução apresentando alguns conceitos e motivos, vamos de cabeça para o modelo de desenvolvimento. O modelo que eu vou apresentar aqui nada mais é do que um conjunto de procedimentos que cada membro da equipe tem que seguir a fim de chegar a um processo de desenvolvimento de software gerenciado. Ele é completamente baseado no [Successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/) e usa do conceito de GitFlow citado acma, nós gostamos bastante da separação e simplicidade como ele é explicado/funciona, por tanto tentaremos segui-lo da melhor forma.
 
-###Descentralizado, mas centralizado
+### Descentralizado, mas centralizado
 
 Na configuração de repositório que usamos e que funciona bem com este modelo de ramificação, existe apenas um repositório _"verdadeiramente"_ central. Note que este repositório é considerado o único central (desde Git é um DVCS, não existe tal coisa como um repositório central, a nível técnico). Vamos nos referir a este repositório como origin, uma vez que este nome é familiar a todos os utilizadores do Git. 
 
@@ -79,7 +79,7 @@ Cada desenvolvedor puxa e empurra na origem. Mas, além das relações push-pull
 
 Tecnicamente, isso não significa nada mais do que isso Alice definiu um controle remoto Git, com o nome bob, apontando para o repositório de Bob, e vice-versa.
 
-###Os principais ramos 
+### Os principais ramos 
 
 No núcleo, o modelo de desenvolvimento é muito inspirado por modelos existentes lá fora. O repositório central detém dois ramos principais, com uma vida útil infinita:
 
@@ -98,7 +98,7 @@ Quando o código-fonte no _development_ chega a um ponto estável e está pronto
 
 Portanto, cada vez que as alterações são mescladas de volta para o _master_, esta é uma nova versão de produção por definição. Nós tendemos a ser muito rigorosos com isso, de modo que, travamos o branch _master_ para qualquer commit, sendo necessário pull request, seguido da aprovação de grande maioria dos membros da equipe e também de sucesso nos aplicativos de integração continua. Optamos por isso para buscar evitar rollback no _master_.
 
-###Ramos de apoio 
+### Ramos de apoio 
 
 Ao lado dos principais branchs _master_ e _development_, o nosso modelo de desenvolvimento utiliza uma variedade de ramos de apoio para auxiliar o desenvolvimento paralelo entre os membros da equipe, facilitar o rastreamento de recursos, preparar-se para versões de produção e para auxiliar na resolução rápida de problemas de produção. Ao contrário dos principais ramos, estes ramos sempre tem um tempo de vida limitado, uma vez que eles serão removidos eventualmente.
 
@@ -110,7 +110,7 @@ ramos de correção
 
 Cada um desses ramos têm um propósito específico e estão vinculados a regras estritas sobre de quais branchs eles podem se originar e quais branchs devem ser os seus destinos de mesclagem. De nenhuma maneira estes ramos são "especiais" do ponto de vista técnico. Os tipos de branchs são classificados pela forma como usa-los. Eles normalmente seguem o plano de curso dos branchs mais velhos do Git. 
 
-####Ramos de Funcionalidade
+#### Ramos de Funcionalidade
 
 Podem se ramificar a partir de:  
 _development_  
@@ -123,7 +123,7 @@ Ramos de funcionalidade (ou às vezes chamados de ramos tópico) são usados par
 
 ![features_branchs](http://nvie.com/img/fb@2x.png)
 
-####Ramos de Lançamento
+#### Ramos de Lançamento
 
 Podem se ramificar a partir de:  
 _development_  
@@ -138,7 +138,7 @@ O momento chave para ramificar um novo ramo de lançamento a partir de _developm
 
 É exatamente no início de um ramo de lançamento que é atribuído um número de versão, não mais cedo. Até aquele momento, o ramo _development_ reflete mudanças para a "próxima versão", mas não está claro se essa "próxima versão" acabará por se tornar 0,3 ou 1,0, até que o ramo de lançamento é iniciado. Essa decisão é feita no início do ramo de lançamento e é realizado pelas regras do projeto no número da versão de colisão.
 
-####Ramos de Correção  
+#### Ramos de Correção  
 Podem se ramificar a partir de:  
 _master_  
 Devem mesclar de volta para:  
@@ -156,7 +156,7 @@ A essência é que o trabalho dos membros da equipe (no ramo _development_) pode
  
 Um [modelo de branching](http://nvie.com/files/Git-branching-model.pdf) elegante que é fácil de compreender, permite que os membros da equipe desenvolvam um entendimento comum dos processos de ramificação e lançamento.
 
-##Resumo
+## Resumo
 
 Escolhemos adotar esta politica, visto que cada membro trabalha em uma funcionalidade diferente de forma independente durante o desenvolvimento do sistema. Cada membro do projeto estará atuando em alguma branch, que será incorporada ao branch _development_ ao fim do seu desenvolvimento, para ser lançado e incorporado ao master como versão de produção.
  
@@ -173,7 +173,7 @@ Ao finalizar a linha de trabalho de uma branch, é feito um Pull Request no GitH
 
 ![Diagrama exemplificando o sistema de gerência](http://i.imgur.com/gfh7igR.png)
 
-#Arquitetura 
+# Arquitetura 
 
 Como ferramentas utilizamos um repositório no GitHub, para que todos os membros da equipe tenham acesso ao código, e também para mantermos um controle de versionamento.  
 
