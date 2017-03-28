@@ -1,8 +1,8 @@
-#Introdução
+# Introdução
 
 O propósito do processo Gestão de Projetos é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto.
 
-#Metodologia
+# Metodologia
 
 Com o lançamento da aba Projects no GitHub, passamos a usar esta como um canvas para registrar e facilitar a identificação de tarefas pendentes, projetos futuros e possíveis melhorias no sistema, utilizando o sistema de Cards para ainda gerar informações sobre o andamento total dos projetos abertos.
 
