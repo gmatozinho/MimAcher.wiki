@@ -1,6 +1,6 @@
 Bem-Vindo a wiki do projeto MimAcher! Aqui você encontra informações sobre o projeto, documentação, políticas e entidades envolvidas. Qualquer duvida só seguir o sumário.
 
-#Sumário:
+# Sumário:
 
 1. [Home](https://github.com/gmatozinho/MimAcher/wiki)  
   
@@ -93,8 +93,8 @@ Bem-Vindo a wiki do projeto MimAcher! Aqui você encontra informações sobre o 
      
 11. [Value Proposition](https://github.com/gmatozinho/MimAcher/wiki/Value-Proposition)     
 
-#Material de Apoio:
-##Interface/Metódos de Activity
+# Material de Apoio:
+## Interface/Metódos de Activity
 [Getting Started- Xamarin](https://developer.xamarin.com/guides/android/getting_started/)    
 [Style a button](https://developer.xamarin.com/recipes/android/resources/general/style_a_button/)    
 [Tela Login](http://stacktips.com/tutorials/xamarin/android-login-screen-using-xamarin)    
@@ -109,23 +109,23 @@ Bem-Vindo a wiki do projeto MimAcher! Aqui você encontra informações sobre o 
 [SetLogo - ActionBar](http://respostas.guj.com.br/25785-colocar-imagem-logo-na-actionbar-api-level-10-)  
 [FloatingActionButton](https://components.xamarin.com/gettingstarted/fab/true)  
 
-###Icones e Paleta de Cores
+### Icones e Paleta de Cores
 [Material Icons](https://design.google.com/icons/)    
 [Material Colors](https://material.google.com/style/color.html#)  
 
-##Teste
+## Teste
 [Intro to Xamarin.UItest](https://developer.xamarin.com/guides/testcloud/uitest/intro-to-uitest/)  
 [Getting Started - SpecFlow](http://www.specflow.org/getting-started/)  
 [First Steps - SpecFlow](http://www.specflow.org/guidance/first-steps/)     
 
-##Git
+## Git
 [Politica Versionamento - LEDS](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub)  
 
-#Diagramas
+# Diagramas
 
 [Diagramas Diversos do Projeto](https://www.dropbox.com/sh/70fonh3mgom9fr0/AADwKmyEXigbYOdpaloAlv9aa?dl=0)
 
-#Referências:
+# Referências:
 
 SANTOS, P. S. Gerência de Configuração. Disponível em:< https://sway.com/uWNbW7DXaAfVcCyf >. Acesso em: 20 de out. 2016.
 
